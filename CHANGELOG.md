@@ -5,7 +5,7 @@
 
 ## 2026-11-28 — Lost Dungeon
 
-- Add Lost Dungeon v0.1.0 under In development, with a project page and a link to the audio-only prototype.
+- Add Lost Dungeon v0.1.0 under In development, with a project page and a link to the audio-only prototype at /lost-dungeon/.
 
 ## 2026-11-25 — Commander Comics and Print Shop
 
