@@ -3,36 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#07120d">
 <title>Lost Dungeon · North Path Interactive</title>
-<link rel="preload" href="narration.mp3" as="fetch" crossorigin>
-<style>
-  html, body { margin: 0; background: #000; color: #000; overflow: hidden; overscroll-behavior: none; }
-  main {
-    position: fixed;
-    inset: 0;
-    display: grid;
-    grid-template: "north north north north north north" 30%
-                   "west west west east east east" 37%
-                   "look look south south listen listen" 33% / repeat(6, 1fr);
-    touch-action: manipulation;
-    user-select: none;
-  }
-  button { appearance: none; border: 0; padding: 0; background: #000; color: inherit; -webkit-tap-highlight-color: transparent; outline: none; }
-  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-</style>
+<link rel="icon" href="../assets/icons/lost-dungeon.svg">
+<link rel="stylesheet" href="terminal.css">
+<script type="module" src="game.js"></script>
 </head>
 <body>
-<main aria-label="Lost Dungeon controller" aria-describedby="instructions">
-  <button type="button" data-command="north" style="grid-area:north"><span class="sr-only">North</span></button>
-  <button type="button" data-command="west" style="grid-area:west"><span class="sr-only">West</span></button>
-  <button type="button" data-command="south" style="grid-area:south"><span class="sr-only">South</span></button>
-  <button type="button" data-command="east" style="grid-area:east"><span class="sr-only">East</span></button>
-  <button type="button" data-command="look" style="grid-area:look"><span class="sr-only">Look</span></button>
-  <button type="button" data-command="listen" style="grid-area:listen"><span class="sr-only">Listen</span></button>
+<main>
+  <header>
+    <a href="../projects/lost-dungeon/">Lost Dungeon</a>
+    <span>v0.2.0</span>
+    <button id="sound" type="button" aria-pressed="true">Audio on</button>
+  </header>
+  <section class="transmission" aria-label="Transmission">
+    <p id="signal">Incoming transmission</p>
+    <h1 id="location">Lost Dungeon</h1>
+    <p id="message" role="status" aria-live="polite">Someone is calling from inside your phone.</p>
+    <button id="connect" type="button">Answer call</button>
+    <button id="replay" type="button" hidden>Replay transmission</button>
+  </section>
+  <dl id="hud" aria-label="Character stats and inventory" hidden>
+    <div><dt>Character</dt><dd>Mira</dd></div>
+    <div><dt>Health</dt><dd id="health"></dd></div>
+    <div><dt>Inventory</dt><dd id="inventory"></dd></div>
+  </dl>
+  <section id="controls" aria-label="Touch controls" hidden>
+    <button type="button" data-action="north">North</button>
+    <button type="button" data-action="west">West</button>
+    <button type="button" data-action="east">East</button>
+    <button type="button" data-action="look">Look</button>
+    <button type="button" data-action="south">South</button>
+    <button type="button" data-action="listen">Listen</button>
+    <button type="button" data-action="talk" hidden>Talk</button>
+    <button type="button" data-action="attack" hidden>Attack</button>
+  </section>
 </main>
-<p id="instructions" class="sr-only">Activate any command to start. North is at the top. West and east are on the middle left and right. The bottom row is Look, South, Listen. Keyboard controls are arrow keys, L for Look, and I for Listen.</p>
-<p id="status" class="sr-only" role="status"></p>
-<script type="module" src="game.js"></script>
 </body>
 </html>
