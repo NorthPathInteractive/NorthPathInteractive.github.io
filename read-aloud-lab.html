@@ -25,6 +25,20 @@ main{max-width:900px;margin:auto;padding:32px 20px 64px}a{color:var(--lime)}head
 <div class="row"><button class="primary" id="play">▶ Play</button><button id="pause" disabled>Ⅱ Pause</button><button id="stop" disabled>■ Stop</button></div>
 </div><div class="progress"><i id="bar"></i></div>
 <label for="text">Extracted text (editable)</label><textarea id="text" spellcheck="false">Welcome to the Read Aloud Lab, a North Path Interactive experiment. Choose a document above, or listen to this short sample. Use the voice menu and speed slider to make the narration comfortable. Your document stays in this browser tab while you listen.</textarea>
+<details id="local-reader" open>
+<summary>Read with generated audio</summary>
+<p>Use this English voice if regular Play is silent. Audio is generated in this tab from the text above.</p>
+<div class="row">
+<button type="button" id="generate-audio">Generate audio</button>
+<button type="button" id="cancel-audio" hidden>Cancel</button>
+</div>
+<p id="local-audio-status" role="status"></p>
+<audio id="local-audio" controls hidden aria-label="Generated narration"></audio>
+<div class="row">
+<button type="button" id="previous-audio" hidden>Previous part</button>
+<button type="button" id="next-audio" hidden>Next part</button>
+</div>
+</details>
 <p id="audio-test-label">Audio test (recorded sample)</p>
 <audio id="audio-test" controls preload="none" aria-labelledby="audio-test-label" src="data:audio/mpeg;base64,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"></audio>
 <p class="notice"><small>PDF text extraction uses PDF.js. DOCX extraction uses Mammoth. Your browser’s speech engine reads the text; voices and playback quality vary by device.</small></p>
@@ -113,7 +127,7 @@ function speakNext() {
     } else {
       utterance = null;
       setButtons(false);
-      sayStatus("Finished. If you heard nothing, try the audio test below.");
+      sayStatus("Finished. If you heard nothing, try Read with generated audio below.");
     }
   };
   next.onerror = event => {
@@ -124,7 +138,7 @@ function speakNext() {
   pauseButton.disabled = true;
   startTimer = setTimeout(() => {
     if (utterance === next) {
-      stopReading("The voice did not start. Try Device default or another voice.");
+      stopReading("The voice did not start. Try Read with generated audio below.");
     }
   }, 8000);
   synth.speak(next);
@@ -133,6 +147,7 @@ function speakNext() {
 playButton.onclick = () => {
   const passage = text.value.trim();
   if (!passage) return sayStatus("There’s no text to read yet.");
+  localAudio.pause();
   audioTest.pause();
   selectedVoice = voices.find(voice => voice.voiceURI === voiceSelect.value);
   rate = Number($("#speed").value);
@@ -158,14 +173,108 @@ pauseButton.onclick = () => {
 };
 stopButton.onclick = () => stopReading("Stopped.");
 audioTest.onplay = () => {
+  localAudio.pause();
   if (utterance) stopReading("Reading stopped. Playing the audio test.");
 };
+
+const localAudio = $("#local-audio");
+const localStatus = $("#local-audio-status");
+const generateAudio = $("#generate-audio");
+const cancelAudio = $("#cancel-audio");
+const previousAudio = $("#previous-audio");
+const nextAudio = $("#next-audio");
+let audioParts = [], audioPart = 0, audioRate = 1;
+let narrationWorker, audioTimer, narrationUrl;
+
+function clearNarration() {
+  narrationWorker?.terminate();
+  narrationWorker = null;
+  clearTimeout(audioTimer);
+  localAudio.pause();
+  localAudio.removeAttribute("src");
+  localAudio.load();
+  localAudio.hidden = true;
+  if (narrationUrl) URL.revokeObjectURL(narrationUrl);
+  narrationUrl = null;
+  generateAudio.disabled = false;
+  cancelAudio.hidden = true;
+  previousAudio.hidden = true;
+  nextAudio.hidden = true;
+}
+
+function renderAudioPart(index, autoplay = false) {
+  clearNarration();
+  if (utterance) stopReading("Reading stopped. Generating audio.");
+  audioTest.pause();
+  audioPart = index;
+  const partLabel = "Part " + (index + 1) + " of " + audioParts.length;
+  localStatus.textContent = "Generating audio. " + partLabel + "…";
+  generateAudio.disabled = true;
+  cancelAudio.hidden = false;
+
+  const fail = () => {
+    clearNarration();
+    localStatus.textContent = "Could not generate audio. Check your connection and try again.";
+    previousAudio.hidden = index === 0;
+    nextAudio.hidden = index + 1 === audioParts.length;
+  };
+  try {
+    narrationWorker = new Worker("./assets/read-aloud-worker.js", { type: "module" });
+    narrationWorker.onerror = fail;
+    audioTimer = setTimeout(fail, 45000);
+    narrationWorker.onmessage = ({ data }) => {
+      if (!data) return fail();
+      clearNarration();
+      narrationUrl = URL.createObjectURL(new Blob([data], { type: "audio/wav" }));
+      localAudio.src = narrationUrl;
+      localAudio.hidden = false;
+      previousAudio.hidden = index === 0;
+      nextAudio.hidden = index + 1 === audioParts.length;
+      localStatus.textContent = partLabel + " ready. Tap Play in the audio controls.";
+      if (autoplay) localAudio.play().catch(() => {});
+    };
+    narrationWorker.postMessage({ passage: audioParts[index], rate: audioRate });
+  } catch {
+    fail();
+  }
+}
+
+generateAudio.onclick = () => {
+  const passage = text.value.trim();
+  if (!passage) {
+    localStatus.textContent = "There’s no text to read yet.";
+    return;
+  }
+  audioParts = passage.match(/[\s\S]{1,3000}(?:\s|$)|[\s\S]{1,3000}/gu)
+    .map(part => part.trim()).filter(Boolean);
+  audioRate = Number($("#speed").value);
+  renderAudioPart(0);
+};
+cancelAudio.onclick = () => {
+  clearNarration();
+  localStatus.textContent = "Audio generation canceled.";
+};
+previousAudio.onclick = () => renderAudioPart(audioPart - 1);
+nextAudio.onclick = () => renderAudioPart(audioPart + 1);
+localAudio.onplay = () => {
+  if (utterance) stopReading("Reading stopped. Playing generated audio.");
+  audioTest.pause();
+  localStatus.textContent = "Playing part " + (audioPart + 1) + " of " + audioParts.length + ".";
+};
+localAudio.onended = () => {
+  if (audioPart + 1 < audioParts.length) {
+    renderAudioPart(audioPart + 1, true);
+  } else {
+    localStatus.textContent = "Finished.";
+  }
+};
+
 async function readFile(file){$("#filename").textContent=file.name;sayStatus("Opening "+file.name+"…");
 try{let out="";
 if(file.name.toLowerCase().endsWith(".pdf")){const pdfjs=await import("https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs");pdfjs.GlobalWorkerOptions.workerSrc="https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs";const pdf=await pdfjs.getDocument({data:await file.arrayBuffer()}).promise;for(let n=1;n<=pdf.numPages;n++){const p=await pdf.getPage(n),c=await p.getTextContent();out+=c.items.map(x=>x.str).join(" ")+"\n\n"}}
 else if(file.name.toLowerCase().endsWith(".docx")){const mammoth=await import("https://cdn.jsdelivr.net/npm/mammoth@1.9.0/mammoth.browser.min.js");out=(await mammoth.extractRawText({arrayBuffer:await file.arrayBuffer()})).value}
 else out=await file.text();
-if(!out.trim())throw new Error("No selectable text found. This may be a scanned PDF that needs OCR.");text.value=out;sayStatus("Loaded "+file.name+" ("+out.trim().split(/\s+/).length.toLocaleString()+" words). Ready to play.");bar.style.width="0%";
+if(!out.trim())throw new Error("No selectable text found. This may be a scanned PDF that needs OCR.");clearNarration();localStatus.textContent="";text.value=out;sayStatus("Loaded "+file.name+" ("+out.trim().split(/\s+/).length.toLocaleString()+" words). Ready to play.");bar.style.width="0%";
 }catch(e){sayStatus(e.message||"Could not read that file. Try another format.");}}
 input.onchange=()=>input.files?.[0]&&readFile(input.files[0]);
 for(const ev of ["dragenter","dragover"]){drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add("drag")})}
