@@ -1,3 +1,7 @@
+## 2026-11-30 — Hosting route fix
+
+- Add top-level playable route to address reported 404 on nested development URL. Gameplay version unchanged.
+
 ## 2026-11-30 — v0.1.0
 
 - First standalone playable prototype: three outlined tile chambers, six shards, visible enemies and telegraphed lane-dodge encounters.

@@ -1,3 +1,7 @@
+## 2026-11-30 — Dungeon Frequency hosting route
+
+- Add a top-level fallback route and point the project page and catalogue to it after a reported nested-route 404.
+
 ## 2026-11-30 — Dungeon Frequency v0.1.0
 
 - Link the first standalone playable demo from the project page and update the development catalogue.
