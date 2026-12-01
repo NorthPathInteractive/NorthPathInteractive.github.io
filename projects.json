@@ -152,5 +152,16 @@
     "description": "Browse the reading journal, comic collections and upcoming releases.",
     "url": "https://northpathinteractive.infinityfree.io/cmdrcomics/",
     "action": "Open Commander Comics"
+  },
+  {
+    "id": "dungeon-frequency",
+    "name": "Dungeon Frequency",
+    "group": "development",
+    "cat": "games",
+    "type": "Music-driven dungeon crawler",
+    "status": "In development",
+    "description": "Explore large, colourful tile-based dungeons with visible enemies, dedicated encounters and an adaptive electronic soundtrack.",
+    "url": "https://northpathinteractive.github.io/projects/dungeon-frequency/",
+    "action": "Explore Dungeon Frequency"
   }
 ]

@@ -1,3 +1,7 @@
+## 2026-11-30 — Dungeon Frequency
+
+- Move Dungeon Frequency from Ideas to In development and document visual, combat and mobile audio priorities.
+
 ## 2026-11-01
 - Updated Kaleidoscope’s catalogue link and homepage version for its public GitHub-hosted chord labs.
 
