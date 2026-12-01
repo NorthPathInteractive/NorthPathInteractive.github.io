@@ -1,3 +1,7 @@
+## 2026-11-30 — Dungeon Frequency v0.1.1
+
+- Update catalogue for the native audio fallback and stereo test.
+
 ## 2026-11-30 — Dungeon Frequency hosting route
 
 - Add a top-level fallback route and point the project page and catalogue to it after a reported nested-route 404.

@@ -1,3 +1,7 @@
+## 2026-11-30 — v0.1.1
+
+- Add native HTML audio playback with an original rendered stereo loop, separate left/right test and playback status. Retain Web Audio for game effects; device verification pending.
+
 ## 2026-11-30 — Hosting route fix
 
 - Add top-level playable route to address reported 404 on nested development URL. Gameplay version unchanged.
