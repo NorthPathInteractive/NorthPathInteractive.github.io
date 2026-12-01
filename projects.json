@@ -161,7 +161,8 @@
     "type": "Music-driven dungeon crawler",
     "status": "In development",
     "description": "Explore large, colourful tile-based dungeons with visible enemies, dedicated encounters and an adaptive electronic soundtrack.",
-    "url": "https://northpathinteractive.github.io/projects/dungeon-frequency/",
-    "action": "Explore Dungeon Frequency"
+    "url": "https://northpathinteractive.github.io/dev/dungeon-frequency/",
+    "action": "Play Dungeon Frequency",
+    "version": "0.1.0"
   }
 ]

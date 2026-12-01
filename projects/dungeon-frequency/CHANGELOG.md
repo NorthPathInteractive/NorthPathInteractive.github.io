@@ -1,3 +1,8 @@
+## 2026-11-30 — v0.1.0
+
+- First standalone playable prototype: three outlined tile chambers, six shards, visible enemies and telegraphed lane-dodge encounters.
+- Original stereo electronic synthesis with tap-to-start and volume controls; physical iPhone audio verification pending.
+
 # Dungeon Frequency changelog
 
 ## 2026-11-30 — Development kickoff

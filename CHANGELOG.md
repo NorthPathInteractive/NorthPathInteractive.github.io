@@ -1,3 +1,7 @@
+## 2026-11-30 — Dungeon Frequency v0.1.0
+
+- Link the first standalone playable demo from the project page and update the development catalogue.
+
 ## 2026-11-30 — Dungeon Frequency
 
 - Move Dungeon Frequency from Ideas to In development and document visual, combat and mobile audio priorities.
