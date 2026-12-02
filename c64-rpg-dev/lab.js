@@ -9,27 +9,43 @@ const catalog = {
 };
 const $ = id => document.getElementById(id);
 const origin = "https://vc64web.github.io";
-let ready = false, poll, timeout, generation = 0, pending, phase;
+let ready = false, poll, timeout, generation = 0, pending, phase, runningBuild;
+const movement={ArrowUp:"w",ArrowLeft:"a",ArrowDown:"s",ArrowRight:"d"};
+const buildCommands={velora:"123",asterra:"123",gork:"fpr"};
+function controls() {
+ const commands=buildCommands[runningBuild||$("build").value]||"";
+ $("context").querySelectorAll("button").forEach(button=>{button.hidden=!commands.includes(button.dataset.key);});
+ document.querySelectorAll("#player button").forEach(button=>{button.disabled=!ready;});
+ const state=$("powerState");
+ state.lastChild.textContent=ready?" ONLINE":phase==="starting"||phase==="firmware"?" BOOTING":" STANDBY";
+ state.dataset.ready=String(ready);
+}
 function selected() { return catalog[$("build").value]; }
 function describe() { const b=selected(); $("name").textContent=b.name; $("notes").textContent=b.notes; $("controls").textContent=b.controls; $("download").href="builds/"+b.file; }
 function send(message) { $("emulator").contentWindow.postMessage(message, origin); }
 function script(value) { if(ready) send({cmd:"script",script:value}); }
 async function bytes(path) { const response=await fetch(path); if(!response.ok) throw new Error("Could not load "+path+" ("+response.status+")"); return new Uint8Array(await response.arrayBuffer()); }
-$("build").addEventListener("change",describe);
+$("build").addEventListener("change",()=>{describe();controls();});
 $("start").addEventListener("click",async()=>{
- const current=++generation; ready=false; pending=null; phase="starting"; clearInterval(poll);clearTimeout(timeout);
- $("status").textContent="Loading "+selected().name+"…"; $("start").disabled=true;
+ const current=++generation; ready=false; pending=null; phase="starting"; runningBuild=$("build").value; controls(); clearInterval(poll);clearTimeout(timeout);
+ $("status").textContent="Loading "+selected().name+"…"; $("start").disabled=true; $("build").disabled=true;
  try {
   const [file,basic,kernal,charset]=await Promise.all([bytes("builds/"+selected().file),bytes("roms/basic-901226-01.bin"),bytes("roms/kernal-901227-03.bin"),bytes("roms/chargen-901225-01.bin")]);
   if(current!==generation)return;
   pending={cmd:"load",file_name:selected().file,file,basic_rom:basic,kernal_rom:kernal,charset_rom:charset};
-  $("player").hidden=false;
+  $("emulator").hidden=false; $("standby").hidden=true;
   const config={openROMS:false,dialog_on_missing_roms:false,navbar:false,wide:true,border:0.3,port1:false,port2:false};
   $("emulator").src=origin+"/?npi="+Date.now()+"#"+encodeURIComponent(JSON.stringify(config));
   poll=setInterval(()=>send("poll_state"),500);
-  timeout=setTimeout(()=>{clearInterval(poll);pending=null;$("start").disabled=false;$("status").textContent="The emulator did not respond. Try Start again, or download the build for your C64 emulator.";},45000);
- }catch(e){$("status").textContent=e.message;$("start").disabled=false;}
+  timeout=setTimeout(()=>{clearInterval(poll);pending=null;idle();$("status").textContent="The emulator did not respond. Try Start again, or download the build for your C64 emulator.";},45000);
+ }catch(e){$("status").textContent=e.message;idle();}
 });
+function idle() {
+ phase="idle"; runningBuild=null;
+ $("start").disabled=false; $("build").disabled=false;
+ $("emulator").hidden=true; $("standby").hidden=false;
+ controls();
+}
 window.addEventListener("message",event=>{
  if(event.origin!==origin||event.source!==$("emulator").contentWindow||event.data?.msg!=="render_run_state"||!pending)return;
  if(phase === "starting") {
@@ -42,13 +58,31 @@ window.addEventListener("message",event=>{
  }
  if(phase !== "firmware" || !event.data.value)return;
  phase="game";
- const {file_name,file}=pending;pending=null;clearInterval(poll);clearTimeout(timeout);ready=true;
- send({cmd:"load",file_name,file});$("start").disabled=false;$("status").textContent="Build sent to the running C64. Tap Space once the title appears.";
+ const {file_name,file}=pending;pending=null;clearInterval(poll);clearTimeout(timeout);ready=true;controls();
+ send({cmd:"load",file_name,file});$("start").disabled=false;$("build").disabled=false;$("status").textContent="Build sent to the running C64. Tap Space once the title appears.";
 });
 $("sound").addEventListener("click",()=>{if(ready)send("toggle_audio()");});
 $("keyboard").addEventListener("click",()=>script("action('keyboard');"));
 $("fullscreen").addEventListener("click",async()=>{try{await $("player").requestFullscreen();}catch{$("status").textContent="Full screen is unavailable in this browser; rotate your device for more room.";}});
-document.querySelectorAll("[data-key]").forEach(button=>button.addEventListener("click",()=>script("emit_key("+JSON.stringify(button.dataset.key)+",0,100);")));
+function emit(key) { script("emit_key("+JSON.stringify(key)+",0,100);"); }
+const keycaps=[...document.querySelectorAll("[data-key]")];
+keycaps.forEach(button=>button.addEventListener("click",()=>emit(button.dataset.key)));
+const pressed=new Map();
+document.addEventListener("keydown",e=>{
+ if(!ready||e.altKey||e.ctrlKey||e.metaKey||e.target.matches("input,select,textarea,[contenteditable]"))return;
+ if((e.key==="Enter"||e.key===" ")&&e.target.closest("button,a"))return;
+ const key=movement[e.key]||(e.key==="Enter"?"Enter":e.key.toLowerCase());
+ const cap=keycaps.find(button=>button.dataset.key===key&&!button.hidden);
+ if(!cap)return;
+ e.preventDefault();
+ if(e.repeat)return;
+ pressed.set(e.code,cap);
+ cap.classList.add("pressed");
+ emit(key);
+});
+document.addEventListener("keyup",e=>{pressed.get(e.code)?.classList.remove("pressed");pressed.delete(e.code);});
+window.addEventListener("blur",()=>{pressed.forEach(cap=>cap.classList.remove("pressed"));pressed.clear();});
 const requested = new URLSearchParams(location.search).get("game");
 if (requested && catalog[requested]) $("build").value = requested;
 describe();
+controls();

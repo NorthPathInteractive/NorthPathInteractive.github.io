@@ -130,7 +130,7 @@
     "description": "A browser playground for Commodore 64 RPGs. Explore recovered adventures, engine experiments and the worlds still taking shape.",
     "url": "https://northpathinteractive.github.io/c64-rpg-dev/",
     "action": "Open C64 Lab",
-    "version": "0.1.5"
+    "version": "0.1.6"
   },
   {
     "id": "kaleidoscope",

@@ -1,5 +1,11 @@
 # C64 RPG development player changelog
 
+## 0.1.6 — 2026-12-01
+
+- Added a responsive C64 Lab console with a CRT-style bezel, warm keycaps and a standby/boot/online lamp.
+- Grouped movement, Space, Return and game-specific combat commands. Added arrow and keyboard shortcuts around the emulator.
+- Kept all six existing builds and their VirtualC64Web launch flow.
+
 ## 0.1.5 — 2026-10-28
 
 - Update the player script cache key so the corrected Moon Moth filename and labels are used.
