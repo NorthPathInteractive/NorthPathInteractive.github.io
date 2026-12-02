@@ -1,3 +1,7 @@
+## 2026-12-01
+
+- Updated the Dungeon Frequency card in In Development to link to the existing project with its DF-01 v0.2.0 release.
+
 ## 2026-11-30 — Dungeon Frequency v0.1.1
 
 - Update catalogue for the native audio fallback and stereo test.
