@@ -2,6 +2,8 @@
 
 ## 2026-12-03
 
+- Added the Character section and its first article, “Names.”
+
 - Added Worldbuilding to the encyclopedia, starting with “An Idea Is Born.”
 
 - Gave the encyclopedia an ice-blue, navy, and teal palette and corrected its studio logo link.
