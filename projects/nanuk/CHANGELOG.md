@@ -2,6 +2,8 @@
 
 ## 2026-12-03
 
+- Added Worldbuilding to the encyclopedia, starting with “An Idea Is Born.”
+
 - Gave the encyclopedia an ice-blue, navy, and teal palette and corrected its studio logo link.
 
 - Added a snow-capped mountain icon to the project splash page and browser tabs.
