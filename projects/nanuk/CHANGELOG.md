@@ -2,6 +2,8 @@
 
 ## 2026-12-03
 
+- Added the first working map of Qaanaaluk to The Land and linked it from Geographic Anchor.
+
 - Added Norval Morrisseau’s Wendigo painting to its encyclopedia entry and “The North Endures” to The Land.
 
 - Added the original “The North Endures” splash to the landing page and the Nanuk pinup to his encyclopedia profile.
