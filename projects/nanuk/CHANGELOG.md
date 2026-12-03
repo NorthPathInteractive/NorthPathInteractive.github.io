@@ -2,6 +2,8 @@
 
 ## 2026-12-03
 
+- Added 16 Character, Worldbuilding, and Writing articles, including the Qaanaaluk village bible, Wendigo, and two drafts of “The Ice Beckons.”
+
 - Added the Character section and its first article, “Names.”
 
 - Added Worldbuilding to the encyclopedia, starting with “An Idea Is Born.”
