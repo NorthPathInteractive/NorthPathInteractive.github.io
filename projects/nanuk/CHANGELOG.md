@@ -2,6 +2,8 @@
 
 ## 2026-12-03
 
+- Added Norval Morrisseau’s Wendigo painting to its encyclopedia entry and “The North Endures” to The Land.
+
 - Added the original “The North Endures” splash to the landing page and the Nanuk pinup to his encyclopedia profile.
 
 - Added 16 Character, Worldbuilding, and Writing articles, including the Qaanaaluk village bible, Wendigo, and two drafts of “The Ice Beckons.”
