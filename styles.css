@@ -41,3 +41,10 @@ dialog.comic-preview{width:min(920px,calc(100% - 32px))}.comic-preview .detail-i
   border-top: 1px solid var(--line);
   margin-top: 1.75rem;
 }
+
+.nanuk-hero-mark {
+  container-type: inline-size;
+  aspect-ratio: 1;
+  border-radius: 19%;
+}
+.nanuk-hero-mark span { font-size: 18cqi; }

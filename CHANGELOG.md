@@ -1,5 +1,7 @@
 ## 2026-12-03 — Nanuk
 
+- Updated the Nanuk tile to open the new project landing page before the world encyclopedia.
+
 - Added a Nanuk tile under In development and the Comics filter, linking to its world encyclopedia.
 
 ## 2026-12-01
