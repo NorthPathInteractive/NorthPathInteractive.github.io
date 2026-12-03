@@ -1,3 +1,7 @@
+## 2026-12-03 — Nanuk
+
+- Added a Nanuk tile under In development and the Comics filter, linking to its world encyclopedia.
+
 ## 2026-12-01
 
 - Updated the C64 Lab listing to player v0.1.6.

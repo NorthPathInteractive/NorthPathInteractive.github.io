@@ -14,3 +14,30 @@ dialog.comic-preview{width:min(920px,calc(100% - 32px))}.comic-preview .detail-i
 
 /* Featured announcements */
 .announcements{padding:14px 0 48px}.news-heading{margin-bottom:18px}.news-heading h2{font-size:clamp(26px,4vw,38px);letter-spacing:-.045em;margin:9px 0 0}.news-feature{display:grid;grid-template-columns:minmax(180px,34%) 1fr;gap:30px;align-items:center;padding:30px;border-radius:24px;background:radial-gradient(circle at 8% 8%,#9d43de88,transparent 48%),linear-gradient(125deg,#24143d,#101827 75%);color:#fff;overflow:hidden}.news-art{display:block;max-width:300px}.news-art img{width:100%;height:auto;filter:drop-shadow(0 14px 22px #0006);transition:transform .25s}.news-art:hover img{transform:rotate(-3deg) scale(1.04)}.news-tag{display:inline-block;color:#ffe0a6;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.news-copy h3{font-size:clamp(28px,4vw,45px);line-height:1.05;letter-spacing:-.05em;margin:13px 0}.news-lead{font-size:19px!important;color:#ffd7fa!important;font-weight:700}.news-copy p{color:#ded8ed;font-size:14px;line-height:1.65;max-width:540px}.news-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:22px}.news-actions a{font-size:12px;font-weight:700;text-decoration:none;padding:13px 16px;border-radius:10px}.news-primary{background:#f5d1ff;color:#261333}.news-secondary{border:1px solid #ffffff75;color:#fff}.news-actions a:hover{text-decoration:underline}@media(max-width:600px){.announcements{padding:0 0 36px}.news-feature{grid-template-columns:1fr;padding:22px;gap:12px}.news-art{width:145px}.news-copy h3{font-size:32px}.news-actions a{flex:1;text-align:center}}
+
+.nanuk-mark {
+  display: grid;
+  place-items: center;
+  color: #f3f8fc;
+  background: radial-gradient(ellipse at 70% 20%, #234c63, #101d32 73%);
+}
+.nanuk-mark span {
+  font-family: Georgia, serif;
+  font-size: clamp(1.45rem, 4vw, 2.5rem);
+  font-weight: bold;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.nanuk-mark:hover span { text-decoration: underline; }
+.nanuk-index {
+  justify-content: flex-start;
+  gap: .75rem 1.5rem;
+  padding: 1rem 0;
+  border-block: 1px solid var(--line);
+}
+.nanuk-page nav a { font-size: .875rem; }
+.nanuk-page .project-about article + article,
+.nanuk-page .project-about section {
+  border-top: 1px solid var(--line);
+  margin-top: 1.75rem;
+}
