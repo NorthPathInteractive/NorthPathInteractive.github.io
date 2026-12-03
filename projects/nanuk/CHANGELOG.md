@@ -2,6 +2,8 @@
 
 ## 2026-12-03
 
+- Gave the encyclopedia an ice-blue, navy, and teal palette and corrected its studio logo link.
+
 - Added a snow-capped mountain icon to the project splash page and browser tabs.
 
 - Added a project landing page with a link into the world encyclopedia.
