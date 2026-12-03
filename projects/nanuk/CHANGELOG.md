@@ -2,6 +2,8 @@
 
 ## 2026-12-03
 
+- Added “Welcome to the World of Nanuk” as the encyclopedia’s opening and linked to it from the Nanuk project page.
+
 - Added the first working map of Qaanaaluk to The Land and linked it from Geographic Anchor.
 
 - Added Norval Morrisseau’s Wendigo painting to its encyclopedia entry and “The North Endures” to The Land.
