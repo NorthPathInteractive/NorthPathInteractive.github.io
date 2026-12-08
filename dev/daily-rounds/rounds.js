@@ -9,6 +9,14 @@ const trackedSites = [
     note: 'Carleton Place · Super Nintendo games, newest additions first.',
     linkLabel: 'Open newest listings',
   },
+  {
+    id: 'retro-room-n64',
+    name: 'The Retro Room · Nintendo 64',
+    category: 'stores',
+    url: 'https://www.theretroroom.ca/collections/nintendo-64?filter.v.price.gte=&filter.v.price.lte=&sort_by=created-descending',
+    note: 'Carleton Place · Nintendo 64 games, newest additions first.',
+    linkLabel: 'Open newest listings',
+  },
 ];
 
 const legacyStorageKey = 'north-path.daily-rounds.v1';

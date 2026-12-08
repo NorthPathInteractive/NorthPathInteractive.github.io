@@ -1,5 +1,11 @@
 # Daily Rounds changelog
 
+## v0.2.1 · December 8, 2026
+
+### Added
+
+- Added The Retro Room’s Nintendo 64 collection, sorted by newest additions.
+
 ## v0.2.0 · December 8, 2026
 
 ### Changed
