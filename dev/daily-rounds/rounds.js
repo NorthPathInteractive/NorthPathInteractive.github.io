@@ -17,6 +17,14 @@ const trackedSites = [
     note: 'Carleton Place · Nintendo 64 games, newest additions first.',
     linkLabel: 'Open newest listings',
   },
+  {
+    id: 'retro-room-nes',
+    name: 'The Retro Room · NES',
+    category: 'stores',
+    url: 'https://www.theretroroom.ca/collections/nintendo-entertainment-system?filter.v.price.gte=&filter.v.price.lte=&sort_by=created-descending',
+    note: 'Carleton Place · Nintendo Entertainment System games, newest additions first.',
+    linkLabel: 'Open newest listings',
+  },
 ];
 
 const legacyStorageKey = 'north-path.daily-rounds.v1';
