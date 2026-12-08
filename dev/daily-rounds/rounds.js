@@ -71,6 +71,12 @@ const trackedSites = [
     category: 'stores',
     url: 'https://gtgames.ca/collections/gameboy-advanced',
   },
+  {
+    id: 'gt-games-n64',
+    name: 'GT Games · Nintendo 64',
+    category: 'stores',
+    url: 'https://gtgames.ca/collections/n64',
+  },
 ];
 
 const legacyStorageKey = 'north-path.daily-rounds.v1';

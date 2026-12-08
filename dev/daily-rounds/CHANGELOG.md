@@ -1,5 +1,11 @@
 # Daily Rounds changelog
 
+## v0.2.8 · December 8, 2026
+
+### Added
+
+- Added GT Games’ Nintendo 64 collection as a daily check-in.
+
 ## v0.2.7 · December 8, 2026
 
 ### Added
