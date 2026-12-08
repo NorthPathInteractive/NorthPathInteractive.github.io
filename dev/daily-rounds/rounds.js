@@ -33,6 +33,14 @@ const trackedSites = [
     note: 'Carleton Place · Game Boy games, newest additions first.',
     linkLabel: 'Open newest listings',
   },
+  {
+    id: 'retro-room-gba',
+    name: 'The Retro Room · Game Boy Advance',
+    category: 'stores',
+    url: 'https://www.theretroroom.ca/collections/gameboy-advance?filter.v.price.gte=&filter.v.price.lte=&sort_by=created-descending',
+    note: 'Carleton Place · Game Boy Advance games, newest additions first.',
+    linkLabel: 'Open newest listings',
+  },
 ];
 
 const legacyStorageKey = 'north-path.daily-rounds.v1';
