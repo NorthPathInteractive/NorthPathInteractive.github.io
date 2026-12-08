@@ -1,5 +1,12 @@
 # Daily Rounds changelog
 
+## v0.2.0 · December 8, 2026
+
+### Changed
+
+- The site now ships a single list of tracked links for every browser and device, starting with The Retro Room’s newest SNES listings.
+- Check-ins stay browser-local. Existing check-ins for The Retro Room carry over on the same browser.
+
 ## v0.1.0 · December 8, 2026
 
 ### Added
