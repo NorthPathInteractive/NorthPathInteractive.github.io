@@ -1,5 +1,11 @@
 # Daily Rounds changelog
 
+## v0.2.3 · December 8, 2026
+
+### Added
+
+- Added The Retro Room’s Game Boy collection, sorted by newest additions.
+
 ## v0.2.2 · December 8, 2026
 
 ### Added

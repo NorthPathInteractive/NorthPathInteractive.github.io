@@ -25,6 +25,14 @@ const trackedSites = [
     note: 'Carleton Place · Nintendo Entertainment System games, newest additions first.',
     linkLabel: 'Open newest listings',
   },
+  {
+    id: 'retro-room-game-boy',
+    name: 'The Retro Room · Game Boy',
+    category: 'stores',
+    url: 'https://www.theretroroom.ca/collections/gameboy?filter.v.price.gte=&filter.v.price.lte=&sort_by=created-descending',
+    note: 'Carleton Place · Game Boy games, newest additions first.',
+    linkLabel: 'Open newest listings',
+  },
 ];
 
 const legacyStorageKey = 'north-path.daily-rounds.v1';
