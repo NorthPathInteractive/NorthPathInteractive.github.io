@@ -1,5 +1,11 @@
 # Daily Rounds changelog
 
+## v0.2.6 · December 8, 2026
+
+### Added
+
+- Added GT Games’ Sega Genesis collection as a daily check-in.
+
 ## v0.2.5 · December 8, 2026
 
 ### Added

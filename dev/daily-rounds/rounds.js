@@ -53,6 +53,12 @@ const trackedSites = [
     category: 'stores',
     url: 'https://gtgames.ca/collections/nes',
   },
+  {
+    id: 'gt-games-genesis',
+    name: 'GT Games · Genesis',
+    category: 'stores',
+    url: 'https://gtgames.ca/collections/genesis',
+  },
 ];
 
 const legacyStorageKey = 'north-path.daily-rounds.v1';
