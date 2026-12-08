@@ -1,5 +1,11 @@
 # Daily Rounds changelog
 
+## v0.2.7 · December 8, 2026
+
+### Added
+
+- Added GT Games’ Game Boy Color and Game Boy Advance collections as separate daily check-ins.
+
 ## v0.2.6 · December 8, 2026
 
 ### Added

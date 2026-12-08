@@ -59,6 +59,18 @@ const trackedSites = [
     category: 'stores',
     url: 'https://gtgames.ca/collections/genesis',
   },
+  {
+    id: 'gt-games-gbc',
+    name: 'GT Games · Game Boy Color',
+    category: 'stores',
+    url: 'https://gtgames.ca/collections/gameboy-color',
+  },
+  {
+    id: 'gt-games-gba',
+    name: 'GT Games · Game Boy Advance',
+    category: 'stores',
+    url: 'https://gtgames.ca/collections/gameboy-advanced',
+  },
 ];
 
 const legacyStorageKey = 'north-path.daily-rounds.v1';
