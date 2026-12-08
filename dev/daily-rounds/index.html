@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f8f7fc">
+  <meta name="description" content="A daily checklist for the stores and news sites you follow.">
+  <title>Daily Rounds | North Path Interactive</title>
+  <link rel="icon" type="image/webp" href="../../assets/north-path-logo.webp">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="rounds.css">
+  <script src="rounds.js" defer></script>
+</head>
+<body class="rounds">
+  <a class="skip-link" href="#main">Skip to checklist</a>
+  <div class="shell">
+    <header>
+      <a class="brand" href="../../"><img src="../../assets/north-path-logo.webp" width="1536" height="1024" alt="North Path Interactive"></a>
+      <a class="home" href="../../">Studio home</a>
+    </header>
+    <main id="main">
+      <section class="rounds-hero" aria-labelledby="title">
+        <div>
+          <p class="rounds-date" id="today"></p>
+          <h1 id="title">Daily Rounds</h1>
+          <p class="intro">A daily checklist for the stores and news sites you follow.</p>
+        </div>
+        <div class="progress-panel">
+          <label for="progress">Today’s progress</label>
+          <p id="progress-text">0 of 1 checked</p>
+          <progress id="progress" value="0" max="1" aria-describedby="progress-text"></progress>
+        </div>
+      </section>
+      <noscript><p>Enable JavaScript to use the checklist. <a href="https://www.theretroroom.ca/collections/super-nintendo?filter.v.price.gte=&amp;filter.v.price.lte=&amp;sort_by=created-descending" target="_blank" rel="noopener noreferrer">Open The Retro Room in a new tab</a>.</p></noscript>
+      <div id="checklist" hidden>
+        <div class="rounds-toolbar">
+          <div class="rounds-filters" role="group" aria-label="Filter by category">
+            <button type="button" data-category="all" aria-pressed="true">All sites</button>
+            <button type="button" data-category="stores" aria-pressed="false">Stores</button>
+            <button type="button" data-category="news" aria-pressed="false">News</button>
+          </div>
+          <button class="button primary" id="add-site" type="button">Add site</button>
+        </div>
+        <p class="sr-only" id="status" role="status"></p>
+        <p class="storage-error" id="storage-error" role="status" hidden>Your browser couldn’t save changes. Keep this tab open to retain this session’s checklist.</p>
+        <section class="rounds-list" aria-labelledby="pending-title">
+          <h2 id="pending-title">To check <span id="pending-count"></span></h2>
+          <ul id="pending"></ul>
+          <p class="empty-state" id="pending-empty" hidden></p>
+        </section>
+        <section class="rounds-list" aria-labelledby="checked-title">
+          <h2 id="checked-title">Checked today <span id="checked-count"></span></h2>
+          <ul id="checked"></ul>
+          <p class="empty-state" id="checked-empty" hidden>Sites you mark checked will appear here.</p>
+        </section>
+      </div>
+      <details class="release">
+        <summary>What’s new in v0.1.0</summary>
+        <p>The dev build starts with The Retro Room’s SNES collection and supports daily check-ins and custom links. <a href="https://github.com/NorthPathInteractive/NorthPathInteractive.github.io/blob/main/dev/daily-rounds/CHANGELOG.md">Daily Rounds changelog</a></p>
+      </details>
+    </main>
+    <footer><p>Your list and check-ins are saved in this browser.</p><span>Dev preview · v0.1.0</span></footer>
+  </div>
+  <dialog id="site-editor" aria-labelledby="editor-title">
+    <form id="site-form">
+      <h2 id="editor-title">Add site</h2>
+      <label for="site-name">Name</label>
+      <input id="site-name" name="name" required maxlength="100" placeholder="Store or news site" autofocus>
+      <label for="site-url">Page URL</label>
+      <input id="site-url" name="url" type="url" required placeholder="https://example.com/new-arrivals">
+      <label for="site-category">Category</label>
+      <select id="site-category" name="category"><option value="stores">Stores</option><option value="news">News</option></select>
+      <label for="site-note">What to look for <span>(optional)</span></label>
+      <textarea id="site-note" name="note" maxlength="300" rows="2" placeholder="New arrivals, headlines, or anything you want to check"></textarea>
+      <div class="editor-actions">
+        <button class="button" id="cancel-site" type="button">Cancel</button>
+        <button class="button primary" type="submit">Save site</button>
+      </div>
+    </form>
+  </dialog>
+  <template id="site-card">
+    <li class="site-card">
+      <article>
+        <div class="site-content">
+          <div class="site-meta"><span class="site-category"></span><span class="site-host"></span></div>
+          <h3></h3>
+          <p class="site-note"></p>
+          <p class="last-checked"></p>
+        </div>
+        <div class="site-controls">
+          <div class="site-actions">
+            <a class="button primary site-link" target="_blank" rel="noopener noreferrer"></a>
+            <button class="button site-check" type="button"></button>
+          </div>
+          <button class="site-edit" type="button">Edit</button>
+        </div>
+      </article>
+    </li>
+  </template>
+</body>
+</html>
