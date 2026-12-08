@@ -1,5 +1,11 @@
 # Daily Rounds changelog
 
+## v0.2.5 · December 8, 2026
+
+### Added
+
+- Added GT Games’ SNES and NES collections as separate daily check-ins.
+
 ## v0.2.4 · December 8, 2026
 
 ### Added

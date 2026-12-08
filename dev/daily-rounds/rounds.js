@@ -41,6 +41,18 @@ const trackedSites = [
     note: 'Carleton Place · Game Boy Advance games, newest additions first.',
     linkLabel: 'Open newest listings',
   },
+  {
+    id: 'gt-games-snes',
+    name: 'GT Games · SNES',
+    category: 'stores',
+    url: 'https://gtgames.ca/collections/snes',
+  },
+  {
+    id: 'gt-games-nes',
+    name: 'GT Games · NES',
+    category: 'stores',
+    url: 'https://gtgames.ca/collections/nes',
+  },
 ];
 
 const legacyStorageKey = 'north-path.daily-rounds.v1';
