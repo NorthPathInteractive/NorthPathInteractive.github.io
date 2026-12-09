@@ -1,3 +1,7 @@
+## 2026-12-08 — Daily Rounds
+
+- Added Daily Rounds to the homepage navigation and gave the checklist a top-level route.
+
 ## 2026-12-03 — Nanuk
 
 - Added the Arctic mountain artwork to the Nanuk tile.

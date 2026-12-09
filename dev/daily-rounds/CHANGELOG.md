@@ -1,5 +1,11 @@
 # Daily Rounds changelog
 
+## v0.2.9 · December 8, 2026
+
+### Changed
+
+- Created a permanent public route for Daily Rounds and linked it from North Path Interactive’s homepage.
+
 ## v0.2.8 · December 8, 2026
 
 ### Added
