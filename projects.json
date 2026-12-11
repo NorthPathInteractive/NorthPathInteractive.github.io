@@ -7,8 +7,8 @@
     "type": "Stereo sequencer & sampler",
     "version": "1.0.0",
     "description": "Send a tone from ear to ear, drop in your own samples, and build patterns with vibrato and alternating echoes.",
-    "url": "https://northpathinteractive.github.io/projects/pong-machine/",
-    "action": "Open Pong Machine"
+    "url": "https://northpathinteractive.github.io/projects/pong-machine/about/",
+    "action": "About Pong Machine"
   },
   {
     "id": "basement-tv",

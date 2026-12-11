@@ -1,5 +1,6 @@
 ## 2026-12-10 — Pong Machine
 
+- The Pong Machine card and icon open a [project intro page](projects/pong-machine/about/) with a launch button and quick-start instructions.
 - Added [Pong Machine](projects/pong-machine/) to Completed projects and the Music filter. The former Kaleidoscope address redirects to the standalone app.
 
 ## 2026-12-08 — Daily Rounds
