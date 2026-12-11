@@ -1,4 +1,5 @@
 import {PongAudio, renderTone} from './audio.js';
+import {Aftercurrent} from './aftercurrent.js';
 
 const $ = id => document.getElementById(id);
 const letters = ['A', 'B', 'C', 'D'];
@@ -29,12 +30,14 @@ const factory = {
 // Keep existing patterns and samples available after the move to a standalone URL.
 const storageKey = 'kaleidoscope.pong-machine.v1';
 const settings = {...factory.first.settings};
+const layerSettings = {mix: 50, orbit: 100, speed: 17, color: 52, halo: 68, root: 110};
 let tones = factory.first.tones.map(item => ({...item}));
 let steps = factory.first.steps.map(row => new Set(row));
 try {
   const state = JSON.parse(localStorage.getItem(storageKey));
   if (state?.tones.length === 4 && state.steps.length === 4) {
     Object.assign(settings, state.settings);
+    Object.assign(layerSettings, state.layerSettings);
     tones = state.tones;
     steps = state.steps.map(row => new Set(row));
   }
@@ -44,12 +47,13 @@ const samples = Array(4).fill(null);
 const cache = Array(4).fill(null);
 let selected = 0, audio, context, starting, timer, next, stepIndex, running = false;
 let visualEvents = [], playheadEvents = [], activeStep = -1;
-let saveTimer, transportRequest = 0;
+let saveTimer, transportRequest = 0, layerRequest = 0;
+let layer;
 function save() {
   clearTimeout(saveTimer);
   saveTimer = setTimeout(() => {
     try {
-      localStorage.setItem(storageKey, JSON.stringify({settings, tones, steps: steps.map(row => [...row])}));
+      localStorage.setItem(storageKey, JSON.stringify({settings, layerSettings, tones, steps: steps.map(row => [...row])}));
     } catch { $('status').textContent = 'Browser storage is unavailable.'; }
   }, 130);
 }
@@ -66,6 +70,12 @@ const fx = [
   ['width','Stereo width',0,100,1,'%'], ['echo','Echo mix',0,100,1,'%'],
   ['echoTime','Echo time',40,1200,1,' ms'], ['feedback','Echo feedback',0,78,1,'%'],
   ['room','Space',0,100,1,'%'], ['volume','Master level',0,100,1,'%']
+];
+
+const layerFields = [
+  ['mix','Layer level',0,100,1,'%'], ['orbit','Orbit width',0,100,1,'%'],
+  ['speed','Orbit speed',0,100,1,'%'], ['color','Brightness',0,100,1,'%'],
+  ['halo','Shimmer',0,100,1,'%'], ['root','Root frequency',55,220,1,' Hz']
 ];
 
 const redrawControls = [];
@@ -115,7 +125,11 @@ function mountControls(target, fields, model, onChange) {
 
 mountControls('clock', clock, () => settings, () => {});
 mountControls('tone-controls', toneFields, () => tones[selected], () => { cache[selected] = null; });
-mountControls('fx-controls', fx, () => settings, () => audio?.apply(settings));
+mountControls('fx-controls', fx, () => settings, () => {
+  audio?.apply(settings);
+  layer?.apply(layerSettings, settings.volume);
+});
+mountControls('layer-controls', layerFields, () => layerSettings, () => layer?.apply(layerSettings, settings.volume));
 
 const slotControls = [];
 const stepButtons = [];
@@ -289,6 +303,32 @@ function stop() {
   $('signal').textContent = 'READY';
 }
 
+const layerButton = $('layer-toggle');
+function muteLayer() {
+  layerRequest++;
+  layer?.stop();
+  layer = undefined;
+  layerButton.setAttribute('aria-pressed', 'false');
+  layerButton.textContent = 'Start soundscape';
+}
+
+layerButton.addEventListener('click', async () => {
+  if (layer) { muteLayer(); return; }
+  const request = ++layerRequest;
+  layerButton.disabled = true;
+  try {
+    await ready();
+    if (request !== layerRequest) return;
+    layer = new Aftercurrent(context, audio.compressor, layerSettings, settings.volume);
+    layerButton.setAttribute('aria-pressed', 'true');
+    layerButton.textContent = 'Mute soundscape';
+  } catch (error) {
+    $('status').textContent = error.message;
+  } finally {
+    layerButton.disabled = false;
+  }
+});
+
 $('play').addEventListener('click', async () => {
   if (running) { stop(); return; }
   const request = ++transportRequest;
@@ -311,14 +351,20 @@ $('play').addEventListener('click', async () => {
   }
 });
 $('hit').addEventListener('click', () => audition(selected));
-$('stop').addEventListener('click', stop);
+$('stop').addEventListener('click', () => {
+  muteLayer();
+  stop();
+});
 document.addEventListener('keydown', event => {
   if (event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.target.closest('input,select,button,textarea,a')) return;
   const slot = ['1','2','3','4'].indexOf(event.key);
   if (slot >= 0) audition(slot);
 });
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden && running) stop();
+  if (document.hidden) {
+    muteLayer();
+    if (running) stop();
+  }
 });
 
 function markStep(index) {
@@ -441,7 +487,7 @@ function draw() {
   visualEvents = visualEvents.filter(event => now - event.at < .72);
   const active = visualEvents.filter(event => event.at <= now);
   const latest = active.reduce((last, event) => !last || event.at > last.at ? event : last, null);
-  const signal = latest ? (latest.right ? 'PING / R' : 'PONG / L') : running ? 'RUNNING' : 'READY';
+  const signal = latest ? (latest.right ? 'PING / R' : 'PONG / L') : running ? 'RUNNING' : layer ? 'AFTERCURRENT' : 'READY';
   if ($('signal').textContent !== signal) $('signal').textContent = signal;
   ctx.clearRect(0, 0, width, height);
   ctx.strokeStyle = '#88a69133';
@@ -474,6 +520,23 @@ function draw() {
       else ctx.lineTo(x, y);
     }
     ctx.stroke();
+  }
+  if (layer) {
+    const phase = reduced.matches ? 0 : now * (.45 + layerSettings.speed / 90);
+    const orbit = layerSettings.orbit / 100;
+    ctx.strokeStyle = '#c4b8ff';
+    ctx.globalAlpha = .16 + layerSettings.mix / 270;
+    for (let ribbon = 0; ribbon < 3; ribbon++) {
+      ctx.beginPath();
+      for (let x = 0; x <= width; x += 3) {
+        const position = x / width * Math.PI * 2;
+        const contour = Math.sin(position * 1.8 + phase * (ribbon % 2 ? -1 : 1) + ribbon * 2);
+        const y = height / 2 + contour * height * (.065 + orbit * .085) * Math.sin(position / 2);
+        if (x === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.stroke();
+    }
   }
   if (!reduced.matches) active.forEach(event => {
     const age = (now - event.at) / .72;

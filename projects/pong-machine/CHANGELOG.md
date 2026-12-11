@@ -1,5 +1,12 @@
 # Pong Machine
 
+## v1.2.0 — 2026-12-10
+
+### Added
+
+- Added Aftercurrent, a second soundscape with slowly drifting glass tones and a stereo shimmer effect. Play it solo or layer it with a pattern.
+- Added independent level, orbit width, orbit speed, brightness, shimmer and tuning controls.
+
 ## v1.1.0 — 2026-12-10
 
 ### Changed

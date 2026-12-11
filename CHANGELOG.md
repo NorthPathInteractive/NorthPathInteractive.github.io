@@ -1,5 +1,6 @@
 ## 2026-12-10 — Pong Machine
 
+- Updated the Pong Machine listing to v1.2.0 for [Aftercurrent](projects/pong-machine/about/), a second soundscape that can play alongside the sequencer.
 - Updated the Pong Machine listing to v1.1.0 for the new [hardware-inspired interface](projects/pong-machine/about/).
 - The Pong Machine card and icon open a [project intro page](projects/pong-machine/about/) with a launch button and quick-start instructions.
 - Added [Pong Machine](projects/pong-machine/) to Completed projects and the Music filter. The former Kaleidoscope address redirects to the standalone app.
