@@ -351,10 +351,12 @@ $('play').addEventListener('click', async () => {
   }
 });
 $('hit').addEventListener('click', () => audition(selected));
-$('stop').addEventListener('click', () => {
+function stopAll() {
   muteLayer();
   stop();
-});
+}
+$('stop').addEventListener('click', stopAll);
+$('aftercurrent-stop').addEventListener('click', stopAll);
 document.addEventListener('keydown', event => {
   if (event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.target.closest('input,select,button,textarea,a')) return;
   const slot = ['1','2','3','4'].indexOf(event.key);
@@ -464,22 +466,116 @@ drop.addEventListener('drop', event => {
   importTone(event.dataTransfer.files[0], selected);
 });
 
-const canvas = $('scope');
-const ctx = canvas.getContext('2d');
+const faces = [
+  {tab: $('pong-tab'), panel: $('pong-panel'), hash: ''},
+  {tab: $('aftercurrent-tab'), panel: $('aftercurrent-panel'), hash: '#aftercurrent'}
+];
+let faceIndex = 0;
+
+function showFace(index, focusTab = false, updateURL = true) {
+  faceIndex = index;
+  for (const [i, {tab, panel}] of faces.entries()) {
+    const active = i === index;
+    tab.setAttribute('aria-selected', String(active));
+    tab.tabIndex = active ? 0 : -1;
+    panel.hidden = !active;
+  }
+  const face = faces[index];
+  if (focusTab) face.tab.focus();
+  if (updateURL && location.hash !== face.hash) {
+    history.replaceState(null, '', location.pathname + location.search + face.hash);
+  }
+}
+function showLinkedFace() {
+  showFace(location.hash === '#aftercurrent' ? 1 : 0, false, false);
+}
+showLinkedFace();
+window.addEventListener('hashchange', showLinkedFace);
+
+for (const [i, {tab, panel}] of faces.entries()) {
+  tab.addEventListener('click', () => showFace(i));
+  tab.addEventListener('keydown', event => {
+    const destination = {ArrowLeft: 1 - i, ArrowRight: 1 - i, Home: 0, End: 1}[event.key];
+    if (destination === undefined) return;
+    event.preventDefault();
+    showFace(destination, true);
+  });
+
+  let touchStart;
+  const face = panel.querySelector('.swipe-face');
+  face.addEventListener('pointerdown', event => {
+    if (event.pointerType === 'mouse' || !event.isPrimary || event.target.closest('button, a, input, select')) return;
+    touchStart = {id: event.pointerId, x: event.clientX, y: event.clientY};
+    face.setPointerCapture(event.pointerId);
+  });
+  face.addEventListener('pointerup', event => {
+    if (event.pointerId !== touchStart?.id) return;
+    const dx = event.clientX - touchStart.x;
+    const dy = event.clientY - touchStart.y;
+    touchStart = undefined;
+    if (Math.abs(dx) < 44 || Math.abs(dx) < 1.25 * Math.abs(dy)) return;
+    showFace(Math.max(0, Math.min(faces.length - 1, i + (dx < 0 ? 1 : -1))));
+  });
+  face.addEventListener('pointercancel', () => { touchStart = undefined; });
+}
+
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-let width, height;
-new ResizeObserver(() => {
-  const scale = Math.min(devicePixelRatio, 2);
-  width = canvas.clientWidth;
-  height = canvas.clientHeight;
-  canvas.width = Math.round(width * scale);
-  canvas.height = Math.round(height * scale);
-  ctx.setTransform(scale, 0, 0, scale, 0, 0);
-}).observe(canvas);
+
+function fitCanvas(id) {
+  const canvas = $(id);
+  const ctx = canvas.getContext('2d');
+  const display = {ctx, width: 0, height: 0};
+  new ResizeObserver(() => {
+    const scale = Math.min(devicePixelRatio, 2);
+    display.width = canvas.clientWidth;
+    display.height = canvas.clientHeight;
+    canvas.width = Math.round(display.width * scale);
+    canvas.height = Math.round(display.height * scale);
+    ctx.setTransform(scale, 0, 0, scale, 0, 0);
+  }).observe(canvas);
+  return display;
+}
+const pingDisplay = fitCanvas('scope');
+const orbitDisplay = fitCanvas('aftercurrent-scope');
+const orbitColors = ['#e5ef72', '#f7e8a3', '#d3a6fd', '#b67ce4', '#ecc6ff'];
+
+function drawOrbit(time) {
+  const {ctx, width, height} = orbitDisplay;
+  if (!width || !height) return;
+  ctx.clearRect(0, 0, width, height);
+  const phase = layer && !reduced.matches ? time * (.36 + layerSettings.speed / 75) : 0;
+  const spread = layerSettings.orbit / 100;
+  const brightness = layerSettings.halo / 100;
+  for (const [i, color] of orbitColors.entries()) {
+    const angle = phase * (1 + i * .135) + i * 1.22;
+    const x = width * (.5 + Math.cos(angle) * (.065 + spread * .22));
+    const y = height * (.5 + Math.sin(angle * .7) * .14);
+    const radius = Math.min(width, height) * (.035 + i * .012);
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 1.2;
+    ctx.globalAlpha = layer ? .27 + brightness * .27 : .24;
+    ctx.beginPath();
+    ctx.ellipse(width / 2, height / 2, width * (.23 + i * .036), height * (.17 + i * .034), (i - 2) * .16, 0, Math.PI * 2);
+    ctx.stroke();
+    const glow = ctx.createRadialGradient(x, y, 0, x, y, radius * 2.4);
+    glow.addColorStop(0, color);
+    glow.addColorStop(1, 'transparent');
+    ctx.fillStyle = glow;
+    ctx.globalAlpha = layer ? .60 : .26;
+    ctx.beginPath();
+    ctx.arc(x, y, radius * 2.4, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.globalAlpha = layer ? .92 : .62;
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.arc(x, y, radius * .30, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.globalAlpha = 1;
+}
 
 function draw() {
   requestAnimationFrame(draw);
-  if (!width || !height) return;
   const now = context?.currentTime ?? 0;
   const readySteps = playheadEvents.filter(event => event.at <= now);
   if (readySteps.length) markStep(readySteps.at(-1).step);
@@ -489,6 +585,14 @@ function draw() {
   const latest = active.reduce((last, event) => !last || event.at > last.at ? event : last, null);
   const signal = latest ? (latest.right ? 'PING / R' : 'PONG / L') : running ? 'RUNNING' : layer ? 'AFTERCURRENT' : 'READY';
   if ($('signal').textContent !== signal) $('signal').textContent = signal;
+  const orbitSignal = layer ? 'IN MOTION' : 'STILL';
+  if ($('layer-signal').textContent !== orbitSignal) $('layer-signal').textContent = orbitSignal;
+  if (faceIndex === 1) {
+    drawOrbit(now);
+    return;
+  }
+  const {ctx, width, height} = pingDisplay;
+  if (!width || !height) return;
   ctx.clearRect(0, 0, width, height);
   ctx.strokeStyle = '#88a69133';
   ctx.lineWidth = 1;
@@ -520,23 +624,6 @@ function draw() {
       else ctx.lineTo(x, y);
     }
     ctx.stroke();
-  }
-  if (layer) {
-    const phase = reduced.matches ? 0 : now * (.45 + layerSettings.speed / 90);
-    const orbit = layerSettings.orbit / 100;
-    ctx.strokeStyle = '#c4b8ff';
-    ctx.globalAlpha = .16 + layerSettings.mix / 270;
-    for (let ribbon = 0; ribbon < 3; ribbon++) {
-      ctx.beginPath();
-      for (let x = 0; x <= width; x += 3) {
-        const position = x / width * Math.PI * 2;
-        const contour = Math.sin(position * 1.8 + phase * (ribbon % 2 ? -1 : 1) + ribbon * 2);
-        const y = height / 2 + contour * height * (.065 + orbit * .085) * Math.sin(position / 2);
-        if (x === 0) ctx.moveTo(x, y);
-        else ctx.lineTo(x, y);
-      }
-      ctx.stroke();
-    }
   }
   if (!reduced.matches) active.forEach(event => {
     const age = (now - event.at) / .72;

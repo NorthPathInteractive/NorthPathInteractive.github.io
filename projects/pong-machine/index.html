@@ -7,8 +7,8 @@
 <title>Pong Machine · North Path Interactive</title>
 <meta name="description" content="A headphone-first stereo sequencer and sampler with four programmable tone slots, vibrato, and ping-pong effects.">
 <link rel="icon" href="../../assets/icons/pong-machine.svg">
-<link rel="stylesheet" href="pong.css?v=1.2.0">
-<script type="module" src="pong.js?v=1.2.0"></script>
+<link rel="stylesheet" href="pong.css?v=1.2.0-faces">
+<script type="module" src="pong.js?v=1.2.0-faces"></script>
 </head>
 <body>
 <main>
@@ -16,9 +16,13 @@
     <a href="../../">← North Path Interactive</a>
     <span>v1.2.0</span>
   </header>
-  <div class="cabinet">
+  <div class="instrument-tabs" role="tablist" aria-label="Instrument faces">
+    <button id="pong-tab" type="button" role="tab" aria-controls="pong-panel" aria-selected="true">Pong Machine</button>
+    <button id="aftercurrent-tab" type="button" role="tab" aria-controls="aftercurrent-panel" aria-selected="false" tabindex="-1">Aftercurrent</button>
+  </div>
+  <div id="pong-panel" class="cabinet" role="tabpanel" aria-labelledby="pong-tab">
     <div class="faceplate">
-      <section class="hero" aria-labelledby="title">
+      <section class="hero swipe-face" aria-labelledby="title">
         <div class="intro">
           <h1 id="title">Pong<br>Machine</h1>
           <p class="instrument-type">Stereo sequencer &amp; sampler</p>
@@ -33,17 +37,6 @@
           <div class="scope-top"><span>STEREO FIELD</span><span id="signal">READY</span></div>
           <div class="scope-bottom"><span class="left">L / PONG</span><span class="right">R / PING</span></div>
         </div>
-      </section>
-
-      <section class="panel layer-panel" aria-labelledby="layer-title">
-        <div class="section-top">
-          <div>
-            <h2 id="layer-title">Aftercurrent</h2>
-            <p>Bowed-glass tones drift at different speeds. Play them alone or underneath the pattern.</p>
-          </div>
-          <button id="layer-toggle" type="button" aria-pressed="false">Start soundscape</button>
-        </div>
-        <div id="layer-controls" class="controls"></div>
       </section>
 
       <section class="panel" aria-labelledby="sequence-title">
@@ -87,7 +80,29 @@
       </div>
     </div>
   </div>
-  <footer><p><strong>What’s new in v1.2.0.</strong> Aftercurrent adds a second soundscape with its own stereo motion and shimmer. <a href="CHANGELOG.md">Read the Pong Machine changelog</a>.</p><p>Headphones recommended. Patterns, settings and imported tones are saved in this browser. <span id="status" role="status"></span></p></footer>
+  <section id="aftercurrent-panel" class="aftercurrent" role="tabpanel" aria-labelledby="aftercurrent-tab" hidden>
+    <div class="aftercurrent-hero swipe-face">
+      <div>
+        <h1>Aftercurrent</h1>
+        <p class="instrument-type">Bowed-glass soundscape</p>
+        <p class="aftercurrent-description">Follow the tones as they drift around your headphones. Play the soundscape alone or let it move underneath the Pong Machine pattern.</p>
+        <div class="transport">
+          <button id="layer-toggle" type="button" aria-pressed="false">Start soundscape</button>
+          <button id="aftercurrent-stop" type="button">Stop all</button>
+        </div>
+      </div>
+      <div class="aftercurrent-window">
+        <canvas id="aftercurrent-scope" aria-hidden="true"></canvas>
+        <div class="scope-top"><span>ORBIT FIELD</span><span id="layer-signal">STILL</span></div>
+        <div class="scope-bottom"><span>LEFT</span><span>RIGHT</span></div>
+      </div>
+    </div>
+    <section class="layer-panel" aria-labelledby="layer-title">
+      <h2 id="layer-title">Soundscape controls</h2>
+      <div id="layer-controls" class="controls"></div>
+    </section>
+  </section>
+  <footer><p><strong>What’s new in v1.2.0.</strong> Swipe between the granite-and-maple Pong Machine and the lemon-and-grape Aftercurrent soundscape. <a href="CHANGELOG.md">Read the Pong Machine changelog</a>.</p><p>Headphones recommended. Patterns, settings and imported tones are saved in this browser. <span id="status" role="status"></span></p></footer>
 </main>
 </body>
 </html>

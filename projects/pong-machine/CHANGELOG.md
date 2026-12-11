@@ -6,6 +6,7 @@
 
 - Added Aftercurrent, a second soundscape with slowly drifting glass tones and a stereo shimmer effect. Play it solo or layer it with a pattern.
 - Added independent level, orbit width, orbit speed, brightness, shimmer and tuning controls.
+- Gave Aftercurrent its own lemon-and-grape instrument face and orbit display. Swipe or use the tabs to switch instruments while their sounds keep playing.
 
 ## v1.1.0 — 2026-12-10
 
