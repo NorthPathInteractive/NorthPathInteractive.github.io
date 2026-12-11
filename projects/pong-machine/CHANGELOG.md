@@ -6,6 +6,7 @@
 
 - Restyled the synth with a dark granite faceplate, maple side panels, illuminated steps, and a recessed stereo display.
 - Gave tone and effects controls rotary indicators and timing controls hardware-style faders.
+- Spaced the two-line wordmark for legibility and used engraved-style trigger symbols.
 
 ## v1.0.0 — 2026-12-10
 

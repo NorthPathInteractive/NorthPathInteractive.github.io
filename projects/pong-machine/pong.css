@@ -67,7 +67,7 @@ h1, h2, p { margin: 0; }
 h1 {
   font-size: clamp(3.35rem, 8.1vw, 7rem);
   font-weight: 850;
-  line-height: .79;
+  line-height: .94;
   letter-spacing: -.091em;
   color: #fff1d6;
   text-shadow: 0 2px #110f0d, 0 0 1px #fff;

@@ -137,7 +137,7 @@ for (const [slot, letter] of letters.entries()) {
   edit.addEventListener('click', () => { selected = slot; refresh(); });
   const fire = document.createElement('button');
   fire.className = 'slot-fire';
-  fire.textContent = '▶';
+  fire.textContent = '▸';
   fire.setAttribute('aria-label', 'Fire tone ' + letter);
   fire.addEventListener('click', () => audition(slot));
   row.append(edit, fire);
