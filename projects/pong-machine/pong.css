@@ -3,7 +3,7 @@
 body{margin:0;background:radial-gradient(ellipse at 60% -15%,#292050 0,transparent 53%),var(--bg);color:var(--text)}
 main{width:min(1160px,100% - 40px);margin:auto}
 .masthead{padding:23px 0;border-bottom:1px solid var(--edge);display:flex;justify-content:space-between;align-items:center;gap:12px}
-.masthead a,footer{color:var(--muted)}
+.masthead a,footer,footer a{color:var(--muted)}
 .masthead span,.scope span{font:700 .75rem/1.2 ui-monospace,monospace;letter-spacing:.09em}
 .masthead span{color:var(--muted);text-align:right}
 .hero{display:grid;grid-template-columns:.75fr 1.25fr;gap:42px;align-items:center;padding:36px 0 29px}
@@ -49,6 +49,7 @@ input[type=range]{width:100%;margin:0;height:25px;accent-color:var(--right);curs
 .drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
 .sample-status{font-size:.8rem;color:var(--muted);min-height:1.45em;margin:5px 0}
 footer{font-size:.83rem;padding:17px 0 28px}
+footer p+p{margin-top:5px}
 #status{color:var(--gold)}
 @media(max-width:760px){main{width:calc(100% - 28px)}.hero,.editors{grid-template-columns:1fr}.hero{gap:20px;padding-top:28px}.scope{height:175px}.panel{padding:14px}.section-top{flex-wrap:wrap;gap:10px}.editors{gap:11px}.masthead span{max-width:140px}.slot-select,.slot-fire{min-width:35px}}
 @media(max-width:370px){.controls,.clock{grid-template-columns:repeat(2,minmax(0,1fr))}}

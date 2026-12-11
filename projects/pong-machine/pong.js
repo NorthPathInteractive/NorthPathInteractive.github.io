@@ -26,6 +26,7 @@ const factory = {
   }
 };
 
+// Keep existing patterns and samples available after the move to a standalone URL.
 const storageKey = 'kaleidoscope.pong-machine.v1';
 const settings = {...factory.first.settings};
 let tones = factory.first.tones.map(item => ({...item}));

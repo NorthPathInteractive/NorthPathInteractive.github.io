@@ -1,3 +1,7 @@
+## 2026-12-10 — Pong Machine
+
+- Added [Pong Machine](projects/pong-machine/) to Completed projects and the Music filter. The former Kaleidoscope address redirects to the standalone app.
+
 ## 2026-12-08 — Daily Rounds
 
 - Added Daily Rounds to the homepage navigation and gave the checklist a top-level route.

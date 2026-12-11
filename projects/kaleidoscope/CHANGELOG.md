@@ -1,5 +1,9 @@
 # Kaleidoscope
 
+## Catalogue update — 2026-12-10
+
+- Moved Pong Machine from the Instrument Library to its own [North Path Interactive app](../pong-machine/). Existing app links redirect to the new page.
+
 ## Audio correction — 2026-11-18
 - Replaced Unicorn Dreams gallery and standalone player source with a newly uploaded, uniquely named copy of the approved low-end-heavy V2 master; no musical changes to that mix.
 - Earlier records and their audio sources remain unchanged. Google Drive public sharing still needs to be enabled.
