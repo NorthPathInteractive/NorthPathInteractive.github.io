@@ -1,0 +1,473 @@
+import {PongAudio, renderTone} from './audio.js';
+
+const $ = id => document.getElementById(id);
+const letters = ['A', 'B', 'C', 'D'];
+const colors = ['#81f0d3', '#f38fc8', '#ffd59d', '#b8a7ff'];
+const tone = {voice: 'sine', pitch: 0, decay: 470, rate: 8.4, depth: 146, drive: 0, color: 7200, level: 68};
+const factory = {
+  first: {
+    settings: {bpm: 88, swing: 8, gap: 218, width: 100, echo: 16, echoTime: 345, feedback: 38, room: 12, volume: 35},
+    tones: [tone, {...tone, voice:'glass', pitch:7, decay:730, depth:85, level:54},
+      {...tone, voice:'sub', pitch:-12, decay:740, rate:5.2, depth:92, level:55},
+      {...tone, voice:'chime', pitch:12, decay:380, depth:54, level:38}],
+    steps: [[0, 6, 10], [4, 14], [8], []]
+  },
+  drift: {
+    settings: {bpm: 66, swing: 21, gap: 382, width: 100, echo: 31, echoTime: 525, feedback: 54, room: 35},
+    tones: [{...tone, pitch:-5, decay:970, rate:4.5, depth:230}, {...tone, voice:'glass', pitch:2, decay:960, level:45},
+      {...tone, voice:'sub', pitch:-17, decay:1200, depth:86, level:47}, {...tone, voice:'chime', pitch:7, level:35}],
+    steps: [[0, 9], [5, 13], [0, 8], [15]]
+  },
+  orbit: {
+    settings: {bpm: 108, swing: 13, gap: 96, width: 90, echo: 27, echoTime: 277, feedback: 45, room: 17},
+    tones: [{...tone, voice:'hollow', decay:210, depth:190, drive:8}, {...tone, voice:'glass', pitch:12, decay:260, level:45},
+      {...tone, voice:'sub', pitch:-12, decay:440, level:60}, {...tone, voice:'chime', pitch:7, decay:200, level:35}],
+    steps: [[0, 3, 7, 10, 14], [2, 5, 11, 15], [0, 8], [6, 13]]
+  }
+};
+
+const storageKey = 'kaleidoscope.pong-machine.v1';
+const settings = {...factory.first.settings};
+let tones = factory.first.tones.map(item => ({...item}));
+let steps = factory.first.steps.map(row => new Set(row));
+try {
+  const state = JSON.parse(localStorage.getItem(storageKey));
+  if (state?.tones.length === 4 && state.steps.length === 4) {
+    Object.assign(settings, state.settings);
+    tones = state.tones;
+    steps = state.steps.map(row => new Set(row));
+  }
+} catch { /* A fresh kit remains available if saved settings cannot be read. */ }
+
+const samples = Array(4).fill(null);
+const cache = Array(4).fill(null);
+let selected = 0, audio, context, starting, timer, next, stepIndex, running = false;
+let visualEvents = [], playheadEvents = [], activeStep = -1;
+let saveTimer, transportRequest = 0;
+function save() {
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(() => {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify({settings, tones, steps: steps.map(row => [...row])}));
+    } catch { $('status').textContent = 'Browser storage is unavailable.'; }
+  }, 130);
+}
+
+const clock = [
+  ['bpm','Tempo',40,200,1,' BPM'], ['swing','Swing',0,45,1,'%'], ['gap','Ping–pong gap',35,1200,1,' ms']
+];
+const toneFields = [
+  ['pitch','Pitch',-36,24,1,' st'], ['decay','Decay',70,2400,1,' ms'],
+  ['rate','Vibrato rate',.2,22,.1,' Hz'], ['depth','Vibrato depth',0,600,1,' ¢'],
+  ['color','Low-pass',180,16000,10,' Hz'], ['drive','Drive',0,60,1,'%'], ['level','Slot level',0,100,1,'%']
+];
+const fx = [
+  ['width','Stereo width',0,100,1,'%'], ['echo','Echo mix',0,100,1,'%'],
+  ['echoTime','Echo time',40,1200,1,' ms'], ['feedback','Echo feedback',0,78,1,'%'],
+  ['room','Space',0,100,1,'%'], ['volume','Master level',0,100,1,'%']
+];
+
+const redrawControls = [];
+function mountControls(target, fields, model, onChange) {
+  for (const [key, label, min, max, increment, unit] of fields) {
+    const wrapper = document.createElement('label');
+    wrapper.className = 'knob';
+    const caption = document.createElement('span');
+    const out = document.createElement('output');
+    caption.append(label, out);
+    const input = document.createElement('input');
+    input.type = 'range';
+    input.min = min;
+    input.max = max;
+    input.step = increment;
+    input.setAttribute('aria-label', label);
+    function refresh() {
+      input.value = model()[key];
+      out.value = input.value + unit;
+      input.setAttribute('aria-valuetext', out.value);
+    }
+    input.addEventListener('input', () => {
+      model()[key] = Number(input.value);
+      refresh();
+      onChange();
+      save();
+    });
+    wrapper.append(caption, input);
+    $(target).append(wrapper);
+    redrawControls.push(refresh);
+  }
+}
+
+mountControls('clock', clock, () => settings, () => {});
+mountControls('tone-controls', toneFields, () => tones[selected], () => { cache[selected] = null; });
+mountControls('fx-controls', fx, () => settings, () => audio?.apply(settings));
+
+const slotControls = [];
+const stepButtons = [];
+for (let i = 0; i < 16; i++) {
+  const tick = document.createElement('span');
+  tick.className = 'tick';
+  tick.dataset.step = i;
+  tick.textContent = i + 1;
+  $('grid').append(tick);
+}
+for (const [slot, letter] of letters.entries()) {
+  const row = document.createElement('div');
+  row.className = 'slot-row';
+  row.style.setProperty('--lane', colors[slot]);
+  const edit = document.createElement('button');
+  edit.className = 'slot-select';
+  edit.textContent = letter;
+  edit.setAttribute('aria-label', 'Edit tone ' + letter);
+  edit.addEventListener('click', () => { selected = slot; refresh(); });
+  const fire = document.createElement('button');
+  fire.className = 'slot-fire';
+  fire.textContent = '▶';
+  fire.setAttribute('aria-label', 'Fire tone ' + letter);
+  fire.addEventListener('click', () => audition(slot));
+  row.append(edit, fire);
+  $('slot-buttons').append(row);
+  slotControls.push(edit);
+  const cells = [];
+  for (let step = 0; step < 16; step++) {
+    const button = document.createElement('button');
+    button.className = 'step' + (step % 4 === 0 ? ' beat' : '');
+    button.dataset.step = step;
+    button.style.setProperty('--lane', colors[slot]);
+    button.setAttribute('aria-label', 'Tone ' + letter + ', step ' + (step + 1));
+    button.addEventListener('click', () => {
+      const rowSteps = steps[slot];
+      if (rowSteps.has(step)) rowSteps.delete(step);
+      else rowSteps.add(step);
+      button.setAttribute('aria-pressed', String(rowSteps.has(step)));
+      save();
+    });
+    $('grid').append(button);
+    cells.push(button);
+  }
+  stepButtons.push(cells);
+}
+
+function refresh() {
+  $('slot-letter').textContent = letters[selected];
+  $('voice').querySelector('[value=sample]').disabled = !samples[selected];
+  const displayVoice = tones[selected].voice;
+  $('voice').value = displayVoice === 'sample' && !samples[selected] ? 'sine' : displayVoice;
+  $('sample-status').textContent = samples[selected]?.name ?? '';
+  slotControls.forEach((button, i) => button.setAttribute('aria-pressed', String(i === selected)));
+  stepButtons.forEach((row, slot) => row.forEach((button, step) => {
+    button.setAttribute('aria-pressed', String(steps[slot].has(step)));
+  }));
+  redrawControls.forEach(redraw => redraw());
+}
+refresh();
+
+$('voice').addEventListener('change', event => {
+  tones[selected].voice = event.target.value;
+  cache[selected] = null;
+  save();
+});
+
+$('preset').addEventListener('change', event => {
+  const preset = factory[event.target.value];
+  if (!preset) return;
+  const volume = settings.volume;
+  Object.assign(settings, preset.settings, {volume});
+  tones = preset.tones.map(item => ({...item}));
+  steps = preset.steps.map(row => new Set(row));
+  cache.fill(null);
+  audio?.apply(settings);
+  refresh();
+  save();
+  event.target.value = '';
+});
+
+$('clear').addEventListener('click', () => {
+  steps.forEach(row => row.clear());
+  refresh();
+  save();
+});
+$('shuffle').addEventListener('click', () => {
+  steps = steps.map((row, slot) => {
+    const choices = Array.from({length:16}, (_, i) => i);
+    const result = new Set();
+    const count = row.size || (slot === 0 ? 4 : 2);
+    for (let i = 0; i < count; i++) {
+      const index = Math.floor(Math.random() * choices.length);
+      result.add(choices.splice(index, 1)[0]);
+    }
+    return result;
+  });
+  refresh();
+  save();
+});
+
+function ready() {
+  if (!starting) {
+    const AudioContext = window.AudioContext || window.webkitAudioContext;
+    if (!AudioContext) return Promise.reject(new Error('Audio is unavailable in this browser.'));
+    try {
+      context = new AudioContext({latencyHint:'interactive'});
+      const resume = context.resume();
+      audio = new PongAudio(context);
+      audio.apply(settings, true);
+      starting = resume.catch(error => {
+        context.close().catch(() => {});
+        starting = audio = context = undefined;
+        throw error;
+      });
+    } catch (error) {
+      context?.close().catch(() => {});
+      starting = audio = context = undefined;
+      return Promise.reject(error);
+    }
+    return starting;
+  }
+  return context.state === 'running' ? starting : context.resume();
+}
+
+function getBuffer(slot) {
+  return cache[slot] ??= renderTone(context, tones[slot], samples[slot]);
+}
+
+function fire(slot, at) {
+  const level = tones[slot].level / 100 * .53;
+  if (!level) return;
+  const leftAt = audio.pair(getBuffer(slot), at, settings, level);
+  const width = settings.width / 100;
+  visualEvents.push({at, pan:width, right:true}, {at:leftAt, pan:-width, right:false});
+}
+
+async function audition(slot) {
+  try {
+    await ready();
+    fire(slot, context.currentTime + .025);
+  } catch (error) {
+    $('status').textContent = error.message;
+  }
+}
+
+function schedule() {
+  const now = context.currentTime;
+  if (next < now) next = now + .02;
+  while (next < now + .09) {
+    const beat = 60 / settings.bpm / 4;
+    const at = next + (stepIndex % 2 ? beat * settings.swing / 100 : 0);
+    for (let slot = 0; slot < steps.length; slot++) {
+      if (steps[slot].has(stepIndex)) fire(slot, at);
+    }
+    playheadEvents.push({at, step:stepIndex});
+    stepIndex = (stepIndex + 1) % 16;
+    next += beat;
+  }
+}
+
+function stop() {
+  transportRequest++;
+  running = false;
+  clearInterval(timer);
+  audio?.stop(settings);
+  visualEvents = [];
+  playheadEvents = [];
+  markStep(-1);
+  $('play').textContent = 'Play pattern';
+  $('signal').textContent = 'READY';
+}
+
+$('play').addEventListener('click', async () => {
+  if (running) { stop(); return; }
+  const request = ++transportRequest;
+  $('play').disabled = true;
+  try {
+    await ready();
+    if (request !== transportRequest) return;
+    for (let slot = 0; slot < tones.length; slot++) getBuffer(slot);
+    running = true;
+    stepIndex = 0;
+    next = context.currentTime + .055;
+    schedule();
+    timer = setInterval(schedule, 22);
+    $('play').textContent = 'Stop pattern';
+  } catch (error) {
+    stop();
+    $('status').textContent = error.message;
+  } finally {
+    $('play').disabled = false;
+  }
+});
+$('hit').addEventListener('click', () => audition(selected));
+$('stop').addEventListener('click', stop);
+document.addEventListener('keydown', event => {
+  if (event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.target.closest('input,select,button,textarea,a')) return;
+  const slot = ['1','2','3','4'].indexOf(event.key);
+  if (slot >= 0) audition(slot);
+});
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden && running) stop();
+});
+
+function markStep(index) {
+  if (index === activeStep) return;
+  document.querySelectorAll('.current').forEach(node => node.classList.remove('current'));
+  if (index >= 0) $('grid').querySelectorAll('[data-step="' + index + '"]').forEach(node => node.classList.add('current'));
+  activeStep = index;
+}
+
+let dbPromise;
+function sampleDB() {
+  return dbPromise ??= new Promise((resolve, reject) => {
+    const request = indexedDB.open(storageKey, 1);
+    request.onupgradeneeded = () => request.result.createObjectStore('tones');
+    request.onsuccess = () => resolve(request.result);
+    request.onerror = () => reject(request.error);
+  });
+}
+async function restoreSamples() {
+  const db = await sampleDB();
+  await new Promise((resolve, reject) => {
+    const transaction = db.transaction('tones');
+    const cursor = transaction.objectStore('tones').openCursor();
+    cursor.onsuccess = () => {
+      const item = cursor.result;
+      if (!item) return;
+      if (!samples[item.key]) {
+        samples[item.key] = item.value;
+        cache[item.key] = null;
+      }
+      item.continue();
+    };
+    transaction.oncomplete = resolve;
+    transaction.onabort = () => reject(transaction.error);
+  });
+  refresh();
+}
+restoreSamples().catch(() => { $('status').textContent = 'Sample storage is unavailable.'; });
+
+const imports = [0, 0, 0, 0];
+async function importTone(file, slot) {
+  if (!file) return;
+  const ticket = ++imports[slot];
+  $('status').textContent = 'Reading ' + file.name + '…';
+  try {
+    if (file.size > 32 * 1024 * 1024) throw new Error('Choose an audio file under 32 MB.');
+    // Decode independently so dropping a file does not start the audio transport.
+    const decoder = new OfflineAudioContext(1, 1, 44100);
+    const decoded = await decoder.decodeAudioData(await file.arrayBuffer());
+    const length = Math.min(decoded.length, decoded.sampleRate * 8);
+    const data = new Float32Array(length);
+    for (let channel = 0; channel < decoded.numberOfChannels; channel++) {
+      const input = decoded.getChannelData(channel);
+      for (let i = 0; i < length; i++) data[i] += input[i] / decoded.numberOfChannels;
+    }
+    let peak = 0;
+    for (const value of data) peak = Math.max(peak, Math.abs(value));
+    if (peak < .0001) throw new Error('That file has no audible mono signal.');
+    for (let i = 0; i < length; i++) data[i] *= .9 / peak;
+    if (ticket !== imports[slot]) return;
+    const sample = {data, rate:decoded.sampleRate, name:file.name};
+    samples[slot] = sample;
+    tones[slot].voice = 'sample';
+    cache[slot] = null;
+    refresh();
+    save();
+    const db = await sampleDB();
+    if (ticket !== imports[slot]) return;
+    await new Promise((resolve, reject) => {
+      const transaction = db.transaction('tones', 'readwrite');
+      transaction.objectStore('tones').put(sample, slot);
+      transaction.oncomplete = resolve;
+      transaction.onabort = () => reject(transaction.error);
+    });
+    $('status').textContent = 'Loaded into slot ' + letters[slot] + (length < decoded.length ? ' (first 8 seconds).' : '.');
+  } catch (error) {
+    if (ticket !== imports[slot]) return;
+    $('status').textContent = !samples[slot] || tones[slot].voice !== 'sample'
+      ? (error.name === 'EncodingError' ? 'This browser could not decode that audio file.' : error.message)
+      : 'Slot ' + letters[slot] + ' is playable. ' + (error.message || 'Sample could not be saved.');
+  }
+}
+
+$('file').addEventListener('change', event => {
+  importTone(event.target.files[0], selected);
+  event.target.value = '';
+});
+const drop = $('drop');
+drop.addEventListener('dragover', event => {
+  event.preventDefault();
+  drop.classList.add('over');
+});
+drop.addEventListener('dragleave', () => drop.classList.remove('over'));
+drop.addEventListener('drop', event => {
+  event.preventDefault();
+  drop.classList.remove('over');
+  importTone(event.dataTransfer.files[0], selected);
+});
+
+const canvas = $('scope');
+const ctx = canvas.getContext('2d');
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+let width, height;
+new ResizeObserver(() => {
+  const scale = Math.min(devicePixelRatio, 2);
+  width = canvas.clientWidth;
+  height = canvas.clientHeight;
+  canvas.width = Math.round(width * scale);
+  canvas.height = Math.round(height * scale);
+  ctx.setTransform(scale, 0, 0, scale, 0, 0);
+}).observe(canvas);
+
+function draw() {
+  requestAnimationFrame(draw);
+  if (!width || !height) return;
+  const now = context?.currentTime ?? 0;
+  const readySteps = playheadEvents.filter(event => event.at <= now);
+  if (readySteps.length) markStep(readySteps.at(-1).step);
+  playheadEvents = playheadEvents.filter(event => event.at > now);
+  visualEvents = visualEvents.filter(event => now - event.at < .72);
+  const active = visualEvents.filter(event => event.at <= now);
+  const latest = active.reduce((last, event) => !last || event.at > last.at ? event : last, null);
+  const signal = latest ? (latest.right ? 'PING / R' : 'PONG / L') : running ? 'RUNNING' : 'READY';
+  if ($('signal').textContent !== signal) $('signal').textContent = signal;
+  ctx.clearRect(0, 0, width, height);
+  ctx.strokeStyle = '#8174a233';
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  for (let x = width / 2 % 22; x < width; x += 22) {
+    ctx.moveTo(x, 34);
+    ctx.lineTo(x, height - 34);
+  }
+  for (let y = height / 2; y > 32; y -= 22) {
+    for (const lineY of new Set([y, height - y])) {
+      ctx.moveTo(0, lineY);
+      ctx.lineTo(width, lineY);
+    }
+  }
+  ctx.stroke();
+  for (const [side, color] of [[-1,'#f38fc8'],[1,'#81f0d3']]) {
+    const peak = active.filter(event => event.right === (side === 1))
+      .reduce((max, event) => Math.max(max, Math.exp(-6 * (now - event.at))), 0);
+    const center = width * (.5 + side * .31);
+    ctx.beginPath();
+    ctx.strokeStyle = color;
+    ctx.globalAlpha = .40 + peak * .60;
+    for (let x = 0; x <= width; x += 2) {
+      const focus = Math.exp(-(((x - center) / (width * .15)) ** 2) / 2);
+      const lift = 4 + 29 * peak;
+      const phase = reduced.matches ? 0 : now * (side === 1 ? 28 : -26);
+      const y = height / 2 + Math.sin(x * .13 + phase) * focus * lift;
+      if (x === 0) ctx.moveTo(x, y);
+      else ctx.lineTo(x, y);
+    }
+    ctx.stroke();
+  }
+  if (!reduced.matches) active.forEach(event => {
+    const age = (now - event.at) / .72;
+    ctx.globalAlpha = (1 - age) * .56;
+    ctx.strokeStyle = event.right ? '#81f0d3' : '#f38fc8';
+    ctx.beginPath();
+    ctx.arc(width * (.5 + event.pan * .31), height / 2, 6 + age * height * .46, 0, Math.PI * 2);
+    ctx.stroke();
+  });
+  ctx.globalAlpha = 1;
+}
+requestAnimationFrame(draw);
