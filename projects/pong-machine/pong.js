@@ -2,7 +2,7 @@ import {PongAudio, renderTone} from './audio.js';
 
 const $ = id => document.getElementById(id);
 const letters = ['A', 'B', 'C', 'D'];
-const colors = ['#81f0d3', '#f38fc8', '#ffd59d', '#b8a7ff'];
+const colors = ['#9bf0c6', '#f6ad79', '#ffd59d', '#b4cdf8'];
 const tone = {voice: 'sine', pitch: 0, decay: 470, rate: 8.4, depth: 146, drive: 0, color: 7200, level: 68};
 const factory = {
   first: {
@@ -72,7 +72,8 @@ const redrawControls = [];
 function mountControls(target, fields, model, onChange) {
   for (const [key, label, min, max, increment, unit] of fields) {
     const wrapper = document.createElement('label');
-    wrapper.className = 'knob';
+    const rotary = target !== 'clock';
+    wrapper.className = rotary ? 'control rotary' : 'control fader';
     const caption = document.createElement('span');
     const out = document.createElement('output');
     caption.append(label, out);
@@ -82,9 +83,22 @@ function mountControls(target, fields, model, onChange) {
     input.max = max;
     input.step = increment;
     input.setAttribute('aria-label', label);
+    const surface = document.createElement('span');
+    surface.className = 'control-surface';
+    if (rotary) {
+      const dial = document.createElement('span');
+      dial.className = 'dial';
+      dial.setAttribute('aria-hidden', 'true');
+      surface.append(dial);
+    }
+    surface.append(input);
     function refresh() {
       input.value = model()[key];
       out.value = input.value + unit;
+      if (rotary) {
+        const turn = (Number(input.value) - min) / (max - min) * 260 - 130;
+        surface.style.setProperty('--turn', turn + 'deg');
+      }
       input.setAttribute('aria-valuetext', out.value);
     }
     input.addEventListener('input', () => {
@@ -93,7 +107,7 @@ function mountControls(target, fields, model, onChange) {
       onChange();
       save();
     });
-    wrapper.append(caption, input);
+    wrapper.append(caption, surface);
     $(target).append(wrapper);
     redrawControls.push(refresh);
   }
@@ -430,7 +444,7 @@ function draw() {
   const signal = latest ? (latest.right ? 'PING / R' : 'PONG / L') : running ? 'RUNNING' : 'READY';
   if ($('signal').textContent !== signal) $('signal').textContent = signal;
   ctx.clearRect(0, 0, width, height);
-  ctx.strokeStyle = '#8174a233';
+  ctx.strokeStyle = '#88a69133';
   ctx.lineWidth = 1;
   ctx.beginPath();
   for (let x = width / 2 % 22; x < width; x += 22) {
@@ -444,7 +458,7 @@ function draw() {
     }
   }
   ctx.stroke();
-  for (const [side, color] of [[-1,'#f38fc8'],[1,'#81f0d3']]) {
+  for (const [side, color] of [[-1,'#f6ad79'],[1,'#9bf0c6']]) {
     const peak = active.filter(event => event.right === (side === 1))
       .reduce((max, event) => Math.max(max, Math.exp(-6 * (now - event.at))), 0);
     const center = width * (.5 + side * .31);
@@ -464,7 +478,7 @@ function draw() {
   if (!reduced.matches) active.forEach(event => {
     const age = (now - event.at) / .72;
     ctx.globalAlpha = (1 - age) * .56;
-    ctx.strokeStyle = event.right ? '#81f0d3' : '#f38fc8';
+    ctx.strokeStyle = event.right ? '#9bf0c6' : '#f6ad79';
     ctx.beginPath();
     ctx.arc(width * (.5 + event.pan * .31), height / 2, 6 + age * height * .46, 0, Math.PI * 2);
     ctx.stroke();

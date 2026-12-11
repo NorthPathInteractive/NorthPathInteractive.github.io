@@ -1,5 +1,12 @@
 # Pong Machine
 
+## v1.1.0 — 2026-12-10
+
+### Changed
+
+- Restyled the synth with a dark granite faceplate, maple side panels, illuminated steps, and a recessed stereo display.
+- Gave tone and effects controls rotary indicators and timing controls hardware-style faders.
+
 ## v1.0.0 — 2026-12-10
 
 ### Changed
