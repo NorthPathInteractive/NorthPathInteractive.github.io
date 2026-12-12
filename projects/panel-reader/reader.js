@@ -1,3 +1,5 @@
+import { detectPanels } from './panel-detection.js?v=0.1.1';
+
 const byId = id => document.getElementById(id);
 const canvas = byId('art');
 const ctx = canvas.getContext('2d');
@@ -65,7 +67,8 @@ function decode(blob) {
 
 const whole = { x: 0, y: 0, w: 1, h: 1 };
 
-function detect(art) {
+// Compare against v0.1.0 before replacing a saved layout that may have been drawn by hand.
+function detectLegacy(art) {
   const grid = document.createElement('canvas');
   const scale = Math.min(1, 480 / Math.max(art.naturalWidth, art.naturalHeight));
   const width = grid.width = Math.max(1, Math.round(art.naturalWidth * scale));
@@ -123,6 +126,14 @@ function detect(art) {
 
   const panels = divide(0, 0, width, height, 0);
   return panels.length <= 20 ? panels : [whole];
+}
+
+function upgradePage(page, art) {
+  if (page.detectionVersion) return false;
+  page.detectionVersion = 2;
+  if (JSON.stringify(page.panels) !== JSON.stringify(detectLegacy(art))) return false;
+  page.panels = detectPanels(art);
+  return true;
 }
 
 function showStart() {
@@ -202,6 +213,7 @@ async function move(direction) {
       if (navigation.hidden || currentIssue !== issue) return;
       image = nextImage;
       issue.page = nextPage;
+      upgradePage(issue.pages[nextPage], image);
       issue.panel = direction < 0 && view === 'panel' ? issue.pages[nextPage].panels.length - 1 : 0;
       window.scrollTo(0, 0);
     } catch (error) {
@@ -304,7 +316,7 @@ async function open(getSource, demo = false) {
       }
       const art = await decode(blob);
       firstImage ??= art;
-      pages.push({ blob, panels: detect(art) });
+      pages.push({ blob, panels: detectPanels(art), detectionVersion: 2 });
     }
     issue = { pages, page: 0, panel: 0, demo };
     image = firstImage;
@@ -378,6 +390,10 @@ byId('resume').addEventListener('click', async () => {
   try {
     image = await decode(saved.pages[saved.page].blob);
     issue = saved;
+    const page = issue.pages[issue.page];
+    const needsUpgrade = !page.detectionVersion;
+    if (upgradePage(page, image)) issue.panel = 0;
+    if (needsUpgrade) save();
     view = 'panel';
     announce('');
     render();
@@ -408,12 +424,13 @@ byId('undo').addEventListener('click', () => {
   render();
 });
 byId('detect').addEventListener('click', () => {
-  boxes = detect(image);
+  boxes = detectPanels(image);
   render();
 });
 byId('done').addEventListener('click', () => {
   if (boxes?.length) {
     issue.pages[issue.page].panels = boxes;
+    issue.pages[issue.page].detectionVersion = 2;
     issue.panel = 0;
   }
   boxes = null;

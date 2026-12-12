@@ -1,5 +1,13 @@
 # Panel Reader changelog
 
+## 0.1.1 · 2026-12-12
+
+### Fixed
+
+- Ignore phone browser bars on common portrait screenshots.
+- Split panels using thin gutters and straight ink borders, including interrupted vertical gutters.
+- Refresh older automatic crops when reopening a saved comic while retaining hand-drawn layouts.
+
 ## 0.1.0 · 2026-12-12
 
 ### Added

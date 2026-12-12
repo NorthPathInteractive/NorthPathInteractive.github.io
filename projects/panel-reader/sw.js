@@ -1,5 +1,5 @@
-const cacheName = 'north-path-panel-reader-0.1.0';
-const shell = ['./index.html', './reader.css', './reader.js', './CHANGELOG.md'];
+const cacheName = 'north-path-panel-reader-0.1.1';
+const shell = ['./index.html', './reader.css', './reader.js?v=0.1.1', './panel-detection.js?v=0.1.1', './CHANGELOG.md'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(shell)).then(() => self.skipWaiting()));
 });

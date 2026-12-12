@@ -1,5 +1,6 @@
 ## 2026-12-12 — Panel Reader
 
+- Updated [Panel Reader](projects/panel-reader/) to v0.1.1 for improved panel detection.
 - Added [Panel Reader](projects/panel-reader/) v0.1.0 to In development and the Comics filter.
 
 ## 2026-12-10 — Pong Machine
