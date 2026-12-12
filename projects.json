@@ -1,5 +1,16 @@
 [
   {
+    "id": "panel-reader",
+    "name": "Panel Reader",
+    "group": "development",
+    "cat": "comics",
+    "type": "Comic reader",
+    "version": "0.1.0",
+    "description": "Open a comic and swipe through it one panel at a time. Save your place and read offline.",
+    "url": "https://northpathinteractive.github.io/projects/panel-reader/",
+    "action": "Open Panel Reader"
+  },
+  {
     "id": "pong-machine",
     "name": "Pong Machine",
     "group": "completed",

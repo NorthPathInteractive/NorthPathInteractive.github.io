@@ -1,3 +1,7 @@
+## 2026-12-12 — Panel Reader
+
+- Added [Panel Reader](projects/panel-reader/) v0.1.0 to In development and the Comics filter.
+
 ## 2026-12-10 — Pong Machine
 
 - Updated the Pong Machine listing to v1.2.0 for [Aftercurrent](projects/pong-machine/about/), a second soundscape that can play alongside the sequencer.

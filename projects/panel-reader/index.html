@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#161511">
+  <meta name="description" content="Read your comics one panel at a time on North Path Interactive.">
+  <title>Panel Reader · North Path Interactive</title>
+  <link rel="stylesheet" href="./reader.css">
+  <script type="module" src="./reader.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="../../">North Path Interactive</a>
+    <span>Panel Reader <small>v0.1.0</small></span>
+  </header>
+  <main>
+    <section id="start" class="start">
+      <div>
+        <h1>Read one panel<br>at a time.</h1>
+        <p>Open a comic link or choose page images. Swipe through the panels, or switch to the full page any time.</p>
+      </div>
+      <div class="import">
+        <form id="link-form">
+          <label for="links">Comic link</label>
+          <textarea id="links" rows="2" placeholder="https://…" required></textarea>
+          <p class="hint">Use a supported issue link or paste direct page image links, one per line.</p>
+          <button class="primary" type="submit">Open link <span aria-hidden="true">↗</span></button>
+        </form>
+        <div class="alternatives">
+          <label class="file-control" for="files">Choose page images<input id="files" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/avif" multiple></label>
+          <button id="demo" type="button">Try sample</button>
+        </div>
+        <p class="hint">The latest imported issue is saved in this browser for offline reading.</p>
+        <button id="resume" type="button" hidden>Resume saved issue</button>
+      </div>
+    </section>
+    <p id="message" class="message" role="status" hidden></p>
+    <section id="reader" aria-label="Comic reader" hidden>
+      <div class="reader-top">
+        <button id="back" type="button">← Open comic</button>
+        <button id="mode" type="button">Full page</button>
+        <button id="edit" type="button">Edit panels</button>
+      </div>
+      <div id="editor" hidden>
+        <p>Drag boxes in reading order. The first box starts a new layout for this page.</p>
+        <button id="undo" type="button">Undo box</button>
+        <button id="detect" type="button">Use auto detection</button>
+        <button id="done" type="button" class="primary">Done</button>
+      </div>
+      <div id="stage"><canvas id="art" role="img" aria-label="Comic artwork"></canvas></div>
+      <nav class="controls" aria-label="Reading controls">
+        <button id="previous" type="button" aria-label="Previous">←</button>
+        <output id="progress" aria-live="polite"></output>
+        <button id="next" type="button" class="primary" aria-label="Next">→</button>
+      </nav>
+    </section>
+    <footer id="notes">
+      <div><h2>What's new</h2><p>Version 0.1.0 adds automatic panel detection, adjustable panel order and offline reading.</p></div>
+      <a href="./CHANGELOG.md">Panel Reader changelog ↗</a>
+    </footer>
+  </main>
+</body>
+</html>

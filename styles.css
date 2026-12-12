@@ -43,3 +43,21 @@ dialog.comic-preview{width:min(920px,calc(100% - 32px))}.comic-preview .detail-i
   border-top: 1px solid var(--line);
   margin-top: 1.75rem;
 }
+
+.panel-reader-icon {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  background: #29231b;
+}
+.panel-reader-icon span {
+  width: 58%;
+  aspect-ratio: 4 / 5;
+  border: 5px solid #f8e8b9;
+  border-radius: 3px;
+  background:
+    linear-gradient(#eea747, #eea747) top / 100% 45% no-repeat,
+    linear-gradient(#187d78, #187d78) bottom left / 48% 51% no-repeat,
+    linear-gradient(#d26048, #d26048) bottom right / 48% 51% no-repeat #f8e8b9;
+  transform: rotate(-7deg);
+}
