@@ -1,5 +1,12 @@
 # Pong Machine
 
+## v1.4.0 — 2026-12-12
+
+### Added
+
+- Added Redshift, a stereo beacon synthesizer with a dedicated instrument face, pitch drift and a trail of alternating stereo echoes.
+- Added Free orbit and Answer modes. Redshift follows Aftercurrent’s tuning and shares the tempo and swing of Pong Machine and Vault.
+
 ## v1.3.0 — 2026-12-12
 
 ### Added

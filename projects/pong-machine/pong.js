@@ -1,6 +1,7 @@
 import {PongAudio, renderTone} from './audio.js';
 import {Aftercurrent} from './aftercurrent.js';
 import {Vault, drumPatterns} from './vault.js';
+import {Redshift, redshiftCue} from './redshift.js';
 
 const $ = id => document.getElementById(id);
 const letters = ['A', 'B', 'C', 'D'];
@@ -33,6 +34,7 @@ const storageKey = 'kaleidoscope.pong-machine.v1';
 const settings = {...factory.first.settings};
 const layerSettings = {mix: 50, orbit: 100, speed: 17, color: 52, halo: 68, root: 110};
 const vaultSettings = {level: 64, room: 93, size: 95, predelay: 38, air: 72, pattern: 'Slow collapse'};
+const redshiftSettings = {level: 48, travel: 96, trail: 76, color: 68, mode: 'answer'};
 let tones = factory.first.tones.map(item => ({...item}));
 let steps = factory.first.steps.map(row => new Set(row));
 try {
@@ -41,6 +43,7 @@ try {
     Object.assign(settings, state.settings);
     Object.assign(layerSettings, state.layerSettings);
     Object.assign(vaultSettings, state.vaultSettings);
+    Object.assign(redshiftSettings, state.redshiftSettings);
     tones = state.tones;
     steps = state.steps.map(row => new Set(row));
   }
@@ -53,11 +56,13 @@ let visualEvents = [], playheadEvents = [], activeStep = -1;
 let saveTimer, transportRequest = 0, layerRequest = 0;
 let layer, vault, vaultRunning = false, vaultRequest = 0;
 let vaultEvents = [];
+let redshift, redshiftRunning = false, redshiftRequest = 0;
+let redshiftEvents = [];
 function save() {
   clearTimeout(saveTimer);
   saveTimer = setTimeout(() => {
     try {
-      localStorage.setItem(storageKey, JSON.stringify({settings, layerSettings, vaultSettings, tones, steps: steps.map(row => [...row])}));
+      localStorage.setItem(storageKey, JSON.stringify({settings, layerSettings, vaultSettings, redshiftSettings, tones, steps: steps.map(row => [...row])}));
     } catch { $('status').textContent = 'Browser storage is unavailable.'; }
   }, 130);
 }
@@ -125,6 +130,11 @@ const vaultFields = [
   ['air','Room brightness',0,100,1,'%']
 ];
 
+const redshiftFields = [
+  ['level','Signal level',0,100,1,'%'], ['travel','Stereo travel',0,100,1,'%'],
+  ['trail','Echo trail',0,100,1,'%'], ['color','Signal brightness',0,100,1,'%']
+];
+
 const redrawControls = [];
 function mountControls(target, fields, model, onChange) {
   for (const [key, label, min, max, increment, unit] of fields) {
@@ -177,9 +187,18 @@ mountControls('fx-controls', fx, () => settings, () => {
   audio?.apply(settings);
   layer?.apply(layerSettings, settings.volume);
   vault?.apply(vaultSettings, settings.volume);
+  redshift?.apply(redshiftSettings, settings.volume);
 });
 mountControls('layer-controls', layerFields, () => layerSettings, () => layer?.apply(layerSettings, settings.volume));
 mountControls('vault-controls', vaultFields, () => vaultSettings, () => vault?.apply(vaultSettings, settings.volume));
+
+mountControls('redshift-controls', redshiftFields, () => redshiftSettings, () => redshift?.apply(redshiftSettings, settings.volume));
+const redshiftMode = $('redshift-mode');
+redshiftMode.value = redshiftSettings.mode;
+redshiftMode.addEventListener('change', () => {
+  redshiftSettings.mode = redshiftMode.value;
+  save();
+});
 
 const vaultPattern = $('vault-pattern');
 for (const name of Object.keys(drumPatterns)) vaultPattern.add(new Option(name, name));
@@ -346,11 +365,15 @@ function schedule() {
       }
       playheadEvents.push({at, step:stepIndex});
     }
-    if (vaultRunning) {
-      const pattern = drumPatterns[vaultSettings.pattern] ?? drumPatterns['Slow collapse'];
-      for (const [voice, hits] of pattern.entries()) {
+    const drumSteps = vaultRunning ? (drumPatterns[vaultSettings.pattern] ?? drumPatterns['Slow collapse']) : null;
+    if (drumSteps) {
+      for (const [voice, hits] of drumSteps.entries()) {
         if (hits.includes(stepIndex)) drumStrike(voice, at, stepIndex % 4 === 0 ? 1 : .76);
       }
+    }
+    if (redshiftRunning) {
+      const cue = redshiftCue(stepIndex, redshiftSettings.mode, running ? steps : null, drumSteps);
+      if (cue) transmit(cue.interval, at + cue.offset, stepIndex);
     }
     stepIndex = (stepIndex + 1) % 16;
     next += beat;
@@ -366,7 +389,7 @@ function startClock() {
 }
 
 function stopClockIfIdle() {
-  if (running || vaultRunning) return;
+  if (running || vaultRunning || redshiftRunning) return;
   clearInterval(timer);
   timer = undefined;
 }
@@ -479,9 +502,52 @@ for (const pad of drumPads) {
   });
 }
 
+function transmit(interval, time, step) {
+  redshift.fire(layerSettings.root, interval, time, step, redshiftSettings, settings.volume);
+  redshiftEvents.push({time, side: Math.floor(step / 4) % 2 ? -1 : 1});
+}
+
+function stopRedshift() {
+  redshiftRequest++;
+  redshiftRunning = false;
+  redshift?.stop();
+  redshiftEvents = [];
+  $('redshift-play').textContent = 'Start signal';
+  stopClockIfIdle();
+}
+
+async function startRedshift(loop) {
+  const request = redshiftRequest;
+  if (loop) $('redshift-play').disabled = true;
+  try {
+    await ready();
+    if (request !== redshiftRequest) return;
+    redshift ??= new Redshift(context, audio.compressor);
+    if (loop) {
+      redshiftRunning = true;
+      startClock();
+      $('redshift-play').textContent = 'Stop signal';
+    } else {
+      transmit(12, context.currentTime + .025, redshiftEvents.length % 2 ? 4 : 0);
+    }
+  } catch (error) {
+    if (loop) stopRedshift();
+    $('status').textContent = error.message;
+  } finally {
+    if (loop) $('redshift-play').disabled = false;
+  }
+}
+
+$('redshift-play').addEventListener('click', () => {
+  if (redshiftRunning) stopRedshift();
+  else startRedshift(true);
+});
+$('redshift-hit').addEventListener('click', () => startRedshift(false));
+
 function stopAll() {
   muteLayer();
   stopVault();
+  stopRedshift();
   stop();
   vault?.stop(vaultSettings, settings.volume);
   vaultEvents = [];
@@ -489,13 +555,14 @@ function stopAll() {
 $('stop').addEventListener('click', stopAll);
 $('aftercurrent-stop').addEventListener('click', stopAll);
 $('vault-stop').addEventListener('click', stopAll);
+$('redshift-stop').addEventListener('click', stopAll);
 document.addEventListener('keydown', event => {
   if (event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.target.closest('input,select,button,textarea,a')) return;
   const slot = ['1','2','3','4'].indexOf(event.key);
   if (slot >= 0) audition(slot);
 });
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden && (running || layer || vaultRunning || vaultEvents.length)) stopAll();
+  if (document.hidden && (running || layer || vaultRunning || vaultEvents.length || redshiftRunning || redshiftEvents.length)) stopAll();
 });
 
 function markStep(index) {
@@ -598,7 +665,8 @@ drop.addEventListener('drop', event => {
 const faces = [
   {tab: $('pong-tab'), panel: $('pong-panel'), hash: ''},
   {tab: $('aftercurrent-tab'), panel: $('aftercurrent-panel'), hash: '#aftercurrent'},
-  {tab: $('vault-tab'), panel: $('vault-panel'), hash: '#vault'}
+  {tab: $('vault-tab'), panel: $('vault-panel'), hash: '#vault'},
+  {tab: $('redshift-tab'), panel: $('redshift-panel'), hash: '#redshift'}
 ];
 let faceIndex = 0;
 
@@ -669,6 +737,7 @@ function fitCanvas(id) {
 const pingDisplay = fitCanvas('scope');
 const orbitDisplay = fitCanvas('aftercurrent-scope');
 const vaultDisplay = fitCanvas('vault-scope');
+const redshiftDisplay = fitCanvas('redshift-scope');
 const orbitColors = ['#e5ef72', '#f7e8a3', '#d3a6fd', '#b67ce4', '#ecc6ff'];
 
 function drawOrbit(time) {
@@ -731,12 +800,53 @@ function drawVault(now) {
   ctx.globalAlpha = 1;
 }
 
+function drawRedshift(now) {
+  const {ctx, width, height} = redshiftDisplay;
+  if (!width || !height) return;
+  const recent = redshiftEvents.some(event => event.time <= now);
+  const signal = $('redshift-signal');
+  const label = recent ? 'TRANSMITTING' : redshiftRunning ? 'LISTENING' : 'STANDBY';
+  if (signal.textContent !== label) signal.textContent = label;
+  ctx.clearRect(0, 0, width, height);
+  for (let i = 0; i < 95; i++) {
+    const x = ((i * 79 + i * i * 13) % 601) / 601 * width;
+    const y = ((i * 43 + i * i * 7) % 487) / 487 * height;
+    ctx.fillStyle = i % 8 ? '#c1dcff79' : '#ffc3aaad';
+    const size = i % 13 === 0 ? 2 : 1;
+    ctx.fillRect(x, y, size, size);
+  }
+  ctx.globalAlpha = .47;
+  ctx.strokeStyle = '#f8a185';
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  ctx.ellipse(width * .54, height * .52, width * .32, height * .15, -.22, 0, 2 * Math.PI);
+  ctx.stroke();
+  for (const {time, side} of redshiftEvents) {
+    const age = now - time;
+    if (age < 0) continue;
+    const travel = redshiftSettings.travel / 100;
+    const drift = reduced.matches ? .14 : .75 - Math.min(age, 1.25) * 1.14;
+    const x = width * (.5 + side * drift * .42 * travel);
+    const y = height * (.52 + side * drift * .075);
+    const radius = 8 + age * 30;
+    const halo = ctx.createRadialGradient(x, y, 0, x, y, radius);
+    halo.addColorStop(0, '#ffe4ca');
+    halo.addColorStop(.16, '#fb8d65');
+    halo.addColorStop(1, '#f0453000');
+    ctx.globalAlpha = Math.exp(-age * 1.9);
+    ctx.fillStyle = halo;
+    ctx.fillRect(x - radius, y - radius, radius * 2, radius * 2);
+  }
+  ctx.globalAlpha = 1;
+}
+
 const TAU = Math.PI * 2;
 let vaultPadState = -1;
 function draw() {
   requestAnimationFrame(draw);
   const now = context?.currentTime ?? 0;
   vaultEvents = vaultEvents.filter(event => now - event.at < 3.1);
+  redshiftEvents = redshiftEvents.filter(event => now - event.time < 2.55);
   if (faceIndex === 2) {
     const recent = vaultEvents.findLast(event => event.at <= now);
     const padState = recent && now - recent.at < .16 ? recent.voice : -1;
@@ -759,6 +869,7 @@ function draw() {
   if ($('signal').textContent !== signal) $('signal').textContent = signal;
   const orbitSignal = layer ? 'IN MOTION' : 'STILL';
   if ($('layer-signal').textContent !== orbitSignal) $('layer-signal').textContent = orbitSignal;
+  if (faceIndex === 3) { drawRedshift(now); return; }
   if (faceIndex === 2) return;
   if (faceIndex === 1) {
     drawOrbit(now);

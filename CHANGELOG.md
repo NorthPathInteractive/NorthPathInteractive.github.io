@@ -1,3 +1,7 @@
+## 2026-12-12 — Redshift in Pong Machine
+
+- Updated the Pong Machine listing to v1.4.0 for [Redshift](projects/pong-machine/about/), a stereo beacon synthesizer.
+
 ## 2026-12-12 — Vault in Pong Machine
 
 - Updated the Pong Machine listing to v1.3.0 for [Vault](projects/pong-machine/about/), its new stereo drum instrument.
