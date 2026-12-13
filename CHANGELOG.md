@@ -1,3 +1,7 @@
+## 2026-12-12 — Pong Machine
+
+- Updated the Pong Machine listing to v1.2.1 for the [touchscreen dial fix](projects/pong-machine/about/).
+
 ## 2026-12-12 — Panel Reader
 
 - Updated [Panel Reader](projects/panel-reader/) to v0.1.1 for improved panel detection.

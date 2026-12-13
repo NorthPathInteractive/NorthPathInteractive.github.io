@@ -195,6 +195,7 @@ input[type=range] { width: 100%; margin: 0; height: 29px; accent-color: var(--am
 }
 .rotary .control-surface {
   height: 66px;
+  touch-action: none;
   cursor: ew-resize;
   border-radius: 4px;
 }

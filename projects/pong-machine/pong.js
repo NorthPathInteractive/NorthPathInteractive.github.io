@@ -78,6 +78,43 @@ const layerFields = [
   ['halo','Shimmer',0,100,1,'%'], ['root','Root frequency',55,220,1,' Hz']
 ];
 
+function enableTouchDial(input) {
+  let drag;
+
+  input.addEventListener('pointerdown', event => {
+    if (event.pointerType !== 'touch' || !event.isPrimary) return;
+    event.preventDefault();
+    input.setPointerCapture(event.pointerId);
+    drag = {id: event.pointerId, x: event.clientX, y: event.clientY, value: input.valueAsNumber};
+  });
+
+  input.addEventListener('pointermove', event => {
+    if (event.pointerId !== drag?.id) return;
+    const right = event.clientX - drag.x;
+    const up = drag.y - event.clientY;
+    if (!drag.axis) {
+      if (Math.max(Math.abs(right), Math.abs(up)) < 5) return;
+      drag.axis = Math.abs(up) >= Math.abs(right) ? 'vertical' : 'horizontal';
+    }
+
+    const distance = drag.axis === 'vertical' ? up : right;
+    const min = Number(input.min);
+    const max = Number(input.max);
+    const step = Number(input.step);
+    const value = drag.value + distance / 180 * (max - min);
+    const previous = input.value;
+    input.valueAsNumber = Math.min(max, Math.max(min, min + Math.round((value - min) / step) * step));
+    if (input.value !== previous) input.dispatchEvent(new Event('input', {bubbles: true}));
+  });
+
+  function endDrag(event) {
+    if (event.pointerId === drag?.id) drag = undefined;
+  }
+  input.addEventListener('pointerup', endDrag);
+  input.addEventListener('pointercancel', endDrag);
+  input.addEventListener('lostpointercapture', endDrag);
+}
+
 const redrawControls = [];
 function mountControls(target, fields, model, onChange) {
   for (const [key, label, min, max, increment, unit] of fields) {
@@ -100,6 +137,7 @@ function mountControls(target, fields, model, onChange) {
       dial.className = 'dial';
       dial.setAttribute('aria-hidden', 'true');
       surface.append(dial);
+      enableTouchDial(input);
     }
     surface.append(input);
     function refresh() {

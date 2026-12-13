@@ -1,5 +1,11 @@
 # Pong Machine
 
+## v1.2.1 — 2026-12-12
+
+### Fixed
+
+- Dragging directly on a dial adjusts the value without scrolling the page. The space between controls still scrolls normally.
+
 ## v1.2.0 — 2026-12-10
 
 ### Added

@@ -7,14 +7,14 @@
 <title>Pong Machine · North Path Interactive</title>
 <meta name="description" content="A headphone-first stereo sequencer and sampler with four programmable tone slots, vibrato, and ping-pong effects.">
 <link rel="icon" href="../../assets/icons/pong-machine.svg">
-<link rel="stylesheet" href="pong.css?v=1.2.0-faces">
-<script type="module" src="pong.js?v=1.2.0-faces"></script>
+<link rel="stylesheet" href="pong.css?v=1.2.1">
+<script type="module" src="pong.js?v=1.2.1"></script>
 </head>
 <body>
 <main>
   <header class="masthead">
     <a href="../../">← North Path Interactive</a>
-    <span>v1.2.0</span>
+    <span>v1.2.1</span>
   </header>
   <div class="instrument-tabs" role="tablist" aria-label="Instrument faces">
     <button id="pong-tab" type="button" role="tab" aria-controls="pong-panel" aria-selected="true">Pong Machine</button>
@@ -61,7 +61,7 @@
 
       <div class="editors">
         <section class="panel" aria-labelledby="tone-title">
-          <div class="section-top"><div><h2 id="tone-title">Tone slot <span id="slot-letter">A</span></h2><p>Drag the dials sideways to shape each slot.</p></div></div>
+          <div class="section-top"><div><h2 id="tone-title">Tone slot <span id="slot-letter">A</span></h2><p>On touchscreens, drag a dial up or down.</p></div></div>
           <div class="source">
             <label>Sound <select id="voice">
               <option value="sine">Pure Sine</option><option value="glass">Glass Bell</option>
@@ -102,7 +102,7 @@
       <div id="layer-controls" class="controls"></div>
     </section>
   </section>
-  <footer><p><strong>What’s new in v1.2.0.</strong> Swipe between the granite-and-maple Pong Machine and the lemon-and-grape Aftercurrent soundscape. <a href="CHANGELOG.md">Read the Pong Machine changelog</a>.</p><p>Headphones recommended. Patterns, settings and imported tones are saved in this browser. <span id="status" role="status"></span></p></footer>
+  <footer><p><strong>What’s new in v1.2.1.</strong> Touchscreen dials turn without scrolling the page. <a href="CHANGELOG.md">Read the Pong Machine changelog</a>.</p><p>Headphones recommended. Patterns, settings and imported tones are saved in this browser. <span id="status" role="status"></span></p></footer>
 </main>
 </body>
 </html>
