@@ -1,5 +1,12 @@
 # Pong Machine
 
+## v1.3.0 — 2026-12-12
+
+### Added
+
+- Added Vault with playable kick, snare and floor tom, three drum patterns, and a dedicated instrument face.
+- Added a stereo room with asymmetric reflections, a long reverb tail, and controls for level, room mix, size, pre-delay and brightness. Vault loops share the Pong Machine tempo and swing.
+
 ## v1.2.1 — 2026-12-12
 
 ### Fixed

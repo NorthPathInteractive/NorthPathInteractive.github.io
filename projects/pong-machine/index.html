@@ -7,18 +7,19 @@
 <title>Pong Machine · North Path Interactive</title>
 <meta name="description" content="A headphone-first stereo sequencer and sampler with four programmable tone slots, vibrato, and ping-pong effects.">
 <link rel="icon" href="../../assets/icons/pong-machine.svg">
-<link rel="stylesheet" href="pong.css?v=1.2.1">
-<script type="module" src="pong.js?v=1.2.1"></script>
+<link rel="stylesheet" href="pong.css?v=1.3.0">
+<script type="module" src="pong.js?v=1.3.0"></script>
 </head>
 <body>
 <main>
   <header class="masthead">
     <a href="../../">← North Path Interactive</a>
-    <span>v1.2.1</span>
+    <span>v1.3.0</span>
   </header>
   <div class="instrument-tabs" role="tablist" aria-label="Instrument faces">
     <button id="pong-tab" type="button" role="tab" aria-controls="pong-panel" aria-selected="true">Pong Machine</button>
     <button id="aftercurrent-tab" type="button" role="tab" aria-controls="aftercurrent-panel" aria-selected="false" tabindex="-1">Aftercurrent</button>
+    <button id="vault-tab" type="button" role="tab" aria-controls="vault-panel" aria-selected="false" tabindex="-1">Vault</button>
   </div>
   <div id="pong-panel" class="cabinet" role="tabpanel" aria-labelledby="pong-tab">
     <div class="faceplate">
@@ -102,7 +103,38 @@
       <div id="layer-controls" class="controls"></div>
     </section>
   </section>
-  <footer><p><strong>What’s new in v1.2.1.</strong> Touchscreen dials turn without scrolling the page. <a href="CHANGELOG.md">Read the Pong Machine changelog</a>.</p><p>Headphones recommended. Patterns, settings and imported tones are saved in this browser. <span id="status" role="status"></span></p></footer>
+  <section id="vault-panel" class="vault" role="tabpanel" aria-labelledby="vault-tab" hidden>
+    <div class="vault-hero swipe-face">
+      <div>
+        <h1>Vault</h1>
+        <p class="instrument-type">Drums &amp; stereo reverb</p>
+        <p class="vault-description">Strike the drums and let the room roll out around you. Play live or start a loop alongside the other instruments.</p>
+        <div class="transport">
+          <button id="vault-play" class="primary" type="button">Play drums</button>
+          <button id="vault-stop" type="button">Stop all</button>
+        </div>
+      </div>
+      <div class="vault-window">
+        <canvas id="vault-scope" aria-hidden="true"></canvas>
+        <div class="scope-top"><span>ROOM FIELD</span><span id="vault-signal">READY</span></div>
+        <div class="scope-bottom"><span>LEFT</span><span>RIGHT</span></div>
+      </div>
+    </div>
+    <section class="vault-deck" aria-labelledby="drum-pads">
+      <div class="section-top">
+        <h2 id="drum-pads">Drum pads</h2>
+        <label>Pattern <select id="vault-pattern"></select></label>
+      </div>
+      <div class="vault-pads">
+        <button type="button" data-drum="0">Kick</button>
+        <button type="button" data-drum="1">Snare</button>
+        <button type="button" data-drum="2">Floor tom</button>
+      </div>
+      <h2 id="vault-controls-title">Room controls</h2>
+      <div id="vault-controls" class="controls" aria-labelledby="vault-controls-title"></div>
+    </section>
+  </section>
+  <footer><p><strong>What’s new in v1.3.0.</strong> Vault adds three drums and a room built to bloom around your headphones. <a href="CHANGELOG.md">Read the Pong Machine changelog</a>.</p><p>Headphones recommended. Patterns, settings and imported tones are saved in this browser. <span id="status" role="status"></span></p></footer>
 </main>
 </body>
 </html>

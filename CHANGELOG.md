@@ -1,3 +1,7 @@
+## 2026-12-12 — Vault in Pong Machine
+
+- Updated the Pong Machine listing to v1.3.0 for [Vault](projects/pong-machine/about/), its new stereo drum instrument.
+
 ## 2026-12-12 — Pong Machine
 
 - Updated the Pong Machine listing to v1.2.1 for the [touchscreen dial fix](projects/pong-machine/about/).

@@ -1,5 +1,6 @@
 import {PongAudio, renderTone} from './audio.js';
 import {Aftercurrent} from './aftercurrent.js';
+import {Vault, drumPatterns} from './vault.js';
 
 const $ = id => document.getElementById(id);
 const letters = ['A', 'B', 'C', 'D'];
@@ -31,6 +32,7 @@ const factory = {
 const storageKey = 'kaleidoscope.pong-machine.v1';
 const settings = {...factory.first.settings};
 const layerSettings = {mix: 50, orbit: 100, speed: 17, color: 52, halo: 68, root: 110};
+const vaultSettings = {level: 64, room: 93, size: 95, predelay: 38, air: 72, pattern: 'Slow collapse'};
 let tones = factory.first.tones.map(item => ({...item}));
 let steps = factory.first.steps.map(row => new Set(row));
 try {
@@ -38,6 +40,7 @@ try {
   if (state?.tones.length === 4 && state.steps.length === 4) {
     Object.assign(settings, state.settings);
     Object.assign(layerSettings, state.layerSettings);
+    Object.assign(vaultSettings, state.vaultSettings);
     tones = state.tones;
     steps = state.steps.map(row => new Set(row));
   }
@@ -48,12 +51,13 @@ const cache = Array(4).fill(null);
 let selected = 0, audio, context, starting, timer, next, stepIndex, running = false;
 let visualEvents = [], playheadEvents = [], activeStep = -1;
 let saveTimer, transportRequest = 0, layerRequest = 0;
-let layer;
+let layer, vault, vaultRunning = false, vaultRequest = 0;
+let vaultEvents = [];
 function save() {
   clearTimeout(saveTimer);
   saveTimer = setTimeout(() => {
     try {
-      localStorage.setItem(storageKey, JSON.stringify({settings, layerSettings, tones, steps: steps.map(row => [...row])}));
+      localStorage.setItem(storageKey, JSON.stringify({settings, layerSettings, vaultSettings, tones, steps: steps.map(row => [...row])}));
     } catch { $('status').textContent = 'Browser storage is unavailable.'; }
   }, 130);
 }
@@ -115,6 +119,12 @@ function enableTouchDial(input) {
   input.addEventListener('lostpointercapture', endDrag);
 }
 
+const vaultFields = [
+  ['level','Drum level',0,100,1,'%'], ['room','Room mix',0,100,1,'%'],
+  ['size','Room size',0,100,1,'%'], ['predelay','Pre-delay',0,180,1,' ms'],
+  ['air','Room brightness',0,100,1,'%']
+];
+
 const redrawControls = [];
 function mountControls(target, fields, model, onChange) {
   for (const [key, label, min, max, increment, unit] of fields) {
@@ -166,8 +176,18 @@ mountControls('tone-controls', toneFields, () => tones[selected], () => { cache[
 mountControls('fx-controls', fx, () => settings, () => {
   audio?.apply(settings);
   layer?.apply(layerSettings, settings.volume);
+  vault?.apply(vaultSettings, settings.volume);
 });
 mountControls('layer-controls', layerFields, () => layerSettings, () => layer?.apply(layerSettings, settings.volume));
+mountControls('vault-controls', vaultFields, () => vaultSettings, () => vault?.apply(vaultSettings, settings.volume));
+
+const vaultPattern = $('vault-pattern');
+for (const name of Object.keys(drumPatterns)) vaultPattern.add(new Option(name, name));
+vaultPattern.value = vaultSettings.pattern;
+vaultPattern.addEventListener('change', () => {
+  vaultSettings.pattern = vaultPattern.value;
+  save();
+});
 
 const slotControls = [];
 const stepButtons = [];
@@ -320,19 +340,41 @@ function schedule() {
   while (next < now + .09) {
     const beat = 60 / settings.bpm / 4;
     const at = next + (stepIndex % 2 ? beat * settings.swing / 100 : 0);
-    for (let slot = 0; slot < steps.length; slot++) {
-      if (steps[slot].has(stepIndex)) fire(slot, at);
+    if (running) {
+      for (let slot = 0; slot < steps.length; slot++) {
+        if (steps[slot].has(stepIndex)) fire(slot, at);
+      }
+      playheadEvents.push({at, step:stepIndex});
     }
-    playheadEvents.push({at, step:stepIndex});
+    if (vaultRunning) {
+      const pattern = drumPatterns[vaultSettings.pattern] ?? drumPatterns['Slow collapse'];
+      for (const [voice, hits] of pattern.entries()) {
+        if (hits.includes(stepIndex)) drumStrike(voice, at, stepIndex % 4 === 0 ? 1 : .76);
+      }
+    }
     stepIndex = (stepIndex + 1) % 16;
     next += beat;
   }
 }
 
+function startClock() {
+  if (timer !== undefined) return;
+  stepIndex = 0;
+  next = context.currentTime + .055;
+  schedule();
+  timer = setInterval(schedule, 22);
+}
+
+function stopClockIfIdle() {
+  if (running || vaultRunning) return;
+  clearInterval(timer);
+  timer = undefined;
+}
+
 function stop() {
   transportRequest++;
   running = false;
-  clearInterval(timer);
+  stopClockIfIdle();
   audio?.stop(settings);
   visualEvents = [];
   playheadEvents = [];
@@ -376,10 +418,7 @@ $('play').addEventListener('click', async () => {
     if (request !== transportRequest) return;
     for (let slot = 0; slot < tones.length; slot++) getBuffer(slot);
     running = true;
-    stepIndex = 0;
-    next = context.currentTime + .055;
-    schedule();
-    timer = setInterval(schedule, 22);
+    startClock();
     $('play').textContent = 'Stop pattern';
   } catch (error) {
     stop();
@@ -389,22 +428,74 @@ $('play').addEventListener('click', async () => {
   }
 });
 $('hit').addEventListener('click', () => audition(selected));
+function drumStrike(voice, at, strength = 1) {
+  vault.hit(voice, at, strength);
+  vaultEvents.push({voice, at});
+}
+
+function prepareVault() {
+  if (vault) return;
+  vault = new Vault(context, audio.compressor);
+  vault.apply(vaultSettings, settings.volume, true);
+}
+
+function stopVault() {
+  vaultRequest++;
+  vaultRunning = false;
+  $('vault-play').textContent = 'Play drums';
+  stopClockIfIdle();
+}
+
+$('vault-play').addEventListener('click', async () => {
+  if (vaultRunning) { stopVault(); return; }
+  const request = ++vaultRequest;
+  $('vault-play').disabled = true;
+  try {
+    await ready();
+    if (request !== vaultRequest) return;
+    prepareVault();
+    vaultRunning = true;
+    startClock();
+    $('vault-play').textContent = 'Stop drums';
+  } catch (error) {
+    stopVault();
+    $('status').textContent = error.message;
+  } finally {
+    $('vault-play').disabled = false;
+  }
+});
+const drumPads = [...document.querySelectorAll('[data-drum]')];
+for (const pad of drumPads) {
+  pad.addEventListener('click', async () => {
+    const request = vaultRequest;
+    try {
+      await ready();
+      if (request !== vaultRequest) return;
+      prepareVault();
+      drumStrike(Number(pad.dataset.drum), context.currentTime + .02);
+    } catch (error) {
+      $('status').textContent = error.message;
+    }
+  });
+}
+
 function stopAll() {
   muteLayer();
+  stopVault();
   stop();
+  vault?.stop(vaultSettings, settings.volume);
+  vaultEvents = [];
 }
 $('stop').addEventListener('click', stopAll);
 $('aftercurrent-stop').addEventListener('click', stopAll);
+$('vault-stop').addEventListener('click', stopAll);
 document.addEventListener('keydown', event => {
   if (event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.target.closest('input,select,button,textarea,a')) return;
   const slot = ['1','2','3','4'].indexOf(event.key);
   if (slot >= 0) audition(slot);
 });
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) {
-    muteLayer();
-    if (running) stop();
-  }
+  if (document.hidden && (running || layer || vaultRunning || vaultEvents.length)) stopAll();
 });
 
 function markStep(index) {
@@ -506,7 +597,8 @@ drop.addEventListener('drop', event => {
 
 const faces = [
   {tab: $('pong-tab'), panel: $('pong-panel'), hash: ''},
-  {tab: $('aftercurrent-tab'), panel: $('aftercurrent-panel'), hash: '#aftercurrent'}
+  {tab: $('aftercurrent-tab'), panel: $('aftercurrent-panel'), hash: '#aftercurrent'},
+  {tab: $('vault-tab'), panel: $('vault-panel'), hash: '#vault'}
 ];
 let faceIndex = 0;
 
@@ -525,7 +617,7 @@ function showFace(index, focusTab = false, updateURL = true) {
   }
 }
 function showLinkedFace() {
-  showFace(location.hash === '#aftercurrent' ? 1 : 0, false, false);
+  showFace(Math.max(0, faces.findIndex(face => face.hash === location.hash)), false, false);
 }
 showLinkedFace();
 window.addEventListener('hashchange', showLinkedFace);
@@ -533,7 +625,8 @@ window.addEventListener('hashchange', showLinkedFace);
 for (const [i, {tab, panel}] of faces.entries()) {
   tab.addEventListener('click', () => showFace(i));
   tab.addEventListener('keydown', event => {
-    const destination = {ArrowLeft: 1 - i, ArrowRight: 1 - i, Home: 0, End: 1}[event.key];
+    const last = faces.length - 1;
+    const destination = {ArrowLeft: i === 0 ? last : i - 1, ArrowRight: i === last ? 0 : i + 1, Home: 0, End: last}[event.key];
     if (destination === undefined) return;
     event.preventDefault();
     showFace(destination, true);
@@ -575,6 +668,7 @@ function fitCanvas(id) {
 }
 const pingDisplay = fitCanvas('scope');
 const orbitDisplay = fitCanvas('aftercurrent-scope');
+const vaultDisplay = fitCanvas('vault-scope');
 const orbitColors = ['#e5ef72', '#f7e8a3', '#d3a6fd', '#b67ce4', '#ecc6ff'];
 
 function drawOrbit(time) {
@@ -612,9 +706,49 @@ function drawOrbit(time) {
   ctx.globalAlpha = 1;
 }
 
+function drawVault(now) {
+  const {ctx, width, height} = vaultDisplay;
+  if (!width || !height) return;
+  ctx.clearRect(0, 0, width, height);
+  ctx.strokeStyle = '#e1aa7940';
+  ctx.lineWidth = 1;
+  for (let i = 1; i <= 5; i++) {
+    ctx.beginPath();
+    ctx.ellipse(width / 2, height * .57, width * i * .084, height * i * .061, 0, 0, TAU);
+    ctx.stroke();
+  }
+  for (const {voice, at} of vaultEvents) {
+    const age = now - at;
+    if (age < 0 || age > 3.1) continue;
+    const bloom = reduced.matches ? .37 : .12 + age * .18;
+    ctx.globalAlpha = .78 * Math.exp(-age * 1.30);
+    ctx.strokeStyle = ['#f8a064', '#f9cf96', '#d68763'][voice];
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.ellipse(width * [.50, .44, .57][voice], height * .57, width * bloom, height * bloom * .85, 0, 0, TAU);
+    ctx.stroke();
+  }
+  ctx.globalAlpha = 1;
+}
+
+const TAU = Math.PI * 2;
+let vaultPadState = -1;
 function draw() {
   requestAnimationFrame(draw);
   const now = context?.currentTime ?? 0;
+  vaultEvents = vaultEvents.filter(event => now - event.at < 3.1);
+  if (faceIndex === 2) {
+    const recent = vaultEvents.findLast(event => event.at <= now);
+    const padState = recent && now - recent.at < .16 ? recent.voice : -1;
+    if (padState !== vaultPadState) {
+      drumPads.forEach((pad, i) => pad.classList.toggle('struck', i === padState));
+      vaultPadState = padState;
+    }
+    const room = $('vault-signal');
+    const detail = vaultRunning ? 'LOOPING' : recent ? 'TAIL' : 'READY';
+    if (room.textContent !== detail) room.textContent = detail;
+    drawVault(now);
+  }
   const readySteps = playheadEvents.filter(event => event.at <= now);
   if (readySteps.length) markStep(readySteps.at(-1).step);
   playheadEvents = playheadEvents.filter(event => event.at > now);
@@ -625,6 +759,7 @@ function draw() {
   if ($('signal').textContent !== signal) $('signal').textContent = signal;
   const orbitSignal = layer ? 'IN MOTION' : 'STILL';
   if ($('layer-signal').textContent !== orbitSignal) $('layer-signal').textContent = orbitSignal;
+  if (faceIndex === 2) return;
   if (faceIndex === 1) {
     drawOrbit(now);
     return;
