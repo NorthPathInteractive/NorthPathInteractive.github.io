@@ -24,7 +24,12 @@ main{max-width:900px;margin:auto;padding:32px 20px 64px}a{color:var(--lime)}head
 <div class="field"><label for="speed">Speed: <span id="speedval">1.0×</span></label><input id="speed" type="range" min=".65" max="1.6" value="1" step=".05"></div>
 <div class="row"><button class="primary" id="play">▶ Play</button><button id="pause" disabled>Ⅱ Pause</button><button id="stop" disabled>■ Stop</button></div>
 </div><div class="progress"><i id="bar"></i></div>
-<label for="text">Extracted text (editable)</label><textarea id="text" spellcheck="false">Welcome to the Read Aloud Lab, a North Path Interactive experiment. Choose a document above, or listen to this short sample. Use the voice menu and speed slider to make the narration comfortable. Your document stays in this browser tab while you listen.</textarea>
+<div class="row"><label for="text">Extracted text (editable)</label><button type="button" id="sample-story">Load sample story</button><a href="./assets/sample-story.txt" download>Download sample TXT</a></div><textarea id="text" spellcheck="false">The Lantern Keeper
+
+Beyond the last village, where the pine forest met the sea, an old lantern keeper lived in a little stone cottage. Each evening, he climbed the winding stairs of the lighthouse and lit its golden lamp. Far below, the waves whispered against the shore, and the stars appeared one by one above the quiet water.
+
+One autumn night, a small fox wandered out of the woods and curled up beside his door. The keeper brought out a blanket and a bowl of water, then settled into his chair. Together they listened to the wind until the moon rose over the distant hills. There was nowhere else they needed to be, and nothing more to do until morning.
+</textarea>
 <details id="local-reader" open>
 <summary>Read with generated audio</summary>
 <p>Use this English voice if regular Play is silent. Audio is generated in this tab from the text above.</p>
@@ -308,4 +313,4 @@ go.onclick=()=>{
 player.addEventListener("play",()=>{el("local-audio").pause();el("audio-test").pause();if(window.speechSynthesis?.speaking)el("stop").click();});
 for(const id of ["local-audio","audio-test"])el(id).addEventListener("play",()=>player.pause());
 el("play").addEventListener("click",()=>player.pause());
-</script></body></html>
+</script><script>document.getElementById("sample-story").onclick=()=>{document.getElementById("text").value="The Lantern Keeper\n\nBeyond the last village, where the pine forest met the sea, an old lantern keeper lived in a little stone cottage. Each evening, he climbed the winding stairs of the lighthouse and lit its golden lamp. Far below, the waves whispered against the shore, and the stars appeared one by one above the quiet water.\n\nOne autumn night, a small fox wandered out of the woods and curled up beside his door. The keeper brought out a blanket and a bowl of water, then settled into his chair. Together they listened to the wind until the moon rose over the distant hills. There was nowhere else they needed to be, and nothing more to do until morning.\n";document.getElementById("status").textContent="Sample story loaded. Choose a narration engine.";};</script></body></html>
