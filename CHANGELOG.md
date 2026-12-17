@@ -1,3 +1,7 @@
+## 2026-12-17 — FM88 Soundworks
+
+- [Added](https://github.com/NorthPathInteractive/NorthPathInteractive.github.io/commit/cebb5571390fce50d98fa8f158874ad583ff807a) [FM88 Soundworks](projects/fm88-soundworks/) under In development and Music.
+
 ## 2026-12-12 — Redshift in Pong Machine
 
 - Updated the Pong Machine listing to v1.4.0 for [Redshift](projects/pong-machine/about/), a stereo beacon synthesizer.
