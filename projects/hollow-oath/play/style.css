@@ -1,0 +1,75 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  color: #e9e5d4;
+  background: #111513;
+  --ink-soft: #b6b9a9;
+  --brass: #e8b87a;
+  --line: #3c473f;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at 24% 0%, #29372c, #111513 66%);
+  min-height: 100svh;
+}
+.page { max-width: 77rem; margin: auto; padding: 2.6rem 2.5rem 3rem; }
+.heading {
+  display: flex; align-items: end; justify-content: space-between; gap: 1rem;
+  border-bottom: 1px solid var(--line); padding-bottom: 1.25rem; margin-bottom: 1.35rem;
+}
+.studio, .console-top, .rom-link, .start {
+  font: 700 .74rem/1.5 ui-monospace, monospace; letter-spacing: .13em; text-transform: uppercase;
+}
+.studio { color: var(--ink-soft); margin: 0 0 .78rem; }
+.studio span { color: var(--brass); margin: 0 .3rem; }
+h1 { margin: 0; font: 500 clamp(2.75rem,7vw,5.4rem)/.94 Georgia,serif; letter-spacing: -.045em; }
+.subtitle { color: var(--brass); font: italic clamp(1.35rem,3.5vw,2rem)/1.2 Georgia,serif; margin: .45rem 0 0; }
+.rom-link { color: var(--brass); text-decoration: none; border: 1px solid #6c614b; padding: .7rem .9rem; white-space: nowrap; }
+.rom-link:hover { background: #383125; }
+.layout { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(17rem, .85fr); gap: clamp(1.25rem,3vw,2.5rem); }
+.console { padding: .9rem; border: 1px solid #4c5b51; background: #1d251f; border-radius: 1rem; }
+.console-top { color: #b7c3ae; display: flex; justify-content: space-between; align-items: center; gap: .5rem; padding: .1rem .35rem .55rem; }
+#status { color: #e4b879; text-align: right; }
+.bezel { border: .55rem solid #0b100e; background: #070a08; border-radius: .6rem; overflow: hidden; }
+canvas { display: block; width: 100%; height: auto; aspect-ratio: 256 / 240; image-rendering: pixelated; }
+.controller { display: flex; align-items: center; justify-content: space-between; gap: .4rem; padding: .8rem .4rem .05rem; }
+button { color: #efe9d4; border: 1px solid #66756a; background: #303c32; font: 700 1rem ui-monospace,monospace; cursor: pointer; min-width: 44px; min-height: 44px; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+button:active, button.is-down { background: #d5d9be; color: #151c17; }
+:focus-visible { outline: 2px solid #f1c68d; outline-offset: 4px; }
+.dpad { display: grid; grid-template: repeat(2,44px) / repeat(3,44px); gap: 2px; }
+.dpad button { border-radius: .36rem; }
+.dpad [data-button="UP"] { grid-area: 1/2; }
+.dpad [data-button="LEFT"] { grid-area: 2/1; }
+.dpad [data-button="DOWN"] { grid-area: 2/2; }
+.dpad [data-button="RIGHT"] { grid-area: 2/3; }
+.action-buttons { display: flex; gap: .35rem; }
+.action-buttons button { border-radius: 100%; color: #fff2d9; border-color: #9a6d55; background: #694238; }
+.action-buttons button:active { color: #242018; background: #f1c68d; }
+.start { border-radius: 2rem; padding: 0 .65rem; }
+.sound-toggle {
+  font: inherit;
+  color: #dfc59f;
+  border-color: #605b4c;
+  border-radius: .4rem;
+  padding-inline: .65rem;
+}
+.sound-toggle[aria-pressed="true"] { color: #152019; background: #b8cfb6; border-color: #b8cfb6; }
+.field-guide { padding: 1rem .15rem 0; }
+h2 { font: 500 2rem Georgia,serif; margin: 0 0 .9rem; }
+.field-guide p { color: var(--ink-soft); line-height: 1.6; margin: .7rem 0 1rem; }
+.keys { margin: 1.65rem 0 1rem; border-top: 1px solid var(--line); }
+.keys div { display: flex; gap: .5rem; justify-content: space-between; border-bottom: 1px solid var(--line); padding: .65rem 0; }
+dd { margin: 0; color: var(--brass); }
+summary { cursor: pointer; min-height: 44px; padding-top: .55rem; }
+@media (max-width: 720px) {
+  .page { padding: 1.2rem .75rem 2rem; }
+  .heading { align-items: start; gap: .3rem; margin-bottom: .8rem; }
+  .studio { font-size: .66rem; letter-spacing: .08em; }
+  .rom-link { font-size: .65rem; letter-spacing: .05em; padding: .45rem; }
+  .layout { grid-template-columns: 1fr; }
+  .console { padding: .55rem; }
+  .bezel { border-width: .35rem; }
+  .controller { padding-inline: .1rem; }
+  .field-guide { padding: 0 .35rem; }
+}

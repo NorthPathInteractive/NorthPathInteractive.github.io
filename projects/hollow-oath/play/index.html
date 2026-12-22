@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111513">
+<title>Hollow Oath · Serah’s Destiny</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="vendor/jsnes.min.js"></script>
+<script defer src="cartridge.js"></script>
+<script defer src="player.js"></script>
+</head>
+<body>
+<main class="page">
+  <header class="heading">
+    <div>
+      <p class="studio">North Path Interactive <span aria-hidden="true">/</span> NES Homebrew</p>
+      <h1>Hollow Oath</h1>
+      <p class="subtitle">Serah’s Destiny</p>
+    </div>
+    <a class="rom-link" href="hollow-oath.nes" download>Download .nes</a>
+  </header>
+  <div class="layout">
+    <section class="arcade" aria-label="NES emulator">
+      <div class="console">
+        <div class="console-top">
+          <span id="status" role="status">Loading cartridge</span>
+          <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false">Sound</button>
+        </div>
+        <div class="bezel">
+          <canvas id="screen" width="256" height="240" role="img" aria-label="Hollow Oath NES game screen"></canvas>
+        </div>
+        <div class="controller" aria-label="Touch controls">
+          <div class="dpad">
+            <button data-button="UP" aria-label="Step forward">▲</button>
+            <button data-button="LEFT" aria-label="Turn left or previous action">◀</button>
+            <button data-button="RIGHT" aria-label="Turn right or next action">▶</button>
+            <button data-button="DOWN" aria-label="Step backward">▼</button>
+          </div>
+          <button data-button="START" class="start">Start</button>
+          <div class="action-buttons">
+            <button data-button="B" aria-label="B, back or retreat">B</button>
+            <button data-button="A" aria-label="A, select or act">A</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <aside class="field-guide">
+      <h2>Brae Hollow</h2>
+      <p>Start in Brae Hollow, a village below a burned monastery. A bell in the Vault has started ringing again.</p>
+      <p>Visit the Lantern Pub and accept a quest before entering the Cinder Vault. Use Up or Down to browse postings, X to talk or accept, and Z to decline. Return to the board to collect rewards. Buy weapons, armor, and shields at Iron &amp; Oak or heal at the Bell Chapel.</p>
+      <dl class="keys">
+        <div><dt>Move / turn</dt><dd>Arrow keys</dd></div>
+        <div><dt>Combat action / target</dt><dd>Left / Right · Up / Down</dd></div>
+        <div><dt>Select / act</dt><dd>X</dd></div>
+        <div><dt>Back / retreat</dt><dd>Z</dd></div>
+        <div><dt>Start / view party</dt><dd>Enter</dd></div>
+      </dl>
+      <details>
+        <summary>Party, shop, and combat</summary>
+        <p>Warriors favour Strength, thieves favour Agility, and magicians favour Intelligence. Strength modifies melee attacks and damage. Agility modifies Armor Class. Press Start and then A to open Equipment outside combat.</p>
+        <p>At Iron &amp; Oak, use Up or Down to browse items and Left or Right to preview them on another hero. The shop shows who has the highlighted item equipped. Press Enter for the hero’s full stats, X to buy, or Z to leave.</p>
+        <p>HP is on the left and prepared spell slots are on the right. Warriors and thieves have empty spell bars. On a magician’s turn, choose Spell. Each magician can prepare one spell at a campfire. Hex damages an enemy, and Mend heals a wounded ally. Use Left or Right to choose the ally. A cast spends the prepared spell. Guard reduces damage during the enemy phase.</p>
+        <p>The map shows one of sixteen 8×8 wings. Wing coordinates read north, then east. Return to the ladder in wing (0, 0) and press X to climb back to town. Wolves and goblins roam the Vault. Each living party member acts, then each surviving enemy gets a turn. Enemy actions advance automatically. Press A to skip the pause. Use Up or Down to select a foe to strike or Hex. Press A on a campfire tile to enter the bonfire room. Press A inside to rest and prepare spells. Left or Right selects a spell, A moves to the next magician, and B finishes preparation. Press B from the room to return to the Vault.</p>
+      </details>
+    </aside>
+  </div>
+</main>
+</body>
+</html>
