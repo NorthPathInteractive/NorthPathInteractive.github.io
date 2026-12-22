@@ -80,3 +80,6 @@ summary { cursor: pointer; min-height: 44px; padding-top: .55rem; }
   .controller { padding-inline: .1rem; }
   .field-guide { padding: 0 .35rem; }
 }
+
+.audio-status { color: #d3dcca; font: 600 .8rem/1.4 system-ui,sans-serif; margin: 0 .35rem .6rem; }
+

@@ -11,8 +11,11 @@ const keys = new Map([
 ]);
 const pendingButtons = [];
 const soundToggle = document.querySelector("#sound-toggle");
+const audioStatus = document.querySelector("#audio-status");
 const audioRate = 48000;
 const audioBlock = 1024;
+const audioGain = 2.0;
+const activeSources = new Set();
 const leftSamples = new Float32Array(audioBlock);
 const rightSamples = new Float32Array(audioBlock);
 let audio;
@@ -21,6 +24,7 @@ let sampleOffset = 0;
 let playAt = 0;
 let soundEnabled = false;
 let soundPreferenceSet = false;
+let audioRequest = 0;
 let activeButton = null;
 let inputFrames = 0;
 let emulator;
@@ -81,54 +85,85 @@ function fillAudio(left, right) {
   const sound = audio.createBufferSource();
   sound.buffer = buffer;
   sound.connect(output);
-  if (playAt < audio.currentTime) playAt = audio.currentTime + 0.035;
+  if (playAt < audio.currentTime) playAt = audio.currentTime + 0.085;
+  activeSources.add(sound);
+  sound.onended = () => { activeSources.delete(sound); sound.disconnect(); };
   sound.start(playAt);
   playAt += buffer.duration;
 }
 
 function updateMuteButton() {
-  soundToggle.textContent = soundEnabled ? "Mute OFF" : "Mute ON";
-  soundToggle.setAttribute("aria-pressed", String(!soundEnabled));
+  const running = soundEnabled && audio?.state === "running";
+  soundToggle.textContent = running ? "Mute OFF" : "Mute ON";
+  soundToggle.setAttribute("aria-pressed", String(!running));
+  audioStatus.textContent = running ? "Music enabled" : soundEnabled ?
+    "Audio is waiting for a click — tap Mute ON to retry" : "Music muted";
+}
+
+function clearAudioQueue() {
+  sampleOffset = 0;
+  playAt = 0;
+  for (const source of activeSources) {
+    try { source.stop(); } catch {}
+    source.disconnect();
+  }
+  activeSources.clear();
 }
 
 async function setSound(enabled) {
+  const request = ++audioRequest;
   soundEnabled = enabled;
   updateMuteButton();
   if (!enabled) {
     if (output) output.gain.value = 0;
-    sampleOffset = 0;
+    clearAudioQueue();
     return;
   }
 
   try {
-    if (!audio) {
+    if (!audio || audio.state === "closed") {
       const AudioContext = window.AudioContext || window.webkitAudioContext;
+      if (!AudioContext) throw new Error("Web Audio is unavailable");
       audio = new AudioContext();
       output = audio.createGain();
+      output.gain.value = 0;
       const highpass = audio.createBiquadFilter();
       highpass.type = "highpass";
       highpass.frequency.value = 28;
+      const limiter = audio.createDynamicsCompressor();
+      limiter.threshold.value = -8;
+      limiter.knee.value = 8;
+      limiter.ratio.value = 6;
+      limiter.attack.value = 0.003;
+      limiter.release.value = 0.15;
       output.connect(highpass);
-      highpass.connect(audio.destination);
+      highpass.connect(limiter);
+      limiter.connect(audio.destination);
+      audio.addEventListener("statechange", updateMuteButton);
     }
     await audio.resume();
-    if (soundEnabled) output.gain.value = 0.32;
+    if (request !== audioRequest) return;
+    clearAudioQueue();
+    if (soundEnabled && audio.state === "running") output.gain.value = audioGain;
+    updateMuteButton();
   } catch (error) {
+    if (request !== audioRequest) return;
     soundEnabled = false;
     updateMuteButton();
-    status.textContent = "Audio unavailable";
+    audioStatus.textContent = "Audio could not start — click Mute ON to retry";
     console.error(error);
   }
 }
 
-soundToggle.addEventListener("click", () => {
+soundToggle.addEventListener("click", event => {
   soundPreferenceSet = true;
-  void setSound(!soundEnabled);
+  void setSound(!(soundEnabled && audio?.state === "running"));
+  if (event.detail > 0) canvas.focus({preventScroll: true});
 });
 
 function queue(button) {
   if (!emulator || pendingButtons.length >= 12) return;
-  if (button === "START" && !soundPreferenceSet && !soundEnabled) void setSound(true);
+  if (button === "START" && !soundPreferenceSet && audio?.state !== "running") void setSound(true);
   pendingButtons.push(button);
 }
 
@@ -177,7 +212,11 @@ for (const element of document.querySelectorAll("[data-button]")) {
   for (const type of ["pointerup", "pointercancel", "lostpointercapture"]) {
     element.addEventListener(type, () => element.classList.remove("is-down"));
   }
+  element.addEventListener("pointerup", () => {
+    if (button === "START" && !soundPreferenceSet && audio?.state !== "running") void setSound(true);
+  });
   element.addEventListener("click", event => {
     if (event.detail === 0) queue(button);
   });
 }
+
