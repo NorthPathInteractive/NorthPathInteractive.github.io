@@ -77,6 +77,14 @@ const trackedSites = [
     category: 'stores',
     url: 'https://gtgames.ca/collections/n64',
   },
+  {
+    id: 'frawst-fever-games',
+    name: 'Frawst Fever Games',
+    category: 'stores',
+    url: 'https://www.frawstfevergames.ca/shop?sort=newest',
+    note: 'Retro game shop, newest listings first.',
+    linkLabel: 'Open newest listings',
+  },
 ];
 
 const legacyStorageKey = 'north-path.daily-rounds.v1';
