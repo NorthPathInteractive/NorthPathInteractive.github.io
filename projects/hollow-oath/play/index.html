@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#111513">
 <title>Hollow Oath · Serah’s Destiny</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=mute2">
 <script defer src="vendor/jsnes.min.js"></script>
 <script defer src="cartridge.js"></script>
-<script defer src="player.js"></script>
+<script defer src="player.js?v=mute2"></script>
 </head>
 <body>
 <main class="page">
@@ -25,7 +25,7 @@
       <div class="console">
         <div class="console-top">
           <span id="status" role="status">Loading cartridge</span>
-          <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false">Sound</button>
+          <button class="sound-toggle" id="sound-toggle" type="button" aria-label="Mute" aria-pressed="true">Mute ON</button>
         </div>
         <div class="bezel">
           <canvas id="screen" width="256" height="240" role="img" aria-label="Hollow Oath NES game screen"></canvas>

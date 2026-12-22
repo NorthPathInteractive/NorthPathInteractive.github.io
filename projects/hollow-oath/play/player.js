@@ -86,9 +86,14 @@ function fillAudio(left, right) {
   playAt += buffer.duration;
 }
 
+function updateMuteButton() {
+  soundToggle.textContent = soundEnabled ? "Mute OFF" : "Mute ON";
+  soundToggle.setAttribute("aria-pressed", String(!soundEnabled));
+}
+
 async function setSound(enabled) {
   soundEnabled = enabled;
-  soundToggle.setAttribute("aria-pressed", String(enabled));
+  updateMuteButton();
   if (!enabled) {
     if (output) output.gain.value = 0;
     sampleOffset = 0;
@@ -110,7 +115,7 @@ async function setSound(enabled) {
     if (soundEnabled) output.gain.value = 0.32;
   } catch (error) {
     soundEnabled = false;
-    soundToggle.setAttribute("aria-pressed", "false");
+    updateMuteButton();
     status.textContent = "Audio unavailable";
     console.error(error);
   }

@@ -48,13 +48,20 @@ button:active, button.is-down { background: #d5d9be; color: #151c17; }
 .action-buttons button:active { color: #242018; background: #f1c68d; }
 .start { border-radius: 2rem; padding: 0 .65rem; }
 .sound-toggle {
-  font: inherit;
-  color: #dfc59f;
-  border-color: #605b4c;
+  font: 800 .94rem/1.2 ui-monospace, monospace;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: #152019;
+  background: #b8cfb6;
+  border: 2px solid #d0e3cc;
   border-radius: .4rem;
-  padding-inline: .65rem;
+  padding: .65rem .9rem;
+  min-width: 8.4rem;
+  min-height: 44px;
+  white-space: nowrap;
 }
-.sound-toggle[aria-pressed="true"] { color: #152019; background: #b8cfb6; border-color: #b8cfb6; }
+.sound-toggle[aria-pressed="true"] { color: #251a0e; background: #e8b87a; border-color: #f4d2a1; }
+.sound-toggle:hover { filter: brightness(1.12); }
 .field-guide { padding: 1rem .15rem 0; }
 h2 { font: 500 2rem Georgia,serif; margin: 0 0 .9rem; }
 .field-guide p { color: var(--ink-soft); line-height: 1.6; margin: .7rem 0 1rem; }
