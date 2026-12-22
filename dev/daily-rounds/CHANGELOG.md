@@ -1,5 +1,11 @@
 # Daily Rounds changelog
 
+## v0.2.10 · December 22, 2026
+
+### Added
+
+- Added Frawst Fever Games’ shop, sorted by newest listings, as a daily check-in.
+
 ## v0.2.9 · December 8, 2026
 
 ### Changed
