@@ -1,0 +1,2194 @@
+[
+  {
+    "id": "retro-room-retron-5",
+    "title": "Retro Room — RetroN 5 Master List",
+    "category": "Gaming",
+    "updated": "2026-12-26",
+    "description": "In-stock cartridge recommendations for value, psychedelic visuals, music, shared play and sword & sorcery.",
+    "tags": [
+      "Retro Room",
+      "RetroN 5",
+      "Gaming",
+      "Shopping"
+    ],
+    "type": "games",
+    "rows": [
+      {
+        "title": "Columns",
+        "system": "Genesis",
+        "price": 8,
+        "tags": [
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Columns",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Columns%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Columns%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "Ecco the Dolphin",
+        "system": "Genesis",
+        "price": 12,
+        "tags": [
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": 1,
+        "note": "Mysterious underwater worlds, atmospheric FM synth and cosmic science fiction.",
+        "shop": "https://www.theretroroom.ca/products/ecco-the-dolphin-cart-only-sg",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=WcAHjSKcwOs",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Ecco%20the%20Dolphin%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "Sub-Terrania",
+        "system": "Genesis",
+        "price": 12,
+        "tags": [
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": 3,
+        "note": "Alien caverns, gravity flight and Jesper Kyd's atmospheric electronic score.",
+        "shop": "https://www.theretroroom.ca/products/sub-terrania-sgg",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/results?search_query=Sub-Terrania%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Sub-Terrania%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "Sonic the Hedgehog 2",
+        "system": "Genesis",
+        "price": 12,
+        "tags": [
+          "Psychedelic",
+          "Music",
+          "Co-op"
+        ],
+        "rank": 8,
+        "note": "Colourful special stages, fantastic FM music and shared play.",
+        "shop": "https://www.theretroroom.ca/products/sonic-the-hedgehog-sg",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/results?search_query=Sonic%20the%20Hedgehog%202%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Sonic%20the%20Hedgehog%202%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "Columns III",
+        "system": "Genesis",
+        "price": 14,
+        "tags": [
+          "Psychedelic",
+          "Music",
+          "Versus"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Columns%20III",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Columns%20III%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Columns%20III%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "The Adventures of Mighty Max",
+        "system": "Genesis",
+        "price": 14,
+        "tags": [
+          "Psychedelic",
+          "Co-op"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=The%20Adventures%20of%20Mighty%20Max",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=The%20Adventures%20of%20Mighty%20Max%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=The%20Adventures%20of%20Mighty%20Max%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "The Jungle Book",
+        "system": "Genesis",
+        "price": 14,
+        "tags": [
+          "Music",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=The%20Jungle%20Book",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=The%20Jungle%20Book%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=The%20Jungle%20Book%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "Mighty Morphin Power Rangers",
+        "system": "Genesis",
+        "price": 14,
+        "tags": [
+          "Versus"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Mighty%20Morphin%20Power%20Rangers",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Mighty%20Morphin%20Power%20Rangers%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Mighty%20Morphin%20Power%20Rangers%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "NHLPA Hockey 93",
+        "system": "Genesis",
+        "price": 14,
+        "tags": [
+          "Co-op",
+          "Versus"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=NHLPA%20Hockey%2093",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=NHLPA%20Hockey%2093%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=NHLPA%20Hockey%2093%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "Eternal Champions",
+        "system": "Genesis",
+        "price": 18,
+        "tags": [
+          "Music",
+          "Versus"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Eternal%20Champions",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Eternal%20Champions%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Eternal%20Champions%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "B.O.B.",
+        "system": "Genesis",
+        "price": 20,
+        "tags": [
+          "Psychedelic",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=B.O.B.",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=B.O.B.%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=B.O.B.%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "Pac-Man 2: The New Adventures",
+        "system": "Genesis",
+        "price": 20,
+        "tags": [
+          "Psychedelic"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Pac-Man%202%3A%20The%20New%20Adventures",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Pac-Man%202%3A%20The%20New%20Adventures%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Pac-Man%202%3A%20The%20New%20Adventures%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "Power Rangers: The Movie",
+        "system": "Genesis",
+        "price": 20,
+        "tags": [
+          "Music",
+          "Co-op"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/products/mighty-morphin-power-rangers-the-movie-cart-only-sg",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/results?search_query=Power%20Rangers%3A%20The%20Movie%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Power%20Rangers%3A%20The%20Movie%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "Last Battle",
+        "system": "Genesis",
+        "price": 30,
+        "tags": [
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Last%20Battle",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Last%20Battle%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Last%20Battle%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "Zero Tolerance",
+        "system": "Genesis",
+        "price": 30,
+        "tags": [
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Zero%20Tolerance",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Zero%20Tolerance%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Zero%20Tolerance%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "Garfield: Caught in the Act",
+        "system": "Genesis",
+        "price": 38,
+        "tags": [
+          "Psychedelic",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Garfield%3A%20Caught%20in%20the%20Act",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Garfield%3A%20Caught%20in%20the%20Act%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Garfield%3A%20Caught%20in%20the%20Act%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "Flashback",
+        "system": "Genesis",
+        "price": 42,
+        "tags": [
+          "Psychedelic"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Flashback",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Flashback%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Flashback%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "Space Harrier II",
+        "system": "Genesis",
+        "price": 44,
+        "tags": [
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Space%20Harrier%20II",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Space%20Harrier%20II%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Space%20Harrier%20II%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "Scooby-Doo Mystery",
+        "system": "Genesis",
+        "price": 68,
+        "tags": [
+          "Psychedelic"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Scooby-Doo%20Mystery",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Scooby-Doo%20Mystery%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Scooby-Doo%20Mystery%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "Mad Stalker: Full Metal Forth",
+        "system": "Genesis",
+        "price": 76,
+        "tags": [
+          "Music",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/products/mad-world-full-metal-forth-sg",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/results?search_query=Mad%20Stalker%3A%20Full%20Metal%20Forth%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Mad%20Stalker%3A%20Full%20Metal%20Forth%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "Zombies Ate My Neighbors – LRG",
+        "system": "Genesis",
+        "price": 76,
+        "tags": [
+          "Psychedelic",
+          "Music",
+          "Co-op"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/products/zombies-ate-my-neighbours-snes",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/results?search_query=Zombies%20Ate%20My%20Neighbors%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Zombies%20Ate%20My%20Neighbors%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "The Terminator",
+        "system": "Genesis",
+        "price": 84,
+        "tags": [
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=The%20Terminator",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=The%20Terminator%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=The%20Terminator%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "Batman",
+        "system": "Genesis",
+        "price": 146,
+        "tags": [
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Batman",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Batman%20Genesis%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Batman%20Genesis%20gameplay%20screenshot"
+      },
+      {
+        "title": "Solstice",
+        "system": "NES",
+        "price": 10,
+        "tags": [
+          "Psychedelic",
+          "Music",
+          "Fantasy"
+        ],
+        "rank": 2,
+        "note": "Isometric dungeons, magic, puzzles and Tim Follin's remarkable soundtrack.",
+        "shop": "https://www.theretroroom.ca/search?q=Solstice",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Solstice%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Solstice%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "MagMax",
+        "system": "NES",
+        "price": 10,
+        "tags": [
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=MagMax",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=MagMax%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=MagMax%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Cybernoid",
+        "system": "NES",
+        "price": 10,
+        "tags": [
+          "Psychedelic"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Cybernoid",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Cybernoid%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Cybernoid%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Flying Dragon",
+        "system": "NES",
+        "price": 10,
+        "tags": [
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Flying%20Dragon",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Flying%20Dragon%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Flying%20Dragon%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Ironsword: Wizards & Warriors II",
+        "system": "NES",
+        "price": 14,
+        "tags": [
+          "Music",
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Ironsword%3A%20Wizards%20%26%20Warriors%20II",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Ironsword%3A%20Wizards%20%26%20Warriors%20II%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Ironsword%3A%20Wizards%20%26%20Warriors%20II%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Defender of the Crown",
+        "system": "NES",
+        "price": 14,
+        "tags": [
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Defender%20of%20the%20Crown",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Defender%20of%20the%20Crown%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Defender%20of%20the%20Crown%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Wizards & Warriors",
+        "system": "NES",
+        "price": 16,
+        "tags": [
+          "Music",
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Wizards%20%26%20Warriors",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Wizards%20%26%20Warriors%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Wizards%20%26%20Warriors%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Spy vs. Spy",
+        "system": "NES",
+        "price": 16,
+        "tags": [
+          "Versus"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Spy%20vs.%20Spy",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Spy%20vs.%20Spy%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Spy%20vs.%20Spy%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Amagon",
+        "system": "NES",
+        "price": 16,
+        "tags": [
+          "Psychedelic"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Amagon",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Amagon%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Amagon%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "StarTropics",
+        "system": "NES",
+        "price": 18,
+        "tags": [
+          "Music",
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=StarTropics",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=StarTropics%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=StarTropics%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Ninja Gaiden",
+        "system": "NES",
+        "price": 18,
+        "tags": [
+          "Music",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Ninja%20Gaiden",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Ninja%20Gaiden%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Ninja%20Gaiden%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Gauntlet II",
+        "system": "NES",
+        "price": 20,
+        "tags": [
+          "Co-op",
+          "Fantasy"
+        ],
+        "rank": 4,
+        "note": "Classic co-op dungeon crawling with warriors, wizards and treasure.",
+        "shop": "https://www.theretroroom.ca/search?q=Gauntlet%20II",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Gauntlet%20II%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Gauntlet%20II%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Rygar",
+        "system": "NES",
+        "price": 24,
+        "tags": [
+          "Music",
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Rygar",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Rygar%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Rygar%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Puss 'n Boots",
+        "system": "NES",
+        "price": 26,
+        "tags": [
+          "Psychedelic"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Puss%20'n%20Boots",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Puss%20'n%20Boots%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Puss%20'n%20Boots%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Castle of Dragon",
+        "system": "NES",
+        "price": 28,
+        "tags": [
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Castle%20of%20Dragon",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Castle%20of%20Dragon%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Castle%20of%20Dragon%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "The Magic of Scheherazade",
+        "system": "NES",
+        "price": 28,
+        "tags": [
+          "Psychedelic",
+          "Music",
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=The%20Magic%20of%20Scheherazade",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=The%20Magic%20of%20Scheherazade%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=The%20Magic%20of%20Scheherazade%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Super C",
+        "system": "NES",
+        "price": 32,
+        "tags": [
+          "Music",
+          "Co-op"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Super%20C",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Super%20C%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20C%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Final Fantasy",
+        "system": "NES",
+        "price": 34,
+        "tags": [
+          "Music",
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Final%20Fantasy",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Final%20Fantasy%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Final%20Fantasy%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Super Mario Bros. 3",
+        "system": "NES",
+        "price": 36,
+        "tags": [
+          "Psychedelic",
+          "Music",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Super%20Mario%20Bros.%203",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Super%20Mario%20Bros.%203%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20Bros.%203%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Time Lord",
+        "system": "NES",
+        "price": 50,
+        "tags": [
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Time%20Lord",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Time%20Lord%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Time%20Lord%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Rod Land – Collector's Edition",
+        "system": "NES",
+        "price": 85,
+        "tags": [
+          "Psychedelic",
+          "Co-op"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/products/rod-land-collectors-edition-nes",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/results?search_query=Rod%20Land%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Rod%20Land%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Battletoads & Double Dragon",
+        "system": "NES",
+        "price": 86,
+        "tags": [
+          "Psychedelic",
+          "Music",
+          "Co-op"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Battletoads%20%26%20Double%20Dragon",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Battletoads%20%26%20Double%20Dragon%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Battletoads%20%26%20Double%20Dragon%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Blaster Master",
+        "system": "NES",
+        "price": 88,
+        "tags": [
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Blaster%20Master",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Blaster%20Master%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Blaster%20Master%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Dragon Warrior IV",
+        "system": "NES",
+        "price": 390,
+        "tags": [
+          "Music",
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Dragon%20Warrior%20IV",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Dragon%20Warrior%20IV%20NES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Dragon%20Warrior%20IV%20NES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Zoop",
+        "system": "SNES",
+        "price": 8,
+        "tags": [
+          "Psychedelic"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Zoop",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Zoop%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Zoop%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Pac-Man 2: The New Adventures",
+        "system": "SNES",
+        "price": 10,
+        "tags": [
+          "Psychedelic"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Pac-Man%202%3A%20The%20New%20Adventures",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Pac-Man%202%3A%20The%20New%20Adventures%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Pac-Man%202%3A%20The%20New%20Adventures%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Pac-Attack",
+        "system": "SNES",
+        "price": 12,
+        "tags": [
+          "Psychedelic",
+          "Versus"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Pac-Attack",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Pac-Attack%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Pac-Attack%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Populous",
+        "system": "SNES",
+        "price": 12,
+        "tags": [
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Populous",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Populous%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Populous%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Drakkhen",
+        "system": "SNES",
+        "price": 14,
+        "tags": [
+          "Psychedelic",
+          "Fantasy"
+        ],
+        "rank": 5,
+        "note": "Unusual first-person fantasy landscapes and an eerie atmosphere.",
+        "shop": "https://www.theretroroom.ca/products/drakkhen-snes",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/results?search_query=Drakkhen%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Drakkhen%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "NBA Jam",
+        "system": "SNES",
+        "price": 14,
+        "tags": [
+          "Co-op",
+          "Versus"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/products/nba-jam-label-wear-snes",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/results?search_query=NBA%20Jam%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=NBA%20Jam%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Pitfall: The Mayan Adventure",
+        "system": "SNES",
+        "price": 16,
+        "tags": [
+          "Music",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Pitfall%3A%20The%20Mayan%20Adventure",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Pitfall%3A%20The%20Mayan%20Adventure%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Pitfall%3A%20The%20Mayan%20Adventure%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Tuff E Nuff",
+        "system": "SNES",
+        "price": 16,
+        "tags": [
+          "Versus"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Tuff%20E%20Nuff",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Tuff%20E%20Nuff%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Tuff%20E%20Nuff%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Spider-Man and X-Men",
+        "system": "SNES",
+        "price": 18,
+        "tags": [
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Spider-Man%20and%20X-Men",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Spider-Man%20and%20X-Men%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Spider-Man%20and%20X-Men%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Zool",
+        "system": "SNES",
+        "price": 20,
+        "tags": [
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Zool",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Zool%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Zool%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Double Dragon V",
+        "system": "SNES",
+        "price": 22,
+        "tags": [
+          "Versus"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Double%20Dragon%20V",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Double%20Dragon%20V%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Double%20Dragon%20V%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Captain America and the Avengers",
+        "system": "SNES",
+        "price": 24,
+        "tags": [
+          "Co-op"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Captain%20America%20and%20the%20Avengers",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Captain%20America%20and%20the%20Avengers%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Captain%20America%20and%20the%20Avengers%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Chuck Rock",
+        "system": "SNES",
+        "price": 24,
+        "tags": [
+          "Psychedelic"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Chuck%20Rock",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Chuck%20Rock%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Chuck%20Rock%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Super Mario World",
+        "system": "SNES",
+        "price": 26,
+        "tags": [
+          "Psychedelic",
+          "Music",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Super%20Mario%20World",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Super%20Mario%20World%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20World%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Battle Cars",
+        "system": "SNES",
+        "price": 30,
+        "tags": [
+          "Music",
+          "Versus"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Battle%20Cars",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Battle%20Cars%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Battle%20Cars%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Super Buster Bros.",
+        "system": "SNES",
+        "price": 36,
+        "tags": [
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Super%20Buster%20Bros.",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Super%20Buster%20Bros.%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Buster%20Bros.%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Ys III: Wanderers from Ys",
+        "system": "SNES",
+        "price": 38,
+        "tags": [
+          "Music",
+          "Fantasy"
+        ],
+        "rank": 7,
+        "note": "Side-scrolling fantasy action RPG with a melodic soundtrack.",
+        "shop": "https://www.theretroroom.ca/products/ys-iii-wanderers-from-ys-snes-1",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/results?search_query=Ys%20III%3A%20Wanderers%20from%20Ys%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Ys%20III%3A%20Wanderers%20from%20Ys%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Ultimate Mortal Kombat 3",
+        "system": "SNES",
+        "price": 38,
+        "tags": [
+          "Versus"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Ultimate%20Mortal%20Kombat%203",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Ultimate%20Mortal%20Kombat%203%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Ultimate%20Mortal%20Kombat%203%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "D-Force (boxed)",
+        "system": "SNES",
+        "price": 48,
+        "tags": [
+          "Psychedelic"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=D-Force",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=D-Force%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=D-Force%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Jurassic Park (boxed)",
+        "system": "SNES",
+        "price": 50,
+        "tags": [
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Jurassic%20Park",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Jurassic%20Park%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Jurassic%20Park%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "ClayFighter (boxed)",
+        "system": "SNES",
+        "price": 52,
+        "tags": [
+          "Psychedelic",
+          "Versus"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=ClayFighter",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=ClayFighter%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=ClayFighter%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Power Instinct",
+        "system": "SNES",
+        "price": 72,
+        "tags": [
+          "Versus"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Power%20Instinct",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Power%20Instinct%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Power%20Instinct%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Addams Family Values (boxed)",
+        "system": "SNES",
+        "price": 75,
+        "tags": [
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Addams%20Family%20Values",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Addams%20Family%20Values%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Addams%20Family%20Values%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Kendo Rage",
+        "system": "SNES",
+        "price": 80,
+        "tags": [
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Kendo%20Rage",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Kendo%20Rage%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Kendo%20Rage%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Shockman Zero – LRG",
+        "system": "SNES",
+        "price": 100,
+        "tags": [
+          "Music",
+          "Co-op"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/products/kaizou-choujin-schbibinman-zero-shockman-zero-lrg-snes",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/results?search_query=Shockman%20Zero%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Shockman%20Zero%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Dragon View",
+        "system": "SNES",
+        "price": 110,
+        "tags": [
+          "Fantasy",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Dragon%20View",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Dragon%20View%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Dragon%20View%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Final Fantasy III",
+        "system": "SNES",
+        "price": 124,
+        "tags": [
+          "Fantasy",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Final%20Fantasy%20III",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Final%20Fantasy%20III%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Final%20Fantasy%20III%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Zombies Ate My Neighbors (boxed)",
+        "system": "SNES",
+        "price": 128,
+        "tags": [
+          "Psychedelic",
+          "Music",
+          "Co-op"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Zombies%20Ate%20My%20Neighbors",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Zombies%20Ate%20My%20Neighbors%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Zombies%20Ate%20My%20Neighbors%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Final Fantasy II",
+        "system": "SNES",
+        "price": 266,
+        "tags": [
+          "Fantasy",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Final%20Fantasy%20II",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Final%20Fantasy%20II%20SNES%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Final%20Fantasy%20II%20SNES%20gameplay%20screenshot"
+      },
+      {
+        "title": "Qix",
+        "system": "GB / GBC",
+        "price": 10,
+        "tags": [
+          "Psychedelic"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Qix",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Qix%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Qix%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Tetris",
+        "system": "GB / GBC",
+        "price": 10,
+        "tags": [
+          "Music",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Tetris",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Tetris%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Tetris%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Super R.C. Pro-Am",
+        "system": "GB / GBC",
+        "price": 10,
+        "tags": [
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Super%20R.C.%20Pro-Am",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Super%20R.C.%20Pro-Am%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20R.C.%20Pro-Am%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Turok: Rage Wars",
+        "system": "GB / GBC",
+        "price": 14,
+        "tags": [
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Turok%3A%20Rage%20Wars",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Turok%3A%20Rage%20Wars%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Turok%3A%20Rage%20Wars%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Dr. Mario",
+        "system": "GB / GBC",
+        "price": 16,
+        "tags": [
+          "Music",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Dr.%20Mario",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Dr.%20Mario%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Dr.%20Mario%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Tetris 2",
+        "system": "GB / GBC",
+        "price": 16,
+        "tags": [
+          "Psychedelic",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Tetris%202",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Tetris%202%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Tetris%202%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Bugs Bunny Crazy Castle 2",
+        "system": "GB / GBC",
+        "price": 16,
+        "tags": [
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Bugs%20Bunny%20Crazy%20Castle%202",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Bugs%20Bunny%20Crazy%20Castle%202%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Bugs%20Bunny%20Crazy%20Castle%202%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Balloon Kid",
+        "system": "GB / GBC",
+        "price": 18,
+        "tags": [
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Balloon%20Kid",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Balloon%20Kid%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Balloon%20Kid%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Sabrina: Zapped!",
+        "system": "GB / GBC",
+        "price": 18,
+        "tags": [
+          "Psychedelic"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Sabrina%3A%20Zapped!",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Sabrina%3A%20Zapped!%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Sabrina%3A%20Zapped!%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Snoopy's Magic Show",
+        "system": "GB / GBC",
+        "price": 20,
+        "tags": [
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Snoopy's%20Magic%20Show",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Snoopy's%20Magic%20Show%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Snoopy's%20Magic%20Show%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Fortified Zone",
+        "system": "GB / GBC",
+        "price": 26,
+        "tags": [
+          "Music",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Fortified%20Zone",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Fortified%20Zone%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Fortified%20Zone%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Speedy Gonzales",
+        "system": "GB / GBC",
+        "price": 26,
+        "tags": [
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Speedy%20Gonzales",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Speedy%20Gonzales%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Speedy%20Gonzales%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Super Mario Land 2",
+        "system": "GB / GBC",
+        "price": 28,
+        "tags": [
+          "Psychedelic",
+          "Music",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Super%20Mario%20Land%202",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Super%20Mario%20Land%202%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20Land%202%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Pocket Bomberman",
+        "system": "GB / GBC",
+        "price": 30,
+        "tags": [
+          "Music",
+          "Take turns"
+        ],
+        "rank": 9,
+        "note": "Short levels perfect for passing the controller.",
+        "shop": "https://www.theretroroom.ca/search?q=Pocket%20Bomberman",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Pocket%20Bomberman%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Pocket%20Bomberman%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Super Mario Bros. Deluxe",
+        "system": "GB / GBC",
+        "price": 32,
+        "tags": [
+          "Music",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Super%20Mario%20Bros.%20Deluxe",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Super%20Mario%20Bros.%20Deluxe%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20Bros.%20Deluxe%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Mega Man Xtreme",
+        "system": "GB / GBC",
+        "price": 46,
+        "tags": [
+          "Music",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Mega%20Man%20Xtreme",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Mega%20Man%20Xtreme%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Mega%20Man%20Xtreme%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Rod Land – Collector's Edition",
+        "system": "GB / GBC",
+        "price": 70,
+        "tags": [
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/products/rod-land-collectors-edition-gb",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/results?search_query=Rod%20Land%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Rod%20Land%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Pokémon Silver",
+        "system": "GB / GBC",
+        "price": 76,
+        "tags": [
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Pok%C3%A9mon%20Silver",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Pok%C3%A9mon%20Silver%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Pok%C3%A9mon%20Silver%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Pokémon Blue",
+        "system": "GB / GBC",
+        "price": 86,
+        "tags": [
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Pok%C3%A9mon%20Blue",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Pok%C3%A9mon%20Blue%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Pok%C3%A9mon%20Blue%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Wario Land II",
+        "system": "GB / GBC",
+        "price": 126,
+        "tags": [
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Wario%20Land%20II",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Wario%20Land%20II%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Wario%20Land%20II%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Wario Land 3",
+        "system": "GB / GBC",
+        "price": 138,
+        "tags": [
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Wario%20Land%203",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Wario%20Land%203%20GB%20%2F%20GBC%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Wario%20Land%203%20GB%20%2F%20GBC%20gameplay%20screenshot"
+      },
+      {
+        "title": "Frogger's Adventures: Temple of the Frog",
+        "system": "GBA",
+        "price": 6,
+        "tags": [
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Frogger's%20Adventures%3A%20Temple%20of%20the%20Frog",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Frogger's%20Adventures%3A%20Temple%20of%20the%20Frog%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Frogger's%20Adventures%3A%20Temple%20of%20the%20Frog%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Fortress",
+        "system": "GBA",
+        "price": 6,
+        "tags": [
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Fortress",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Fortress%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Fortress%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Chronicles of Narnia",
+        "system": "GBA",
+        "price": 8,
+        "tags": [
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Chronicles%20of%20Narnia",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Chronicles%20of%20Narnia%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Chronicles%20of%20Narnia%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Pirates of the Caribbean: Dead Man's Chest",
+        "system": "GBA",
+        "price": 8,
+        "tags": [
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Pirates%20of%20the%20Caribbean%3A%20Dead%20Man's%20Chest",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Pirates%20of%20the%20Caribbean%3A%20Dead%20Man's%20Chest%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Pirates%20of%20the%20Caribbean%3A%20Dead%20Man's%20Chest%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Ms. Pac-Man: Maze Madness",
+        "system": "GBA",
+        "price": 10,
+        "tags": [
+          "Psychedelic",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Ms.%20Pac-Man%3A%20Maze%20Madness",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Ms.%20Pac-Man%3A%20Maze%20Madness%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Ms.%20Pac-Man%3A%20Maze%20Madness%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Crash Bandicoot: The Huge Adventure",
+        "system": "GBA",
+        "price": 12,
+        "tags": [
+          "Psychedelic",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Crash%20Bandicoot%3A%20The%20Huge%20Adventure",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Crash%20Bandicoot%3A%20The%20Huge%20Adventure%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Crash%20Bandicoot%3A%20The%20Huge%20Adventure%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Harry Potter: Chamber of Secrets",
+        "system": "GBA",
+        "price": 12,
+        "tags": [
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Harry%20Potter%3A%20Chamber%20of%20Secrets",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Harry%20Potter%3A%20Chamber%20of%20Secrets%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Harry%20Potter%3A%20Chamber%20of%20Secrets%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Pitfall: The Lost Expedition",
+        "system": "GBA",
+        "price": 14,
+        "tags": [
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Pitfall%3A%20The%20Lost%20Expedition",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Pitfall%3A%20The%20Lost%20Expedition%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Pitfall%3A%20The%20Lost%20Expedition%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Shaman King: Legacy",
+        "system": "GBA",
+        "price": 14,
+        "tags": [
+          "Psychedelic",
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Shaman%20King%3A%20Legacy",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Shaman%20King%3A%20Legacy%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Shaman%20King%3A%20Legacy%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Rayman Raving Rabbids",
+        "system": "GBA",
+        "price": 14,
+        "tags": [
+          "Psychedelic"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Rayman%20Raving%20Rabbids",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Rayman%20Raving%20Rabbids%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Rayman%20Raving%20Rabbids%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Gauntlet & Rampart",
+        "system": "GBA",
+        "price": 16,
+        "tags": [
+          "Fantasy",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Gauntlet%20%26%20Rampart",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Gauntlet%20%26%20Rampart%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Gauntlet%20%26%20Rampart%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Sega Smash Pack",
+        "system": "GBA",
+        "price": 16,
+        "tags": [
+          "Music",
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Sega%20Smash%20Pack",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Sega%20Smash%20Pack%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Sega%20Smash%20Pack%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Spyro: Season of Ice",
+        "system": "GBA",
+        "price": 16,
+        "tags": [
+          "Psychedelic"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Spyro%3A%20Season%20of%20Ice",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Spyro%3A%20Season%20of%20Ice%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Spyro%3A%20Season%20of%20Ice%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Lord of the Rings: Fellowship of the Ring",
+        "system": "GBA",
+        "price": 16,
+        "tags": [
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Lord%20of%20the%20Rings%3A%20Fellowship%20of%20the%20Ring",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Lord%20of%20the%20Rings%3A%20Fellowship%20of%20the%20Ring%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Lord%20of%20the%20Rings%3A%20Fellowship%20of%20the%20Ring%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Justice League Heroes: The Flash",
+        "system": "GBA",
+        "price": 16,
+        "tags": [
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Justice%20League%20Heroes%3A%20The%20Flash",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Justice%20League%20Heroes%3A%20The%20Flash%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Justice%20League%20Heroes%3A%20The%20Flash%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Crash & Spyro Superpack",
+        "system": "GBA",
+        "price": 18,
+        "tags": [
+          "Psychedelic",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Crash%20%26%20Spyro%20Superpack",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Crash%20%26%20Spyro%20Superpack%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Crash%20%26%20Spyro%20Superpack%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Lord of the Rings: The Two Towers",
+        "system": "GBA",
+        "price": 18,
+        "tags": [
+          "Fantasy",
+          "Take turns"
+        ],
+        "rank": 6,
+        "note": "Diablo-like action RPG; take turns completing missions.",
+        "shop": "https://www.theretroroom.ca/products/the-lord-of-the-rings-two-towers-gba",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=W1qcBBlXuOA",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Lord%20of%20the%20Rings%3A%20The%20Two%20Towers%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Super Bust-A-Move",
+        "system": "GBA",
+        "price": 20,
+        "tags": [
+          "Psychedelic"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Super%20Bust-A-Move",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Super%20Bust-A-Move%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Bust-A-Move%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Dragon Ball Z: Legacy of Goku",
+        "system": "GBA",
+        "price": 22,
+        "tags": [
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Dragon%20Ball%20Z%3A%20Legacy%20of%20Goku",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Dragon%20Ball%20Z%3A%20Legacy%20of%20Goku%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Dragon%20Ball%20Z%3A%20Legacy%20of%20Goku%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "TMNT 2: Battle Nexus",
+        "system": "GBA",
+        "price": 22,
+        "tags": [
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=TMNT%202%3A%20Battle%20Nexus",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=TMNT%202%3A%20Battle%20Nexus%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=TMNT%202%3A%20Battle%20Nexus%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Yoshi's Island",
+        "system": "GBA",
+        "price": 26,
+        "tags": [
+          "Psychedelic",
+          "Music",
+          "Take turns"
+        ],
+        "rank": 10,
+        "note": "Dreamlike graphics, surreal transformations and level-by-level sharing.",
+        "shop": "https://www.theretroroom.ca/products/yoshis-island-super-mario-advance-3-gba",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=vjX1QoGRWxE",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Yoshi's%20Island%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Ghost Rider",
+        "system": "GBA",
+        "price": 28,
+        "tags": [
+          "Fantasy",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Ghost%20Rider",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Ghost%20Rider%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Ghost%20Rider%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Super Mario Advance",
+        "system": "GBA",
+        "price": 28,
+        "tags": [
+          "Psychedelic",
+          "Music",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Super%20Mario%20Advance",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Super%20Mario%20Advance%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20Advance%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Super Mario World: Super Mario Advance 2",
+        "system": "GBA",
+        "price": 28,
+        "tags": [
+          "Psychedelic",
+          "Music",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Super%20Mario%20World%3A%20Super%20Mario%20Advance%202",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Super%20Mario%20World%3A%20Super%20Mario%20Advance%202%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20World%3A%20Super%20Mario%20Advance%202%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Mega Man Battle Chip Challenge",
+        "system": "GBA",
+        "price": 28,
+        "tags": [
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Mega%20Man%20Battle%20Chip%20Challenge",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Mega%20Man%20Battle%20Chip%20Challenge%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Mega%20Man%20Battle%20Chip%20Challenge%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Mario vs. Donkey Kong",
+        "system": "GBA",
+        "price": 30,
+        "tags": [
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Mario%20vs.%20Donkey%20Kong",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Mario%20vs.%20Donkey%20Kong%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Mario%20vs.%20Donkey%20Kong%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Mega Man Battle Network 4",
+        "system": "GBA",
+        "price": 30,
+        "tags": [
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Mega%20Man%20Battle%20Network%204",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Mega%20Man%20Battle%20Network%204%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Mega%20Man%20Battle%20Network%204%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Super Mario Advance 4",
+        "system": "GBA",
+        "price": 30,
+        "tags": [
+          "Psychedelic",
+          "Music",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Super%20Mario%20Advance%204",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Super%20Mario%20Advance%204%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20Advance%204%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Donkey Kong Country",
+        "system": "GBA",
+        "price": 32,
+        "tags": [
+          "Music",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Donkey%20Kong%20Country",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Donkey%20Kong%20Country%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Donkey%20Kong%20Country%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Zelda II: The Adventure of Link",
+        "system": "GBA",
+        "price": 34,
+        "tags": [
+          "Music",
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Zelda%20II%3A%20The%20Adventure%20of%20Link",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Zelda%20II%3A%20The%20Adventure%20of%20Link%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Zelda%20II%3A%20The%20Adventure%20of%20Link%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Batman: Rise of Sin Tzu",
+        "system": "GBA",
+        "price": 40,
+        "tags": [
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Batman%3A%20Rise%20of%20Sin%20Tzu",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Batman%3A%20Rise%20of%20Sin%20Tzu%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Batman%3A%20Rise%20of%20Sin%20Tzu%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "TMNT",
+        "system": "GBA",
+        "price": 48,
+        "tags": [
+          "Music",
+          "Take turns"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=TMNT",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=TMNT%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=TMNT%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Mega Man Battle Network 6",
+        "system": "GBA",
+        "price": 52,
+        "tags": [
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Mega%20Man%20Battle%20Network%206",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Mega%20Man%20Battle%20Network%206%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Mega%20Man%20Battle%20Network%206%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Final Fantasy IV",
+        "system": "GBA",
+        "price": 72,
+        "tags": [
+          "Fantasy",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Final%20Fantasy%20IV",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Final%20Fantasy%20IV%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Final%20Fantasy%20IV%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Fire Emblem: The Sacred Stones",
+        "system": "GBA",
+        "price": 72,
+        "tags": [
+          "Fantasy",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Fire%20Emblem%3A%20The%20Sacred%20Stones",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Fire%20Emblem%3A%20The%20Sacred%20Stones%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Fire%20Emblem%3A%20The%20Sacred%20Stones%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Harvest Moon: Friends of Mineral Town",
+        "system": "GBA",
+        "price": 104,
+        "tags": [
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Harvest%20Moon%3A%20Friends%20of%20Mineral%20Town",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Harvest%20Moon%3A%20Friends%20of%20Mineral%20Town%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Harvest%20Moon%3A%20Friends%20of%20Mineral%20Town%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Castlevania: Circle of the Moon",
+        "system": "GBA",
+        "price": 104,
+        "tags": [
+          "Music",
+          "Fantasy"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Castlevania%3A%20Circle%20of%20the%20Moon",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Castlevania%3A%20Circle%20of%20the%20Moon%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Castlevania%3A%20Circle%20of%20the%20Moon%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Final Fight One",
+        "system": "GBA",
+        "price": 124,
+        "tags": [
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Final%20Fight%20One",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Final%20Fight%20One%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Final%20Fight%20One%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Shantae (GBA listing)",
+        "system": "GBA",
+        "price": 124,
+        "tags": [
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Shantae",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Shantae%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Shantae%20GBA%20gameplay%20screenshot"
+      },
+      {
+        "title": "Drill Dozer",
+        "system": "GBA",
+        "price": 250,
+        "tags": [
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": null,
+        "note": "",
+        "shop": "https://www.theretroroom.ca/search?q=Drill%20Dozer",
+        "shopDirect": false,
+        "video": "https://www.youtube.com/results?search_query=Drill%20Dozer%20GBA%20longplay%20no%20commentary",
+        "videoDirect": false,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Drill%20Dozer%20GBA%20gameplay%20screenshot"
+      }
+    ],
+    "collections": [
+      {
+        "label": "Genesis",
+        "url": "https://www.theretroroom.ca/collections/sega-genesis?filter.v.availability=1&sort_by=title-ascending"
+      },
+      {
+        "label": "NES",
+        "url": "https://www.theretroroom.ca/collections/nintendo-entertainment-system?filter.v.availability=1&sort_by=title-ascending"
+      },
+      {
+        "label": "SNES",
+        "url": "https://www.theretroroom.ca/collections/super-nintendo?filter.v.availability=1&sort_by=title-ascending"
+      },
+      {
+        "label": "GB / GBC",
+        "url": "https://www.theretroroom.ca/collections/gameboy?filter.v.availability=1&sort_by=title-ascending"
+      },
+      {
+        "label": "GBA",
+        "url": "https://www.theretroroom.ca/collections/gameboy-advance?filter.v.availability=1&sort_by=title-ascending"
+      }
+    ],
+    "notes": [
+      "Stock snapshot: December 26, 2026. Prices are CAD before tax and shipping, not live. The cheapest available edition was generally selected; confirm condition and stock with the store.",
+      "Curated matches from approximately 381 listings; not a transcription of every game or accessory. Reissues may need compatibility verification. GB/GBC/GBA link-cable multiplayer is not supported on one RetroN 5.",
+      "A store search link is provided when a direct product URL was not verified. Gameplay links are direct videos where verified, otherwise YouTube searches. Screenshot links open image searches."
+    ]
+  }
+]
