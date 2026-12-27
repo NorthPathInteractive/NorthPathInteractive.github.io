@@ -2190,5 +2190,82 @@
       "Curated matches from approximately 381 listings; not a transcription of every game or accessory. Reissues may need compatibility verification. GB/GBC/GBA link-cable multiplayer is not supported on one RetroN 5.",
       "A store search link is provided when a direct product URL was not verified. Gameplay links are direct videos where verified, otherwise YouTube searches. Screenshot links open image searches."
     ]
+  },
+  {
+    "id": "original-video-game-ideas",
+    "title": "Original Video Game Ideas",
+    "category": "Game Development",
+    "updated": "2026-12-26",
+    "description": "Six original retro-inspired game concepts for North Path Interactive, from our December 15, 2026 brainstorming session.",
+    "tags": [
+      "North Path Interactive",
+      "Original games",
+      "Retro",
+      "Sword & sorcery",
+      "Psychedelic",
+      "Co-op",
+      "FM88"
+    ],
+    "type": "generic",
+    "columns": [
+      {
+        "key": "title",
+        "label": "Game concept"
+      },
+      {
+        "key": "description",
+        "label": "Concept"
+      },
+      {
+        "key": "inspiration",
+        "label": "Creative direction"
+      },
+      {
+        "key": "status",
+        "label": "Status"
+      }
+    ],
+    "rows": [
+      {
+        "title": "The Wandering Swordsman",
+        "description": "A side-scrolling sword-and-sorcery adventure. Explore forgotten temples, ruined cities and wilderness as a lone warrior.",
+        "inspiration": "Conan meets Zelda II.",
+        "status": "Concept"
+      },
+      {
+        "title": "Beyond the Black Sun",
+        "description": "A solitary pilot explores a mysterious star system filled with alien environments, cosmic phenomena and hypnotic electronic music.",
+        "inspiration": "Atmospheric space exploration.",
+        "status": "Prototype built"
+      },
+      {
+        "title": "The House of Forgotten Gods",
+        "description": "A dark graphical adventure involving ancient deities, mysterious artifacts, forgotten chambers and supernatural puzzles.",
+        "inspiration": "Shadowgate meets cosmic horror.",
+        "status": "Concept"
+      },
+      {
+        "title": "The Crimson Sea",
+        "description": "An open-world pirate RPG where you sail between islands, discover lost civilizations, recruit companions and hunt legendary treasures.",
+        "inspiration": "Pirates! meets sword and sorcery.",
+        "status": "Concept"
+      },
+      {
+        "title": "Brotherhood of Steel and Sorcery",
+        "description": "A two-player medieval fantasy beat ’em up with character progression, equipment, magic and cooperative dungeon exploration.",
+        "inspiration": "Golden Axe meets River City Ransom.",
+        "status": "Concept"
+      },
+      {
+        "title": "The Dreamlands",
+        "description": "A psychedelic fantasy adventure through interconnected dream worlds, impossible landscapes and strange civilizations, where reality itself can change.",
+        "inspiration": "Surreal exploration with experimental FM music.",
+        "status": "Concept"
+      }
+    ],
+    "notes": [
+      "Suggested favourites: The Dreamlands — combine FM88 music experiments with psychedelic visuals; Brotherhood of Steel and Sorcery — a cooperative game to share with family; The House of Forgotten Gods — an atmospheric old-school graphical adventure.",
+      "Creative directions are references for discussion, not plans to reproduce existing games. These are original concepts; descriptions were expanded slightly when the original list was recovered."
+    ]
   }
 ]

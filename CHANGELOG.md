@@ -1,3 +1,8 @@
+## 2026-12-26 — Original video game ideas in Lists
+
+- Added [Original Video Game Ideas](lists/#original-video-game-ideas), a searchable reference list containing six original NPI concepts, creative directions, development status and suggested favourites.
+- Preserved the Retro Room master list and linked the Lists page to the shared site changelog.
+
 ## 2026-12-17 — FM88 Soundworks
 
 - [Added](https://github.com/NorthPathInteractive/NorthPathInteractive.github.io/commit/cebb5571390fce50d98fa8f158874ad583ff807a) [FM88 Soundworks](projects/fm88-soundworks/) under In development and Music.
