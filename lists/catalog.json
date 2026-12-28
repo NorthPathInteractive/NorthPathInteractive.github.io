@@ -1,5 +1,563 @@
 [
   {
+    "id": "game-hoard-retron-5",
+    "title": "Game Hoard — RetroN 5 Picks",
+    "category": "Gaming",
+    "updated": "2026-12-28",
+    "description": "24 in-stock cartridge recommendations across Genesis, SNES, NES, Game Boy, Game Boy Color and GBA. Prioritizes fantasy, psychedelic visuals, music, co-op and collector value.",
+    "tags": [
+      "RetroN 5",
+      "Game Hoard",
+      "Cartridges",
+      "Shopping",
+      "Retro games"
+    ],
+    "type": "games",
+    "defaultBasket": [
+      "Genesis|Bio-Hazard Battle",
+      "Genesis|Ecco: The Tides of Time",
+      "Genesis|Out of This World"
+    ],
+    "rows": [
+      {
+        "title": "Mystical Fighter",
+        "system": "Genesis",
+        "price": 179.99,
+        "condition": "Complete in box",
+        "market": 218,
+        "note": "Below market value; supernatural Japanese fantasy beat ’em up with two-player co-op.",
+        "tags": [
+          "Fantasy",
+          "Co-op"
+        ],
+        "rank": 1,
+        "shop": "https://gamehoard.com/products/mystical-fighter-sega-genesis",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=H5UlZYVsKd8",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Mystical%20Fighter%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Mystical%20Fighter%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/H5UlZYVsKd8/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Bio-Hazard Battle",
+        "system": "Genesis",
+        "price": 79.99,
+        "condition": "Complete in box",
+        "market": 76,
+        "note": "Top taste match: organic alien landscapes, psychedelic imagery, atmospheric FM music and co-op.",
+        "tags": [
+          "Psychedelic",
+          "Music",
+          "Co-op"
+        ],
+        "rank": 2,
+        "shop": "https://gamehoard.com/products/bio-hazard-battle-sega-genesis",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=QrqVaTcAKlU",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Bio-Hazard%20Battle%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Bio%20Hazard%20Battle%20(USA%2C%20Europe).png",
+        "imageFallback": "https://i.ytimg.com/vi/QrqVaTcAKlU/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Lightening Force",
+        "system": "Genesis",
+        "price": 79.99,
+        "condition": "Loose",
+        "market": 78,
+        "note": "A spectacular Genesis FM showcase with intense horizontal shooter action.",
+        "tags": [
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": 3,
+        "shop": "https://gamehoard.com/products/lightening-force-quest-for-the-darkstar-sega-genesis",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=V1HBuJ390yM",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Lightening%20Force%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Lightening%20Force%20-%20Quest%20for%20the%20Darkstar%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/V1HBuJ390yM/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Super Hydlide",
+        "system": "Genesis",
+        "price": 59.99,
+        "condition": "Complete in box",
+        "market": 53,
+        "note": "Eccentric fantasy RPG with open-world exploration, morality and survival mechanics.",
+        "tags": [
+          "Fantasy",
+          "Take turns"
+        ],
+        "rank": 4,
+        "shop": "https://gamehoard.com/products/super-hydlide-sega-genesis",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=BzDo7q8OdBE",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Hydlide%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Super%20Hydlide%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/BzDo7q8OdBE/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Chakan: The Forever Man",
+        "system": "Genesis",
+        "price": 49.99,
+        "condition": "Cartridge and case",
+        "market": null,
+        "note": "Dark sword-and-sorcery, demonic creatures, and punishing difficulty.",
+        "tags": [
+          "Fantasy",
+          "Take turns"
+        ],
+        "rank": 5,
+        "shop": "https://gamehoard.com/products/chakan-sega-genesis",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=U1m2JCNpxm8",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Chakan%3A%20The%20Forever%20Man%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Chakan%20(USA%2C%20Europe).png",
+        "imageFallback": "https://i.ytimg.com/vi/U1m2JCNpxm8/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Ecco: The Tides of Time",
+        "system": "Genesis",
+        "price": 29.99,
+        "condition": "Condition not specified",
+        "market": null,
+        "note": "Surreal underwater worlds and atmospheric music; a psychedelic favourite.",
+        "tags": [
+          "Psychedelic",
+          "Music",
+          "Take turns"
+        ],
+        "rank": 6,
+        "shop": "https://gamehoard.com/products/ecco-the-tides-of-time-sega-genesis",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=o9GTuLBfzb8",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Ecco%3A%20The%20Tides%20of%20Time%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Ecco%20-%20The%20Tides%20of%20Time%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/o9GTuLBfzb8/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Phantasy Star III: Generations of Doom",
+        "system": "Genesis",
+        "price": 44.99,
+        "condition": "Loose",
+        "market": 34,
+        "note": "Generational RPG combining medieval fantasy and science fiction.",
+        "tags": [
+          "Fantasy",
+          "Music",
+          "Take turns"
+        ],
+        "rank": 7,
+        "shop": "https://gamehoard.com/products/phantasy-star-iii-generations-of-doom-sega-genesis",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=2gQoRb-c7Pg",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Phantasy%20Star%20III%3A%20Generations%20of%20Doom%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Phantasy%20Star%20III%20-%20Generations%20of%20Doom%20(USA%2C%20Europe).png",
+        "imageFallback": "https://i.ytimg.com/vi/2gQoRb-c7Pg/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Out of This World",
+        "system": "Genesis",
+        "price": 29.99,
+        "condition": "Loose",
+        "market": null,
+        "note": "Cinematic minimalist alien adventure with dreamlike environments.",
+        "tags": [
+          "Psychedelic",
+          "Take turns"
+        ],
+        "rank": 8,
+        "shop": "https://gamehoard.com/products/out-of-this-world-sega-genesis",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=DKZvpL3jRvI",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Out%20of%20This%20World%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Out%20of%20This%20World%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/DKZvpL3jRvI/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Golden Axe",
+        "system": "Genesis",
+        "price": 39.99,
+        "condition": "Loose",
+        "market": 33,
+        "note": "Classic barbarian fantasy beat ’em up for two players.",
+        "tags": [
+          "Fantasy",
+          "Co-op",
+          "Music"
+        ],
+        "rank": 9,
+        "shop": "https://gamehoard.com/products/golden-axe-sega-genesis",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=9BAWWNx6ZUA",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Golden%20Axe%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Golden%20Axe%20(World).png",
+        "imageFallback": "https://i.ytimg.com/vi/9BAWWNx6ZUA/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Mystic Defender",
+        "system": "Genesis",
+        "price": 79.99,
+        "condition": "Complete in box",
+        "market": 69,
+        "note": "Magic attacks, grotesque monsters and surreal Japanese fantasy.",
+        "tags": [
+          "Fantasy",
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": 10,
+        "shop": "https://gamehoard.com/products/mystic-defender-sega-genesis",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=Jh5Y58RcYbs",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Mystic%20Defender%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Mystic%20Defender%20(USA%2C%20Europe)%20(En%2CJa).png",
+        "imageFallback": "https://i.ytimg.com/vi/Jh5Y58RcYbs/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Equinox",
+        "system": "SNES",
+        "price": 69.99,
+        "condition": "Loose",
+        "market": 47,
+        "note": "Isometric dungeon exploration, magical puzzles and haunting atmospheric music.",
+        "tags": [
+          "Fantasy",
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": null,
+        "shop": "https://gamehoard.com/products/equinox",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=O12dfc6qttk",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Equinox%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Equinox%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/O12dfc6qttk/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Drakkhen",
+        "system": "SNES",
+        "price": 49.99,
+        "condition": "Loose",
+        "market": 16,
+        "note": "Bizarre first-person fantasy exploration, surreal monsters and mysterious nighttime encounters. Overpriced.",
+        "tags": [
+          "Fantasy",
+          "Psychedelic"
+        ],
+        "rank": null,
+        "shop": "https://gamehoard.com/products/drakkhen",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=PoDVImiAmOk",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Drakkhen%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Drakkhen%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/PoDVImiAmOk/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Super Nova",
+        "system": "SNES",
+        "price": 69.99,
+        "condition": "Loose",
+        "market": 50,
+        "note": "Striking Darius-series shooter featuring giant mechanical sea creatures.",
+        "tags": [
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": null,
+        "shop": "https://gamehoard.com/products/super-nova-super-nintendo-genuine-cartridge",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=w45HrUxS6u8",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Nova%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Super%20Nova%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/w45HrUxS6u8/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Inindo: Way of the Ninja",
+        "system": "SNES",
+        "price": 79.99,
+        "condition": "Loose",
+        "market": 42,
+        "note": "Historical fantasy RPG with dungeons, recruitment and turn-based combat.",
+        "tags": [
+          "Fantasy"
+        ],
+        "rank": null,
+        "shop": "https://gamehoard.com/products/inindo-super-nintendo",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=yonypoT2k7o",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Inindo%3A%20Way%20of%20the%20Ninja%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Inindo%20-%20Way%20of%20the%20Ninja%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/yonypoT2k7o/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Solstice",
+        "system": "NES",
+        "price": 39.99,
+        "condition": "Loose",
+        "market": 14,
+        "note": "Psychedelic isometric dungeon puzzles and an incredible Tim Follin soundtrack. Seek a cheaper copy.",
+        "tags": [
+          "Fantasy",
+          "Psychedelic",
+          "Music"
+        ],
+        "rank": null,
+        "shop": "https://gamehoard.com/products/solstice-nes",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=ScW77tAMOgE",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Solstice%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Solstice%20-%20The%20Quest%20for%20the%20Staff%20of%20Demnos%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/ScW77tAMOgE/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "The Immortal",
+        "system": "NES",
+        "price": 49.99,
+        "condition": "Loose",
+        "market": 27,
+        "note": "Dark isometric dungeon crawling, deadly traps and magic.",
+        "tags": [
+          "Fantasy",
+          "Take turns"
+        ],
+        "rank": null,
+        "shop": "https://gamehoard.com/products/immortal-nes",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=DDBAgjTX4jI",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=The%20Immortal%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Immortal%2C%20The%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/DDBAgjTX4jI/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Rygar",
+        "system": "NES",
+        "price": 39.99,
+        "condition": "Loose",
+        "market": 22,
+        "note": "Mythological action-adventure with exploration and character progression.",
+        "tags": [
+          "Fantasy",
+          "Music",
+          "Take turns"
+        ],
+        "rank": null,
+        "shop": "https://gamehoard.com/products/rygar-nes",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=SUoTvNiWW60",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Rygar%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Rygar%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/SUoTvNiWW60/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "TMNT III: The Manhattan Project",
+        "system": "NES",
+        "price": 89.99,
+        "condition": "Loose",
+        "market": null,
+        "note": "Fantastic two-player beat ’em up. This listing is the genuine cartridge.",
+        "tags": [
+          "Co-op",
+          "Music"
+        ],
+        "rank": null,
+        "shop": "https://gamehoard.com/products/teenage-mutant-ninja-turtles-iii-the-manhattan-project-nes-1",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=CxrQVLi8NUs",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=TMNT%20III%3A%20The%20Manhattan%20Project%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Teenage%20Mutant%20Ninja%20Turtles%20III%20-%20The%20Manhattan%20Project%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/CxrQVLi8NUs/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Final Fantasy Legend II",
+        "system": "Game Boy",
+        "price": 59.99,
+        "condition": "Loose",
+        "market": 46,
+        "note": "Deep party-based RPG combining fantasy and science fiction.",
+        "tags": [
+          "Fantasy",
+          "Music"
+        ],
+        "rank": null,
+        "shop": "https://gamehoard.com/products/final-fantasy-legend-2-gameboy",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=vo5S-5DC6KA",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Final%20Fantasy%20Legend%20II%20Game%20Boy%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Final%20Fantasy%20Legend%20II%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/vo5S-5DC6KA/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Heroes of Might and Magic",
+        "system": "Game Boy Color",
+        "price": 49.99,
+        "condition": "Loose",
+        "market": 24,
+        "note": "Fantasy strategy, armies, magical creatures and turn-based battles.",
+        "tags": [
+          "Fantasy"
+        ],
+        "rank": null,
+        "shop": "https://gamehoard.com/products/heroes-of-might-and-magic-gameboy-color",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=4dRmfrNRYu8",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Heroes%20of%20Might%20and%20Magic%20Game%20Boy%20Color%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Heroes%20of%20Might%20and%20Magic%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/4dRmfrNRYu8/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Alone in the Dark: The New Nightmare",
+        "system": "Game Boy Color",
+        "price": 69.99,
+        "condition": "Loose",
+        "market": null,
+        "note": "Atmospheric horror with unusually detailed handheld backgrounds.",
+        "tags": [
+          "Psychedelic",
+          "Take turns"
+        ],
+        "rank": null,
+        "shop": "https://gamehoard.com/products/alone-in-the-dark-the-new-nightmare-gameboy-color",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=L-9XUxo0FvY",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Alone%20in%20the%20Dark%3A%20The%20New%20Nightmare%20Game%20Boy%20Color%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Alone%20in%20the%20Dark%20-%20The%20New%20Nightmare%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/L-9XUxo0FvY/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Advance Guardian Heroes",
+        "system": "GBA",
+        "price": 79.99,
+        "condition": "Loose",
+        "market": 50,
+        "note": "Treasure fantasy beat ’em up with RPG mechanics and colourful battles.",
+        "tags": [
+          "Fantasy",
+          "Music"
+        ],
+        "rank": null,
+        "shop": "https://gamehoard.com/products/advance-guardian-heroes-gameboy-advance-cartridge",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=skUvbQ7NfLA",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Advance%20Guardian%20Heroes%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Advance%20Guardian%20Heroes%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/skUvbQ7NfLA/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "Final Fantasy IV Advance",
+        "system": "GBA",
+        "price": 59.99,
+        "condition": "Loose",
+        "market": 35,
+        "note": "Classic fantasy RPG with excellent story and soundtrack.",
+        "tags": [
+          "Fantasy",
+          "Music"
+        ],
+        "rank": null,
+        "shop": "https://gamehoard.com/products/final-fantasy-iv-advance-gameboy-advance",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=u9vYy6dyMtE",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Final%20Fantasy%20IV%20Advance%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Final%20Fantasy%20IV%20Advance%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/u9vYy6dyMtE/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      },
+      {
+        "title": "River City Ransom EX",
+        "system": "GBA",
+        "price": 79.99,
+        "condition": "Loose",
+        "market": null,
+        "note": "Beat ’em up with progression, shops and RPG elements.",
+        "tags": [
+          "Take turns"
+        ],
+        "rank": null,
+        "shop": "https://gamehoard.com/products/river-city-ransom-gameboy-advance",
+        "shopDirect": true,
+        "video": "https://www.youtube.com/watch?v=whYazgJQC1M",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=River%20City%20Ransom%20EX%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/River%20City%20Ransom%20EX%20(USA).png",
+        "imageFallback": "https://i.ytimg.com/vi/whYazgJQC1M/hqdefault.jpg",
+        "imageSource": "Libretro gameplay screenshot; gameplay-video thumbnail if unavailable"
+      }
+    ],
+    "collections": [
+      {
+        "label": "Genesis",
+        "url": "https://gamehoard.com/collections/sega-genesis-games"
+      },
+      {
+        "label": "NES",
+        "url": "https://gamehoard.com/collections/nintendo-entertainment-system-games"
+      },
+      {
+        "label": "SNES",
+        "url": "https://gamehoard.com/collections/super-nintendo-games"
+      },
+      {
+        "label": "GB / GBA",
+        "url": "https://gamehoard.com/collections/gameboy-games"
+      },
+      {
+        "label": "GBC",
+        "url": "https://gamehoard.com/collections/gameboy-color-games"
+      }
+    ],
+    "notes": [
+      "Stock snapshot: December 28, 2026. These individual product pages displayed in stock at the time of research; some are cached. Confirm the listed condition, price and stock before purchase. CAD before tax and shipping. Reproductions excluded; Ecco condition was not specified.",
+      "Market estimates are rounded CAD equivalents of historical sales at roughly C$1.43 per US$1. Compare like condition: loose, cartridge and case, or complete in box. A blank estimate means no reliable comparison was included. Mystical Fighter is the strongest verified below-market pick; many others are overpriced.",
+      "Original cartridges are in RetroN 5-supported formats, but individual copies were not physically tested. Handheld link-cable multiplayer is not supported on one RetroN 5. Screenshots are from the Libretro thumbnail collection; video thumbnails are used if a screenshot is unavailable. Direct store and gameplay links are included."
+    ]
+  },
+  {
     "id": "retro-room-retron-5",
     "title": "Retro Room — RetroN 5 Master List",
     "category": "Gaming",
