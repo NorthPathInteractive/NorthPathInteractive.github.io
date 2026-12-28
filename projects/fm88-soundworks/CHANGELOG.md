@@ -1,5 +1,9 @@
 # FM88 Soundworks
 
+## 2026-12-28 — Album presentation standard
+
+- Documented the approved illustrated 16-bit game-case format in project-level instructions for all future FM88 album releases.
+
 ## 2026-12-28 — Album library
 
 - Published FM88-003, The Machine Dreams in Rust, V01 (3:09), on the Beyond the Black Sun album.
