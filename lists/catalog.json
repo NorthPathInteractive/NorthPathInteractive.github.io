@@ -585,7 +585,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Columns%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Columns%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Columns%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Columns%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Columns%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Ecco the Dolphin",
@@ -601,7 +610,21 @@
         "shopDirect": true,
         "video": "https://www.youtube.com/watch?v=WcAHjSKcwOs",
         "videoDirect": true,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Ecco%20the%20Dolphin%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Ecco%20the%20Dolphin%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Ecco%20the%20Dolphin%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://i.ytimg.com/vi/WcAHjSKcwOs/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=WcAHjSKcwOs"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Ecco%20the%20Dolphin%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Sub-Terrania",
@@ -617,7 +640,16 @@
         "shopDirect": true,
         "video": "https://www.youtube.com/results?search_query=Sub-Terrania%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Sub-Terrania%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Sub-Terrania%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Sub-Terrania%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Sub-Terrania%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Sonic the Hedgehog 2",
@@ -634,7 +666,16 @@
         "shopDirect": true,
         "video": "https://www.youtube.com/results?search_query=Sonic%20the%20Hedgehog%202%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Sonic%20the%20Hedgehog%202%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Sonic%20the%20Hedgehog%202%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Sonic%20The%20Hedgehog%202%20(World).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Sonic%20The%20Hedgehog%202%20(World).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Columns III",
@@ -651,7 +692,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Columns%20III%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Columns%20III%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Columns%20III%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Columns%20III%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Columns%20III%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "The Adventures of Mighty Max",
@@ -667,7 +717,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=The%20Adventures%20of%20Mighty%20Max%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=The%20Adventures%20of%20Mighty%20Max%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=The%20Adventures%20of%20Mighty%20Max%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Adventures%20of%20Mighty%20Max%2C%20The%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Adventures%20of%20Mighty%20Max%2C%20The%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "The Jungle Book",
@@ -683,7 +742,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=The%20Jungle%20Book%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=The%20Jungle%20Book%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=The%20Jungle%20Book%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Jungle%20Book%2C%20The%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Jungle%20Book%2C%20The%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Mighty Morphin Power Rangers",
@@ -698,7 +766,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Mighty%20Morphin%20Power%20Rangers%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Mighty%20Morphin%20Power%20Rangers%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Mighty%20Morphin%20Power%20Rangers%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Mighty%20Morphin%20Power%20Rangers%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Mighty%20Morphin%20Power%20Rangers%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "NHLPA Hockey 93",
@@ -714,7 +791,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=NHLPA%20Hockey%2093%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=NHLPA%20Hockey%2093%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=NHLPA%20Hockey%2093%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/NHLPA%20Hockey%2093%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/NHLPA%20Hockey%2093%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Eternal Champions",
@@ -730,7 +816,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Eternal%20Champions%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Eternal%20Champions%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Eternal%20Champions%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Eternal%20Champions%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Eternal%20Champions%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "B.O.B.",
@@ -746,7 +841,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=B.O.B.%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=B.O.B.%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=B.O.B.%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/B.O.B.%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/B.O.B.%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Pac-Man 2: The New Adventures",
@@ -761,7 +865,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Pac-Man%202%3A%20The%20New%20Adventures%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Pac-Man%202%3A%20The%20New%20Adventures%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Pac-Man%202%3A%20The%20New%20Adventures%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Pac-Man%202%20-%20The%20New%20Adventures%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Pac-Man%202%20-%20The%20New%20Adventures%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Power Rangers: The Movie",
@@ -777,7 +890,16 @@
         "shopDirect": true,
         "video": "https://www.youtube.com/results?search_query=Power%20Rangers%3A%20The%20Movie%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Power%20Rangers%3A%20The%20Movie%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Power%20Rangers%3A%20The%20Movie%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Mighty%20Morphin%20Power%20Rangers%20-%20The%20Movie%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Mighty%20Morphin%20Power%20Rangers%20-%20The%20Movie%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Last Battle",
@@ -792,7 +914,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Last%20Battle%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Last%20Battle%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Last%20Battle%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Last%20Battle%20(USA%2C%20Europe%2C%20Korea)%20(En).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Last%20Battle%20(USA%2C%20Europe%2C%20Korea)%20(En).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Zero Tolerance",
@@ -807,7 +938,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Zero%20Tolerance%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Zero%20Tolerance%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Zero%20Tolerance%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Zero%20Tolerance%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Zero%20Tolerance%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Garfield: Caught in the Act",
@@ -823,7 +963,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Garfield%3A%20Caught%20in%20the%20Act%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Garfield%3A%20Caught%20in%20the%20Act%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Garfield%3A%20Caught%20in%20the%20Act%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Garfield%20-%20Caught%20in%20the%20Act%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Garfield%20-%20Caught%20in%20the%20Act%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Flashback",
@@ -836,9 +985,23 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=Flashback",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Flashback%20Genesis%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Flashback%20Genesis%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=XDZtZp_vH98",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Flashback%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Flashback%20(Europe)%20(En%2CFr).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://i.ytimg.com/vi/XDZtZp_vH98/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=XDZtZp_vH98"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Flashback%20(Europe)%20(En%2CFr).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Space Harrier II",
@@ -854,7 +1017,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Space%20Harrier%20II%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Space%20Harrier%20II%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Space%20Harrier%20II%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Space%20Harrier%20II%20(World).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Space%20Harrier%20II%20(World).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Scooby-Doo Mystery",
@@ -869,7 +1041,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Scooby-Doo%20Mystery%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Scooby-Doo%20Mystery%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Scooby-Doo%20Mystery%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Scooby-Doo%20Mystery%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Scooby-Doo%20Mystery%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Mad Stalker: Full Metal Forth",
@@ -883,9 +1064,13 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/products/mad-world-full-metal-forth-sg",
         "shopDirect": true,
-        "video": "https://www.youtube.com/results?search_query=Mad%20Stalker%3A%20Full%20Metal%20Forth%20Genesis%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Mad%20Stalker%3A%20Full%20Metal%20Forth%20Genesis%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=aU6QVA__yyA",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Mad%20Stalker%3A%20Full%20Metal%20Forth%20Genesis%20gameplay%20screenshot",
+        "image": "https://i.ytimg.com/vi/aU6QVA__yyA/hqdefault.jpg",
+        "imageKind": "Gameplay video thumbnail",
+        "imageSource": "YouTube gameplay video thumbnail",
+        "imageLink": "https://www.youtube.com/watch?v=aU6QVA__yyA"
       },
       {
         "title": "Zombies Ate My Neighbors – LRG",
@@ -902,7 +1087,16 @@
         "shopDirect": true,
         "video": "https://www.youtube.com/results?search_query=Zombies%20Ate%20My%20Neighbors%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Zombies%20Ate%20My%20Neighbors%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Zombies%20Ate%20My%20Neighbors%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Zombies%20Ate%20My%20Neighbors%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Zombies%20Ate%20My%20Neighbors%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "The Terminator",
@@ -917,7 +1111,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=The%20Terminator%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=The%20Terminator%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=The%20Terminator%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Terminator%2C%20The%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Terminator%2C%20The%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Batman",
@@ -932,7 +1135,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Batman%20Genesis%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Batman%20Genesis%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Batman%20Genesis%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Snaps/Batman%20-%20The%20Video%20Game%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Batman%20-%20The%20Video%20Game%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Solstice",
@@ -947,9 +1159,31 @@
         "note": "Isometric dungeons, magic, puzzles and Tim Follin's remarkable soundtrack.",
         "shop": "https://www.theretroroom.ca/search?q=Solstice",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Solstice%20NES%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Solstice%20NES%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=ScW77tAMOgE",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Solstice%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Solstice%20-%20The%20Quest%20for%20the%20Staff%20of%20Demnos%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Solstice%20(Japan).png",
+            "kind": "Gameplay screenshot"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/ScW77tAMOgE/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=ScW77tAMOgE"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Solstice%20-%20The%20Quest%20for%20the%20Staff%20of%20Demnos%20(USA).png",
+            "kind": "Box art"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Solstice%20(Japan).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "MagMax",
@@ -965,7 +1199,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=MagMax%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=MagMax%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=MagMax%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Magmax%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Magmax%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Cybernoid",
@@ -980,7 +1223,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Cybernoid%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Cybernoid%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Cybernoid%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Cybernoid%20-%20The%20Fighting%20Machine%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Cybernoid%20-%20The%20Fighting%20Machine%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Flying Dragon",
@@ -995,7 +1247,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Flying%20Dragon%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Flying%20Dragon%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Flying%20Dragon%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Flying%20Dragon%20-%20The%20Secret%20Scroll%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Flying%20Dragon%20-%20The%20Secret%20Scroll%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Ironsword: Wizards & Warriors II",
@@ -1011,7 +1272,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Ironsword%3A%20Wizards%20%26%20Warriors%20II%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Ironsword%3A%20Wizards%20%26%20Warriors%20II%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Ironsword%3A%20Wizards%20%26%20Warriors%20II%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/IronSword%20-%20Wizards%20_%20Warriors%20II%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/IronSword%20-%20Wizards%20_%20Warriors%20II%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Defender of the Crown",
@@ -1026,7 +1296,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Defender%20of%20the%20Crown%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Defender%20of%20the%20Crown%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Defender%20of%20the%20Crown%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Defender%20of%20the%20Crown%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Defender%20of%20the%20Crown%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Wizards & Warriors",
@@ -1042,7 +1321,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Wizards%20%26%20Warriors%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Wizards%20%26%20Warriors%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Wizards%20%26%20Warriors%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Wizards%20_%20Warriors%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Wizards%20_%20Warriors%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Spy vs. Spy",
@@ -1057,7 +1345,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Spy%20vs.%20Spy%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Spy%20vs.%20Spy%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Spy%20vs.%20Spy%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Spy%20Vs%20Spy%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Spy%20Vs%20Spy%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Amagon",
@@ -1072,7 +1369,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Amagon%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Amagon%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Amagon%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Amagon%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Amagon%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "StarTropics",
@@ -1088,7 +1394,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=StarTropics%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=StarTropics%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=StarTropics%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/StarTropics%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/StarTropics%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Ninja Gaiden",
@@ -1102,9 +1417,31 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=Ninja%20Gaiden",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Ninja%20Gaiden%20NES%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Ninja%20Gaiden%20NES%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=e_rVK8l52Ig",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Ninja%20Gaiden%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Ninja%20Gaiden%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Ninja%20Gaiden%20(USA)%5Bb4%5D.png",
+            "kind": "Gameplay screenshot"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/e_rVK8l52Ig/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=e_rVK8l52Ig"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Ninja%20Gaiden%20(USA).png",
+            "kind": "Box art"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Ninja%20Gaiden%20(USA)%5Bb4%5D.png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Gauntlet II",
@@ -1120,7 +1457,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Gauntlet%20II%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Gauntlet%20II%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Gauntlet%20II%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Gauntlet%20II%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Gauntlet%20II%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Rygar",
@@ -1136,7 +1482,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Rygar%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Rygar%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Rygar%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Rygar%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Rygar%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Puss 'n Boots",
@@ -1151,7 +1506,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Puss%20'n%20Boots%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Puss%20'n%20Boots%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Puss%20'n%20Boots%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Puss%20'n%20Boots%20-%20Pero's%20Great%20Adventure%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Puss%20'n%20Boots%20-%20Pero's%20Great%20Adventure%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Castle of Dragon",
@@ -1166,7 +1530,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Castle%20of%20Dragon%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Castle%20of%20Dragon%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Castle%20of%20Dragon%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Castle%20of%20Dragon%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Castle%20of%20Dragon%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "The Magic of Scheherazade",
@@ -1183,7 +1556,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=The%20Magic%20of%20Scheherazade%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=The%20Magic%20of%20Scheherazade%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=The%20Magic%20of%20Scheherazade%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Magic%20of%20Scheherazade%2C%20The%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Magic%20of%20Scheherazade%2C%20The%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Super C",
@@ -1199,7 +1581,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Super%20C%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20C%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20C%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Super%20C%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Super%20C%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Final Fantasy",
@@ -1213,9 +1604,23 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=Final%20Fantasy",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Final%20Fantasy%20NES%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Final%20Fantasy%20NES%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=aguBv5Gj49s",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Final%20Fantasy%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Final%20Fantasy%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://i.ytimg.com/vi/aguBv5Gj49s/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=aguBv5Gj49s"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Final%20Fantasy%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Super Mario Bros. 3",
@@ -1232,7 +1637,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Super%20Mario%20Bros.%203%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20Bros.%203%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20Bros.%203%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Super%20Mario%20Bros.%203%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Super%20Mario%20Bros.%203%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Time Lord",
@@ -1248,7 +1662,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Time%20Lord%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Time%20Lord%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Time%20Lord%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Time%20Lord%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Time%20Lord%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Rod Land – Collector's Edition",
@@ -1264,7 +1687,16 @@
         "shopDirect": true,
         "video": "https://www.youtube.com/results?search_query=Rod%20Land%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Rod%20Land%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Rod%20Land%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Rod%20Land%20(Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Rod%20Land%20(Europe).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Battletoads & Double Dragon",
@@ -1281,7 +1713,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Battletoads%20%26%20Double%20Dragon%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Battletoads%20%26%20Double%20Dragon%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Battletoads%20%26%20Double%20Dragon%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Battletoads%20-%20Double%20Dragon%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Battletoads%20-%20Double%20Dragon%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Blaster Master",
@@ -1297,7 +1738,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Blaster%20Master%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Blaster%20Master%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Blaster%20Master%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Blaster%20Master%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Blaster%20Master%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Dragon Warrior IV",
@@ -1313,7 +1763,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Dragon%20Warrior%20IV%20NES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Dragon%20Warrior%20IV%20NES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Dragon%20Warrior%20IV%20NES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Snaps/Dragon%20Warrior%20IV%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Dragon%20Warrior%20IV%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Zoop",
@@ -1328,7 +1787,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Zoop%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Zoop%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Zoop%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Zoop%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Zoop%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Pac-Man 2: The New Adventures",
@@ -1343,7 +1811,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Pac-Man%202%3A%20The%20New%20Adventures%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Pac-Man%202%3A%20The%20New%20Adventures%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Pac-Man%202%3A%20The%20New%20Adventures%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Pac-Man%202%20-%20The%20New%20Adventures%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Pac-Man%202%20-%20The%20New%20Adventures%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Pac-Attack",
@@ -1359,7 +1836,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Pac-Attack%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Pac-Attack%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Pac-Attack%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Pac-Attack%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Pac-Attack%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Populous",
@@ -1374,7 +1860,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Populous%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Populous%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Populous%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Populous%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Populous%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Drakkhen",
@@ -1390,7 +1885,16 @@
         "shopDirect": true,
         "video": "https://www.youtube.com/results?search_query=Drakkhen%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Drakkhen%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Drakkhen%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Drakkhen%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Drakkhen%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "NBA Jam",
@@ -1406,7 +1910,16 @@
         "shopDirect": true,
         "video": "https://www.youtube.com/results?search_query=NBA%20Jam%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=NBA%20Jam%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=NBA%20Jam%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/NBA%20Jam%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/NBA%20Jam%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Pitfall: The Mayan Adventure",
@@ -1422,7 +1935,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Pitfall%3A%20The%20Mayan%20Adventure%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Pitfall%3A%20The%20Mayan%20Adventure%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Pitfall%3A%20The%20Mayan%20Adventure%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Pitfall%20-%20The%20Mayan%20Adventure%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Pitfall%20-%20The%20Mayan%20Adventure%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Tuff E Nuff",
@@ -1437,7 +1959,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Tuff%20E%20Nuff%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Tuff%20E%20Nuff%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Tuff%20E%20Nuff%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Tuff%20E%20Nuff%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Tuff%20E%20Nuff%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Spider-Man and X-Men",
@@ -1452,7 +1983,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Spider-Man%20and%20X-Men%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Spider-Man%20and%20X-Men%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Spider-Man%20and%20X-Men%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Spider-Man%20-%20X-Men%20-%20Arcade's%20Revenge%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Spider-Man%20-%20X-Men%20-%20Arcade's%20Revenge%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Zool",
@@ -1468,7 +2008,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Zool%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Zool%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Zool%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Zool%20-%20Ninja%20of%20the%20'Nth'%20Dimension%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Zool%20-%20Ninja%20of%20the%20'Nth'%20Dimension%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Double Dragon V",
@@ -1483,7 +2032,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Double%20Dragon%20V%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Double%20Dragon%20V%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Double%20Dragon%20V%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Double%20Dragon%20V%20-%20The%20Shadow%20Falls%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Double%20Dragon%20V%20-%20The%20Shadow%20Falls%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Captain America and the Avengers",
@@ -1498,7 +2056,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Captain%20America%20and%20the%20Avengers%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Captain%20America%20and%20the%20Avengers%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Captain%20America%20and%20the%20Avengers%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Captain%20America%20and%20the%20Avengers%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Captain%20America%20and%20the%20Avengers%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Chuck Rock",
@@ -1513,7 +2080,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Chuck%20Rock%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Chuck%20Rock%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Chuck%20Rock%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Chuck%20Rock%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Chuck%20Rock%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Super Mario World",
@@ -1530,7 +2106,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Super%20Mario%20World%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20World%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20World%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Super%20Mario%20World%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Super%20Mario%20World%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Battle Cars",
@@ -1546,7 +2131,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Battle%20Cars%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Battle%20Cars%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Battle%20Cars%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Battle%20Cars%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Battle%20Cars%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Super Buster Bros.",
@@ -1561,7 +2155,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Super%20Buster%20Bros.%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Buster%20Bros.%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Buster%20Bros.%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Super%20Buster%20Bros.%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Super%20Buster%20Bros.%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Ys III: Wanderers from Ys",
@@ -1577,7 +2180,16 @@
         "shopDirect": true,
         "video": "https://www.youtube.com/results?search_query=Ys%20III%3A%20Wanderers%20from%20Ys%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Ys%20III%3A%20Wanderers%20from%20Ys%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Ys%20III%3A%20Wanderers%20from%20Ys%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Ys%20III%20-%20Wanderers%20from%20Ys%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Ys%20III%20-%20Wanderers%20from%20Ys%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Ultimate Mortal Kombat 3",
@@ -1592,7 +2204,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Ultimate%20Mortal%20Kombat%203%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Ultimate%20Mortal%20Kombat%203%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Ultimate%20Mortal%20Kombat%203%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Ultimate%20Mortal%20Kombat%203%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Ultimate%20Mortal%20Kombat%203%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "D-Force (boxed)",
@@ -1607,7 +2228,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=D-Force%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=D-Force%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=D-Force%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/D-Force%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/D-Force%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Jurassic Park (boxed)",
@@ -1622,7 +2252,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Jurassic%20Park%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Jurassic%20Park%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Jurassic%20Park%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Jurassic%20Park%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Jurassic%20Park%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "ClayFighter (boxed)",
@@ -1638,7 +2277,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=ClayFighter%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=ClayFighter%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=ClayFighter%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Clay%20Fighter%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Clay%20Fighter%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Power Instinct",
@@ -1653,7 +2301,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Power%20Instinct%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Power%20Instinct%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Power%20Instinct%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Power%20Instinct%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Power%20Instinct%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Addams Family Values (boxed)",
@@ -1668,7 +2325,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Addams%20Family%20Values%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Addams%20Family%20Values%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Addams%20Family%20Values%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Addams%20Family%20Values%20(USA)%20(En%2CFr%2CDe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Addams%20Family%20Values%20(USA)%20(En%2CFr%2CDe).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Kendo Rage",
@@ -1684,7 +2350,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Kendo%20Rage%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Kendo%20Rage%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Kendo%20Rage%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Kendo%20Rage%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Kendo%20Rage%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Shockman Zero – LRG",
@@ -1698,9 +2373,13 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/products/kaizou-choujin-schbibinman-zero-shockman-zero-lrg-snes",
         "shopDirect": true,
-        "video": "https://www.youtube.com/results?search_query=Shockman%20Zero%20SNES%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Shockman%20Zero%20SNES%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=qS3NMDGt5NY",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Shockman%20Zero%20SNES%20gameplay%20screenshot",
+        "image": "https://i.ytimg.com/vi/qS3NMDGt5NY/hqdefault.jpg",
+        "imageKind": "Gameplay video thumbnail",
+        "imageSource": "YouTube gameplay video thumbnail",
+        "imageLink": "https://www.youtube.com/watch?v=qS3NMDGt5NY"
       },
       {
         "title": "Dragon View",
@@ -1716,7 +2395,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Dragon%20View%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Dragon%20View%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Dragon%20View%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Dragon%20View%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Dragon%20View%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Final Fantasy III",
@@ -1732,7 +2420,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Final%20Fantasy%20III%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Final%20Fantasy%20III%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Final%20Fantasy%20III%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Final%20Fantasy%20III%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Final%20Fantasy%20III%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Zombies Ate My Neighbors (boxed)",
@@ -1749,7 +2446,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Zombies%20Ate%20My%20Neighbors%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Zombies%20Ate%20My%20Neighbors%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Zombies%20Ate%20My%20Neighbors%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Zombies%20Ate%20My%20Neighbors%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Zombies%20Ate%20My%20Neighbors%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Final Fantasy II",
@@ -1765,7 +2471,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Final%20Fantasy%20II%20SNES%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Final%20Fantasy%20II%20SNES%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Final%20Fantasy%20II%20SNES%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Final%20Fantasy%20II%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Final%20Fantasy%20II%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Qix",
@@ -1780,7 +2495,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Qix%20GB%20%2F%20GBC%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Qix%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Qix%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/QIX%20(World).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/QIX%20(World).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Tetris",
@@ -1796,7 +2520,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Tetris%20GB%20%2F%20GBC%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Tetris%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Tetris%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Tetris%20(World)%20(Rev%201).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Tetris%20(World)%20(Rev%201).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Super R.C. Pro-Am",
@@ -1811,7 +2544,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Super%20R.C.%20Pro-Am%20GB%20%2F%20GBC%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20R.C.%20Pro-Am%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20R.C.%20Pro-Am%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Super%20R.C.%20Pro-Am%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Super%20R.C.%20Pro-Am%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Turok: Rage Wars",
@@ -1826,7 +2568,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Turok%3A%20Rage%20Wars%20GB%20%2F%20GBC%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Turok%3A%20Rage%20Wars%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Turok%3A%20Rage%20Wars%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Turok%20-%20Rage%20Wars%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Turok%20-%20Rage%20Wars%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Dr. Mario",
@@ -1842,7 +2593,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Dr.%20Mario%20GB%20%2F%20GBC%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Dr.%20Mario%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Dr.%20Mario%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Dr.%20Mario%20(World).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Dr.%20Mario%20(World).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Tetris 2",
@@ -1858,7 +2618,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Tetris%202%20GB%20%2F%20GBC%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Tetris%202%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Tetris%202%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Tetris%202%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Tetris%202%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Bugs Bunny Crazy Castle 2",
@@ -1873,7 +2642,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Bugs%20Bunny%20Crazy%20Castle%202%20GB%20%2F%20GBC%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Bugs%20Bunny%20Crazy%20Castle%202%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Bugs%20Bunny%20Crazy%20Castle%202%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Bugs%20Bunny%20Crazy%20Castle%202%2C%20The%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Bugs%20Bunny%20Crazy%20Castle%202%2C%20The%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Balloon Kid",
@@ -1888,7 +2666,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Balloon%20Kid%20GB%20%2F%20GBC%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Balloon%20Kid%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Balloon%20Kid%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Balloon%20Kid%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Balloon%20Kid%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Sabrina: Zapped!",
@@ -1901,9 +2688,31 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=Sabrina%3A%20Zapped!",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Sabrina%3A%20Zapped!%20GB%20%2F%20GBC%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Sabrina%3A%20Zapped!%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=GL1j5PGd6Mg",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Sabrina%3A%20Zapped!%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Sabrina%20-%20The%20Animated%20Series%20-%20Zapped!%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Sabrina%20-%20The%20Animated%20Series%20-%20Zapped!%20(USA%2C%20Europe)%20(En%2CFr%2CEs).png",
+            "kind": "Gameplay screenshot"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/GL1j5PGd6Mg/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=GL1j5PGd6Mg"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Sabrina%20-%20The%20Animated%20Series%20-%20Zapped!%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Sabrina%20-%20The%20Animated%20Series%20-%20Zapped!%20(USA%2C%20Europe)%20(En%2CFr%2CEs).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Snoopy's Magic Show",
@@ -1918,7 +2727,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Snoopy's%20Magic%20Show%20GB%20%2F%20GBC%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Snoopy's%20Magic%20Show%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Snoopy's%20Magic%20Show%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Snoopy's%20Magic%20Show%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Snoopy's%20Magic%20Show%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Fortified Zone",
@@ -1934,7 +2752,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Fortified%20Zone%20GB%20%2F%20GBC%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Fortified%20Zone%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Fortified%20Zone%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Fortified%20Zone%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Fortified%20Zone%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Speedy Gonzales",
@@ -1947,9 +2774,31 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=Speedy%20Gonzales",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Speedy%20Gonzales%20GB%20%2F%20GBC%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Speedy%20Gonzales%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=TwVvwZRGXBU",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Speedy%20Gonzales%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Speedy%20Gonzales%20-%20Aztec%20Adventure%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Speedy%20Gonzales%20-%20Aztec%20Adventure%20(USA%2C%20Europe)%20(SGB%20Enhanced)%20(GB%20Compatible).png",
+            "kind": "Gameplay screenshot"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/TwVvwZRGXBU/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=TwVvwZRGXBU"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Speedy%20Gonzales%20-%20Aztec%20Adventure%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Speedy%20Gonzales%20-%20Aztec%20Adventure%20(USA%2C%20Europe)%20(SGB%20Enhanced)%20(GB%20Compatible).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Super Mario Land 2",
@@ -1966,7 +2815,24 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Super%20Mario%20Land%202%20GB%20%2F%20GBC%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20Land%202%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20Land%202%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Super%20Mario%20Land%202%20-%206%20Golden%20Coins%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Super%20Mario%20Land%202%20-%206%20Golden%20Coins%20(USA%2C%20Europe)%20(Rev%202).png",
+            "kind": "Gameplay screenshot"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Super%20Mario%20Land%202%20-%206%20Golden%20Coins%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Super%20Mario%20Land%202%20-%206%20Golden%20Coins%20(USA%2C%20Europe)%20(Rev%202).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Pocket Bomberman",
@@ -1982,7 +2848,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Pocket%20Bomberman%20GB%20%2F%20GBC%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Pocket%20Bomberman%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Pocket%20Bomberman%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Pocket%20Bomberman%20(Europe)%20(SGB%20Enhanced).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Pocket%20Bomberman%20(Europe)%20(SGB%20Enhanced).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Super Mario Bros. Deluxe",
@@ -1998,7 +2873,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Super%20Mario%20Bros.%20Deluxe%20GB%20%2F%20GBC%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20Bros.%20Deluxe%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20Bros.%20Deluxe%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Super%20Mario%20Bros.%20Deluxe%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Super%20Mario%20Bros.%20Deluxe%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Mega Man Xtreme",
@@ -2014,7 +2898,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Mega%20Man%20Xtreme%20GB%20%2F%20GBC%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Mega%20Man%20Xtreme%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Mega%20Man%20Xtreme%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Mega%20Man%20Xtreme%20(USA%2C%20Europe)%5BGBC%5D.png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Mega%20Man%20Xtreme%20(USA%2C%20Europe)%5BGBC%5D.png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Rod Land – Collector's Edition",
@@ -2030,7 +2923,16 @@
         "shopDirect": true,
         "video": "https://www.youtube.com/results?search_query=Rod%20Land%20GB%20%2F%20GBC%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Rod%20Land%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Rod%20Land%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Yousei%20Monogatari%20-%20Rod%20Land%20(Japan).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Yousei%20Monogatari%20-%20Rod%20Land%20(Japan).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Pokémon Silver",
@@ -2043,9 +2945,31 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=Pok%C3%A9mon%20Silver",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Pok%C3%A9mon%20Silver%20GB%20%2F%20GBC%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Pok%C3%A9mon%20Silver%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=6F_00OVcH1g",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Pok%C3%A9mon%20Silver%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Pokemon%20-%20Silver%20Version%20(USA%2C%20Europe)%5BGBC%5D%5BSGB%5D.png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Pokemon%20-%20Silver%20Version%20(USA%2C%20Europe)%20(SGB%20Enhanced)%20(GB%20Compatible).png",
+            "kind": "Gameplay screenshot"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/6F_00OVcH1g/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=6F_00OVcH1g"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Pokemon%20-%20Silver%20Version%20(USA%2C%20Europe)%5BGBC%5D%5BSGB%5D.png",
+            "kind": "Box art"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Pokemon%20-%20Silver%20Version%20(USA%2C%20Europe)%20(SGB%20Enhanced)%20(GB%20Compatible).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Pokémon Blue",
@@ -2058,9 +2982,23 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=Pok%C3%A9mon%20Blue",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Pok%C3%A9mon%20Blue%20GB%20%2F%20GBC%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Pok%C3%A9mon%20Blue%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=YW29l3jJXr4",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Pok%C3%A9mon%20Blue%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Pokemon%20-%20Blue%20Version%20(USA%2C%20Europe)%20(SGB%20Enhanced).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://i.ytimg.com/vi/YW29l3jJXr4/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=YW29l3jJXr4"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Pokemon%20-%20Blue%20Version%20(USA%2C%20Europe)%20(SGB%20Enhanced).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Wario Land II",
@@ -2076,7 +3014,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Wario%20Land%20II%20GB%20%2F%20GBC%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Wario%20Land%20II%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Wario%20Land%20II%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Snaps/Wario%20Land%20II%20(USA%2C%20Europe)%20(SGB%20Enhanced).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Wario%20Land%20II%20(USA%2C%20Europe)%20(SGB%20Enhanced).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Wario Land 3",
@@ -2092,7 +3039,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Wario%20Land%203%20GB%20%2F%20GBC%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Wario%20Land%203%20GB%20%2F%20GBC%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Wario%20Land%203%20GB%20%2F%20GBC%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Wario%20Land%203%20(World)%20(En%2CJa).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Wario%20Land%203%20(World)%20(En%2CJa).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Frogger's Adventures: Temple of the Frog",
@@ -2105,9 +3061,23 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=Frogger's%20Adventures%3A%20Temple%20of%20the%20Frog",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Frogger's%20Adventures%3A%20Temple%20of%20the%20Frog%20GBA%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Frogger's%20Adventures%3A%20Temple%20of%20the%20Frog%20GBA%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=B0Z_DuieMmc",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Frogger's%20Adventures%3A%20Temple%20of%20the%20Frog%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Frogger's%20Adventures%20-%20Temple%20of%20the%20Frog%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://i.ytimg.com/vi/B0Z_DuieMmc/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=B0Z_DuieMmc"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Frogger's%20Adventures%20-%20Temple%20of%20the%20Frog%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Fortress",
@@ -2122,7 +3092,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Fortress%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Fortress%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Fortress%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Fortress%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Fortress%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Chronicles of Narnia",
@@ -2135,9 +3114,24 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=Chronicles%20of%20Narnia",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Chronicles%20of%20Narnia%20GBA%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Chronicles%20of%20Narnia%20GBA%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=k2I5aa-uGM4",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Chronicles%20of%20Narnia%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Chronicles%20of%20Narnia%2C%20The%20-%20The%20Lion%2C%20the%20Witch%20and%20the%20Wardrobe%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://i.ytimg.com/vi/k2I5aa-uGM4/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=k2I5aa-uGM4"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Chronicles%20of%20Narnia%2C%20The%20-%20The%20Lion%2C%20the%20Witch%20and%20the%20Wardrobe%20(USA).png",
+            "kind": "Box art"
+          }
+        ],
+        "imageNote": "Representative Lion, the Witch and the Wardrobe gameplay; verify exact cartridge."
       },
       {
         "title": "Pirates of the Caribbean: Dead Man's Chest",
@@ -2150,9 +3144,31 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=Pirates%20of%20the%20Caribbean%3A%20Dead%20Man's%20Chest",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Pirates%20of%20the%20Caribbean%3A%20Dead%20Man's%20Chest%20GBA%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Pirates%20of%20the%20Caribbean%3A%20Dead%20Man's%20Chest%20GBA%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=bdP4cM_7ijI",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Pirates%20of%20the%20Caribbean%3A%20Dead%20Man's%20Chest%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Pirates%20of%20the%20Caribbean%20-%20Dead%20Man's%20Chest%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Pirates%20of%20the%20Caribbean%20-%20Dead%20Man's%20Chest%20(USA)%20(En%2CFr%2CEs).png",
+            "kind": "Gameplay screenshot"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/bdP4cM_7ijI/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=bdP4cM_7ijI"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Pirates%20of%20the%20Caribbean%20-%20Dead%20Man's%20Chest%20(USA).png",
+            "kind": "Box art"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Pirates%20of%20the%20Caribbean%20-%20Dead%20Man's%20Chest%20(USA)%20(En%2CFr%2CEs).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Ms. Pac-Man: Maze Madness",
@@ -2168,7 +3184,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Ms.%20Pac-Man%3A%20Maze%20Madness%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Ms.%20Pac-Man%3A%20Maze%20Madness%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Ms.%20Pac-Man%3A%20Maze%20Madness%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Ms.%20Pac-Man%20-%20Maze%20Madness%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Ms.%20Pac-Man%20-%20Maze%20Madness%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Crash Bandicoot: The Huge Adventure",
@@ -2184,7 +3209,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Crash%20Bandicoot%3A%20The%20Huge%20Adventure%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Crash%20Bandicoot%3A%20The%20Huge%20Adventure%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Crash%20Bandicoot%3A%20The%20Huge%20Adventure%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Crash%20Bandicoot%20-%20The%20Huge%20Adventure%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Crash%20Bandicoot%20-%20The%20Huge%20Adventure%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Harry Potter: Chamber of Secrets",
@@ -2197,9 +3231,31 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=Harry%20Potter%3A%20Chamber%20of%20Secrets",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Harry%20Potter%3A%20Chamber%20of%20Secrets%20GBA%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Harry%20Potter%3A%20Chamber%20of%20Secrets%20GBA%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=VEem5376k9k",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Harry%20Potter%3A%20Chamber%20of%20Secrets%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Harry%20Potter%20and%20the%20Chamber%20of%20Secrets%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Harry%20Potter%20and%20the%20Chamber%20of%20Secrets%20(USA%2C%20Europe)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CDa).png",
+            "kind": "Gameplay screenshot"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/VEem5376k9k/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=VEem5376k9k"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Harry%20Potter%20and%20the%20Chamber%20of%20Secrets%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Harry%20Potter%20and%20the%20Chamber%20of%20Secrets%20(USA%2C%20Europe)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CDa).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Pitfall: The Lost Expedition",
@@ -2214,7 +3270,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Pitfall%3A%20The%20Lost%20Expedition%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Pitfall%3A%20The%20Lost%20Expedition%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Pitfall%3A%20The%20Lost%20Expedition%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Pitfall%20-%20The%20Lost%20Expedition%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Pitfall%20-%20The%20Lost%20Expedition%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Shaman King: Legacy",
@@ -2228,9 +3293,32 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=Shaman%20King%3A%20Legacy",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Shaman%20King%3A%20Legacy%20GBA%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Shaman%20King%3A%20Legacy%20GBA%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=hOdEVMM2Zhw",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Shaman%20King%3A%20Legacy%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Shaman%20King%20-%20Legacy%20of%20the%20Spirits%20-%20Sprinting%20Wolf%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Shaman%20King%20-%20Legacy%20of%20the%20Spirits%20-%20Soaring%20Hawk%20(USA).png",
+            "kind": "Gameplay screenshot"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/hOdEVMM2Zhw/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=hOdEVMM2Zhw"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Shaman%20King%20-%20Legacy%20of%20the%20Spirits%20-%20Sprinting%20Wolf%20(USA).png",
+            "kind": "Box art"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Shaman%20King%20-%20Legacy%20of%20the%20Spirits%20-%20Soaring%20Hawk%20(USA).png",
+            "kind": "Box art"
+          }
+        ],
+        "imageNote": "Representative Sprinting Wolf or Soaring Hawk edition."
       },
       {
         "title": "Rayman Raving Rabbids",
@@ -2245,7 +3333,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Rayman%20Raving%20Rabbids%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Rayman%20Raving%20Rabbids%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Rayman%20Raving%20Rabbids%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Rayman%20-%20Raving%20Rabbids%20(USA)%20(En%2CFr%2CEs).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Rayman%20-%20Raving%20Rabbids%20(USA)%20(En%2CFr%2CEs).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Gauntlet & Rampart",
@@ -2261,7 +3358,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Gauntlet%20%26%20Rampart%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Gauntlet%20%26%20Rampart%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Gauntlet%20%26%20Rampart%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/2%20Games%20in%20One!%20-%20Gauntlet%20%2B%20Rampart%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/2%20Games%20in%20One!%20-%20Gauntlet%20%2B%20Rampart%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Sega Smash Pack",
@@ -2277,7 +3383,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Sega%20Smash%20Pack%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Sega%20Smash%20Pack%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Sega%20Smash%20Pack%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/SEGA%20Smash%20Pack%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/SEGA%20Smash%20Pack%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Spyro: Season of Ice",
@@ -2292,7 +3407,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Spyro%3A%20Season%20of%20Ice%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Spyro%3A%20Season%20of%20Ice%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Spyro%3A%20Season%20of%20Ice%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Spyro%20-%20Season%20of%20Ice%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Spyro%20-%20Season%20of%20Ice%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Lord of the Rings: Fellowship of the Ring",
@@ -2305,9 +3429,31 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=Lord%20of%20the%20Rings%3A%20Fellowship%20of%20the%20Ring",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Lord%20of%20the%20Rings%3A%20Fellowship%20of%20the%20Ring%20GBA%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Lord%20of%20the%20Rings%3A%20Fellowship%20of%20the%20Ring%20GBA%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=e4N1fO8DXkY",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Lord%20of%20the%20Rings%3A%20Fellowship%20of%20the%20Ring%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Fellowship%20of%20the%20Ring%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Fellowship%20of%20the%20Ring%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+            "kind": "Gameplay screenshot"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/e4N1fO8DXkY/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=e4N1fO8DXkY"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Fellowship%20of%20the%20Ring%20(USA).png",
+            "kind": "Box art"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Fellowship%20of%20the%20Ring%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Justice League Heroes: The Flash",
@@ -2322,7 +3468,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Justice%20League%20Heroes%3A%20The%20Flash%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Justice%20League%20Heroes%3A%20The%20Flash%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Justice%20League%20Heroes%3A%20The%20Flash%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Justice%20League%20Heroes%20-%20The%20Flash%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Justice%20League%20Heroes%20-%20The%20Flash%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Crash & Spyro Superpack",
@@ -2336,9 +3491,13 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=Crash%20%26%20Spyro%20Superpack",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Crash%20%26%20Spyro%20Superpack%20GBA%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Crash%20%26%20Spyro%20Superpack%20GBA%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=phct3jmA_4c",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Crash%20%26%20Spyro%20Superpack%20GBA%20gameplay%20screenshot",
+        "image": "https://i.ytimg.com/vi/phct3jmA_4c/hqdefault.jpg",
+        "imageKind": "Gameplay video thumbnail",
+        "imageSource": "YouTube gameplay video thumbnail",
+        "imageLink": "https://www.youtube.com/watch?v=phct3jmA_4c"
       },
       {
         "title": "Lord of the Rings: The Two Towers",
@@ -2354,7 +3513,29 @@
         "shopDirect": true,
         "video": "https://www.youtube.com/watch?v=W1qcBBlXuOA",
         "videoDirect": true,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Lord%20of%20the%20Rings%3A%20The%20Two%20Towers%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Lord%20of%20the%20Rings%3A%20The%20Two%20Towers%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Two%20Towers%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Two%20Towers%20(USA%2C%20Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+            "kind": "Gameplay screenshot"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/W1qcBBlXuOA/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=W1qcBBlXuOA"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Two%20Towers%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Two%20Towers%20(USA%2C%20Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Super Bust-A-Move",
@@ -2369,7 +3550,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Super%20Bust-A-Move%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Bust-A-Move%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Bust-A-Move%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Super%20Bust-A-Move%20(USA)%20(En%2CFr%2CEs).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Super%20Bust-A-Move%20(USA)%20(En%2CFr%2CEs).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Dragon Ball Z: Legacy of Goku",
@@ -2384,7 +3574,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Dragon%20Ball%20Z%3A%20Legacy%20of%20Goku%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Dragon%20Ball%20Z%3A%20Legacy%20of%20Goku%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Dragon%20Ball%20Z%3A%20Legacy%20of%20Goku%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Dragon%20Ball%20Z%20-%20The%20Legacy%20of%20Goku%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Dragon%20Ball%20Z%20-%20The%20Legacy%20of%20Goku%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "TMNT 2: Battle Nexus",
@@ -2397,9 +3596,31 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=TMNT%202%3A%20Battle%20Nexus",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=TMNT%202%3A%20Battle%20Nexus%20GBA%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=TMNT%202%3A%20Battle%20Nexus%20GBA%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=WbRAez3r27w",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=TMNT%202%3A%20Battle%20Nexus%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Teenage%20Mutant%20Ninja%20Turtles%202%20-%20Battle%20Nexus%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Teenage%20Mutant%20Ninja%20Turtles%202%20-%20Battle%20Nexus%20(USA)%20(En%2CFr%2CEs).png",
+            "kind": "Gameplay screenshot"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/WbRAez3r27w/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=WbRAez3r27w"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Teenage%20Mutant%20Ninja%20Turtles%202%20-%20Battle%20Nexus%20(USA).png",
+            "kind": "Box art"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Teenage%20Mutant%20Ninja%20Turtles%202%20-%20Battle%20Nexus%20(USA)%20(En%2CFr%2CEs).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Yoshi's Island",
@@ -2416,7 +3637,21 @@
         "shopDirect": true,
         "video": "https://www.youtube.com/watch?v=vjX1QoGRWxE",
         "videoDirect": true,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Yoshi's%20Island%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Yoshi's%20Island%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Super%20Mario%20Advance%203%20-%20Yoshi's%20Island%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://i.ytimg.com/vi/vjX1QoGRWxE/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=vjX1QoGRWxE"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Super%20Mario%20Advance%203%20-%20Yoshi's%20Island%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Ghost Rider",
@@ -2432,7 +3667,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Ghost%20Rider%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Ghost%20Rider%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Ghost%20Rider%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Ghost%20Rider%20(USA%2C%20Europe)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Ghost%20Rider%20(USA%2C%20Europe)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Super Mario Advance",
@@ -2447,9 +3691,23 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=Super%20Mario%20Advance",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Super%20Mario%20Advance%20GBA%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20Advance%20GBA%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=Y6LelqKQyXI",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20Advance%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Super%20Mario%20Advance%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://i.ytimg.com/vi/Y6LelqKQyXI/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=Y6LelqKQyXI"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Super%20Mario%20Advance%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Super Mario World: Super Mario Advance 2",
@@ -2464,9 +3722,31 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=Super%20Mario%20World%3A%20Super%20Mario%20Advance%202",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Super%20Mario%20World%3A%20Super%20Mario%20Advance%202%20GBA%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20World%3A%20Super%20Mario%20Advance%202%20GBA%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=MG_7KwQXpA0",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20World%3A%20Super%20Mario%20Advance%202%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Super%20Mario%20Advance%202%20-%20Super%20Mario%20World%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Super%20Mario%20World%20-%20Super%20Mario%20Advance%202%20(USA).png",
+            "kind": "Gameplay screenshot"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/MG_7KwQXpA0/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=MG_7KwQXpA0"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Super%20Mario%20Advance%202%20-%20Super%20Mario%20World%20(USA).png",
+            "kind": "Box art"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Super%20Mario%20World%20-%20Super%20Mario%20Advance%202%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Mega Man Battle Chip Challenge",
@@ -2481,7 +3761,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Mega%20Man%20Battle%20Chip%20Challenge%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Mega%20Man%20Battle%20Chip%20Challenge%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Mega%20Man%20Battle%20Chip%20Challenge%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20-%20Battle%20Chip%20Challenge%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Mega%20Man%20-%20Battle%20Chip%20Challenge%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Mario vs. Donkey Kong",
@@ -2496,7 +3785,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Mario%20vs.%20Donkey%20Kong%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Mario%20vs.%20Donkey%20Kong%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Mario%20vs.%20Donkey%20Kong%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mario%20vs.%20Donkey%20Kong%20(USA%2C%20Australia).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Mario%20vs.%20Donkey%20Kong%20(USA%2C%20Australia).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Mega Man Battle Network 4",
@@ -2512,7 +3810,25 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Mega%20Man%20Battle%20Network%204%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Mega%20Man%20Battle%20Network%204%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Mega%20Man%20Battle%20Network%204%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20-%20Battle%20Network%204%20-%20Blue%20Moon%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20-%20Battle%20Network%204%20-%20Red%20Sun%20(USA).png",
+            "kind": "Gameplay screenshot"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Mega%20Man%20-%20Battle%20Network%204%20-%20Blue%20Moon%20(USA).png",
+            "kind": "Box art"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Mega%20Man%20-%20Battle%20Network%204%20-%20Red%20Sun%20(USA).png",
+            "kind": "Box art"
+          }
+        ],
+        "imageNote": "Representative Blue Moon or Red Sun edition."
       },
       {
         "title": "Super Mario Advance 4",
@@ -2527,9 +3843,23 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=Super%20Mario%20Advance%204",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Super%20Mario%20Advance%204%20GBA%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20Advance%204%20GBA%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=UMpSt4ss-tM",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Super%20Mario%20Advance%204%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Super%20Mario%20Advance%204%20-%20Super%20Mario%20Bros.%203%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://i.ytimg.com/vi/UMpSt4ss-tM/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=UMpSt4ss-tM"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Super%20Mario%20Advance%204%20-%20Super%20Mario%20Bros.%203%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Donkey Kong Country",
@@ -2545,7 +3875,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Donkey%20Kong%20Country%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Donkey%20Kong%20Country%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Donkey%20Kong%20Country%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Donkey%20Kong%20Country%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Donkey%20Kong%20Country%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Zelda II: The Adventure of Link",
@@ -2561,7 +3900,24 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Zelda%20II%3A%20The%20Adventure%20of%20Link%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Zelda%20II%3A%20The%20Adventure%20of%20Link%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Zelda%20II%3A%20The%20Adventure%20of%20Link%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Classic%20NES%20Series%20-%20Zelda%20II%20-%20The%20Adventure%20of%20Link%20(USA%2C%20Europe).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Classic%20NES%20Series%20-%20Zelda%20II%20-%20The%20Adventure%20of%20Link%20(USA).png",
+            "kind": "Gameplay screenshot"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Classic%20NES%20Series%20-%20Zelda%20II%20-%20The%20Adventure%20of%20Link%20(USA%2C%20Europe).png",
+            "kind": "Box art"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Classic%20NES%20Series%20-%20Zelda%20II%20-%20The%20Adventure%20of%20Link%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Batman: Rise of Sin Tzu",
@@ -2576,7 +3932,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Batman%3A%20Rise%20of%20Sin%20Tzu%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Batman%3A%20Rise%20of%20Sin%20Tzu%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Batman%3A%20Rise%20of%20Sin%20Tzu%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Batman%20-%20Rise%20of%20Sin%20Tzu%20(USA)%20(En%2CFr%2CEs).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Batman%20-%20Rise%20of%20Sin%20Tzu%20(USA)%20(En%2CFr%2CEs).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "TMNT",
@@ -2592,7 +3957,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=TMNT%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=TMNT%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=TMNT%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/TMNT%20(USA)%20(En%2CFr%2CEs).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/TMNT%20(USA)%20(En%2CFr%2CEs).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Mega Man Battle Network 6",
@@ -2608,7 +3982,25 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Mega%20Man%20Battle%20Network%206%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Mega%20Man%20Battle%20Network%206%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Mega%20Man%20Battle%20Network%206%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20-%20Battle%20Network%206%20-%20Cybeast%20Falzar%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20-%20Battle%20Network%206%20-%20Cybeast%20Gregar%20(USA).png",
+            "kind": "Gameplay screenshot"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Mega%20Man%20-%20Battle%20Network%206%20-%20Cybeast%20Falzar%20(USA).png",
+            "kind": "Box art"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Mega%20Man%20-%20Battle%20Network%206%20-%20Cybeast%20Gregar%20(USA).png",
+            "kind": "Box art"
+          }
+        ],
+        "imageNote": "Representative Cybeast Falzar or Gregar edition."
       },
       {
         "title": "Final Fantasy IV",
@@ -2624,7 +4016,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Final%20Fantasy%20IV%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Final%20Fantasy%20IV%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Final%20Fantasy%20IV%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Final%20Fantasy%20IV%20Advance%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Final%20Fantasy%20IV%20Advance%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Fire Emblem: The Sacred Stones",
@@ -2638,9 +4039,31 @@
         "note": "",
         "shop": "https://www.theretroroom.ca/search?q=Fire%20Emblem%3A%20The%20Sacred%20Stones",
         "shopDirect": false,
-        "video": "https://www.youtube.com/results?search_query=Fire%20Emblem%3A%20The%20Sacred%20Stones%20GBA%20longplay%20no%20commentary",
-        "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Fire%20Emblem%3A%20The%20Sacred%20Stones%20GBA%20gameplay%20screenshot"
+        "video": "https://www.youtube.com/watch?v=Miv9QeUvZEM",
+        "videoDirect": true,
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Fire%20Emblem%3A%20The%20Sacred%20Stones%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Fire%20Emblem%20-%20The%20Sacred%20Stones%20(USA%2C%20Australia).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Fire%20Emblem%20-%20The%20Sacred%20Stones%20(USA).png",
+            "kind": "Gameplay screenshot"
+          },
+          {
+            "url": "https://i.ytimg.com/vi/Miv9QeUvZEM/hqdefault.jpg",
+            "kind": "Gameplay video thumbnail",
+            "link": "https://www.youtube.com/watch?v=Miv9QeUvZEM"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Fire%20Emblem%20-%20The%20Sacred%20Stones%20(USA%2C%20Australia).png",
+            "kind": "Box art"
+          },
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Fire%20Emblem%20-%20The%20Sacred%20Stones%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Harvest Moon: Friends of Mineral Town",
@@ -2655,7 +4078,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Harvest%20Moon%3A%20Friends%20of%20Mineral%20Town%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Harvest%20Moon%3A%20Friends%20of%20Mineral%20Town%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Harvest%20Moon%3A%20Friends%20of%20Mineral%20Town%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Harvest%20Moon%20-%20Friends%20of%20Mineral%20Town%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Harvest%20Moon%20-%20Friends%20of%20Mineral%20Town%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Castlevania: Circle of the Moon",
@@ -2671,7 +4103,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Castlevania%3A%20Circle%20of%20the%20Moon%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Castlevania%3A%20Circle%20of%20the%20Moon%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Castlevania%3A%20Circle%20of%20the%20Moon%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Castlevania%20-%20Circle%20of%20the%20Moon%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Castlevania%20-%20Circle%20of%20the%20Moon%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Final Fight One",
@@ -2686,7 +4127,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Final%20Fight%20One%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Final%20Fight%20One%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Final%20Fight%20One%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Final%20Fight%20One%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Final%20Fight%20One%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       },
       {
         "title": "Shantae (GBA listing)",
@@ -2702,7 +4152,17 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Shantae%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Shantae%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Shantae%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Shantae%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Shantae%20(USA).png",
+            "kind": "Box art"
+          }
+        ],
+        "imageNote": "Game Boy Color original; verify retailer's GBA listing."
       },
       {
         "title": "Drill Dozer",
@@ -2718,7 +4178,16 @@
         "shopDirect": false,
         "video": "https://www.youtube.com/results?search_query=Drill%20Dozer%20GBA%20longplay%20no%20commentary",
         "videoDirect": false,
-        "screenshots": "https://www.google.com/search?tbm=isch&q=Drill%20Dozer%20GBA%20gameplay%20screenshot"
+        "screenshots": "https://www.google.com/search?tbm=isch&q=Drill%20Dozer%20GBA%20gameplay%20screenshot",
+        "image": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Drill%20Dozer%20(USA).png",
+        "imageKind": "Gameplay screenshot",
+        "imageSource": "Libretro gameplay screenshot",
+        "imageFallbacks": [
+          {
+            "url": "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Drill%20Dozer%20(USA).png",
+            "kind": "Box art"
+          }
+        ]
       }
     ],
     "collections": [
@@ -2746,7 +4215,7 @@
     "notes": [
       "Stock snapshot: December 26, 2026. Prices are CAD before tax and shipping, not live. The cheapest available edition was generally selected; confirm condition and stock with the store.",
       "Curated matches from approximately 381 listings; not a transcription of every game or accessory. Reissues may need compatibility verification. GB/GBC/GBA link-cable multiplayer is not supported on one RetroN 5.",
-      "A store search link is provided when a direct product URL was not verified. Gameplay links are direct videos where verified, otherwise YouTube searches. Screenshot links open image searches."
+      "A store search link is provided when a direct product URL was not verified. Gameplay links are direct videos where verified, otherwise YouTube searches. Gameplay screenshots are supplied from Libretro; cover art or verified video thumbnails are used when needed. Some edition images are representative. Stock and pricing remain the December 26 snapshot."
     ]
   },
   {
@@ -2788,42 +4257,85 @@
         "title": "The Wandering Swordsman",
         "description": "A side-scrolling sword-and-sorcery adventure. Explore forgotten temples, ruined cities and wilderness as a lone warrior.",
         "inspiration": "Conan meets Zelda II.",
-        "status": "Concept"
+        "status": "Concept",
+        "image": "idea-art.png",
+        "imageKind": "Original concept art",
+        "imagePanel": {
+          "col": 0,
+          "row": 0
+        },
+        "imageSource": "Original AI-generated concept artwork"
       },
       {
         "title": "Beyond the Black Sun",
         "description": "A solitary pilot explores a mysterious star system filled with alien environments, cosmic phenomena and hypnotic electronic music.",
         "inspiration": "Atmospheric space exploration.",
-        "status": "Prototype built"
+        "status": "Prototype built",
+        "image": "idea-art.png",
+        "imageKind": "Original concept art",
+        "imagePanel": {
+          "col": 1,
+          "row": 0
+        },
+        "imageSource": "Original AI-generated concept artwork"
       },
       {
         "title": "The House of Forgotten Gods",
         "description": "A dark graphical adventure involving ancient deities, mysterious artifacts, forgotten chambers and supernatural puzzles.",
         "inspiration": "Shadowgate meets cosmic horror.",
-        "status": "Concept"
+        "status": "Concept",
+        "image": "idea-art.png",
+        "imageKind": "Original concept art",
+        "imagePanel": {
+          "col": 2,
+          "row": 0
+        },
+        "imageSource": "Original AI-generated concept artwork"
       },
       {
         "title": "The Crimson Sea",
         "description": "An open-world pirate RPG where you sail between islands, discover lost civilizations, recruit companions and hunt legendary treasures.",
         "inspiration": "Pirates! meets sword and sorcery.",
-        "status": "Concept"
+        "status": "Concept",
+        "image": "idea-art.png",
+        "imageKind": "Original concept art",
+        "imagePanel": {
+          "col": 0,
+          "row": 1
+        },
+        "imageSource": "Original AI-generated concept artwork"
       },
       {
         "title": "Brotherhood of Steel and Sorcery",
         "description": "A two-player medieval fantasy beat ’em up with character progression, equipment, magic and cooperative dungeon exploration.",
         "inspiration": "Golden Axe meets River City Ransom.",
-        "status": "Concept"
+        "status": "Concept",
+        "image": "idea-art.png",
+        "imageKind": "Original concept art",
+        "imagePanel": {
+          "col": 1,
+          "row": 1
+        },
+        "imageSource": "Original AI-generated concept artwork"
       },
       {
         "title": "The Dreamlands",
         "description": "A psychedelic fantasy adventure through interconnected dream worlds, impossible landscapes and strange civilizations, where reality itself can change.",
         "inspiration": "Surreal exploration with experimental FM music.",
-        "status": "Concept"
+        "status": "Concept",
+        "image": "idea-art.png",
+        "imageKind": "Original concept art",
+        "imagePanel": {
+          "col": 2,
+          "row": 1
+        },
+        "imageSource": "Original AI-generated concept artwork"
       }
     ],
     "notes": [
       "Suggested favourites: The Dreamlands — combine FM88 music experiments with psychedelic visuals; Brotherhood of Steel and Sorcery — a cooperative game to share with family; The House of Forgotten Gods — an atmospheric old-school graphical adventure.",
-      "Creative directions are references for discussion, not plans to reproduce existing games. These are original concepts; descriptions were expanded slightly when the original list was recovered."
+      "Creative directions are references for discussion, not plans to reproduce existing games. These are original concepts; descriptions were expanded slightly when the original list was recovered.",
+      "Original concept illustrations are newly created for these ideas; they are not gameplay screenshots."
     ]
   }
 ]
