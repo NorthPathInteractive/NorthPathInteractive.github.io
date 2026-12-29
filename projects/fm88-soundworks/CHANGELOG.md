@@ -1,5 +1,10 @@
 # FM88 Soundworks
 
+## 2026-12-28 — Album-level numbered playbooks
+
+- Moved Playbook 01 and its complete Nightmare Castle research study from the splash page into the Beyond the Black Sun album case, beneath the track selection. The splash retains studio philosophy, Foundation 00 and the universal Master Playbook.
+- Kept individual track downloads, background, song structure and instrumentation separate; introduced album and track detail switching without interrupting playback.
+
 ## 2026-12-28 — Direct Track 2 playback
 
 - Host the checksum-matched V04 master with its companion files for direct playback in the retro player and a direct MP3 download.
