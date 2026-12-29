@@ -1,5 +1,11 @@
 # FM88 Soundworks
 
+## 2026-12-28 — Song notes and Track 2 companion edition
+
+- Added track-specific downloads, background, album playbook, arrangement structure and instrumental notes below the FM88 Player; all three published tracks have their own song notes.
+- Published the Event Horizon Run V04 companion edition: all seven original aligned stems, reconstructed studio MIDI and seven-staff PDF/MusicXML score, plus the C04 Metal Keys two-handed performance PDF, MIDI, MusicXML and MP3 demonstration. Original approved master remains unchanged.
+- Added direct track links and documented the release-gated content layout for future albums.
+
 ## 2026-12-28 — Album presentation standard
 
 - Documented the approved illustrated 16-bit game-case format in project-level instructions for all future FM88 album releases.
