@@ -11,3 +11,10 @@ These instructions supplement the repository-wide [North Path Interactive instru
 - Use only approved final musical masters in the published player; verify the artwork, track listing and playback after deployment.
 
 Reference implementation: [FM88 Player](player.html).
+
+## Release gate — approved standing standard
+
+- During composition and revision, focus on the listening draft and the specific musical decisions under discussion. Preserve working tracks and draft versions privately according to the FM88 archive rules; do not routinely generate or present a release companion package during this phase.
+- Approval of a musical draft is not authorization to publish. Only an explicit instruction from Steve to publish the song or album to North Path Interactive (NPI) triggers preparation and presentation of its standard release companion materials. A specific request for an individual practice or production file before publication is an exception for private use only.
+- At the NPI publication stage, deliver the approved final recording, aligned individual instrumental MP3 stems, separate-track studio MIDI, full labelled instrumental PDF score, playable left-hand/right-hand DX100 PDF score (one factory voice, no layering), matching two-handed MIDI and solo DX100 MP3 demonstration. Include editable notation (MusicXML) when available. Keep all deliverables matched to the approved version; clearly label any transcription or approximation and identify the DX100 voice.
+- Make the release companion materials accessible from the corresponding published song in the FM88 Player, without distracting from playback. Verify all files and links and the deployed player before reporting completion. Do not expose private drafts or unfinished companion materials, and never publish merely because a song has been approved.
