@@ -1,5 +1,10 @@
 # FM88 Soundworks
 
+## 2026-12-28 — Complete album companion packages
+
+- Added Track 1 V21 and Track 3 V01 studio and two-handed DX100 PDFs, MIDI, MusicXML and solo demonstrations (C14 Pan Floot and C08 Harmosolo respectively), plus original aligned stems. Track 1 includes seven archived stems and a clearly labelled recovered foundation composite; studio transcription is approximate. Track 3 offers all eight original stems and MIDI derived from the original arrangement source.
+- Host the checksum-matched original Track 1 master for direct playback. Both approved masters are unchanged. Keep companion downloads above track details within the album player.
+
 ## 2026-12-28 — Faster album cover loading
 
 - Added responsive 360, 600 and 810-pixel WebP cover images (30–154 KB rather than the 3.31 MB original PNG). The player prioritizes the correctly sized image while retaining the original artwork unchanged.
