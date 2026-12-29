@@ -1,5 +1,9 @@
 # FM88 Soundworks
 
+## 2026-12-28 — Direct Track 2 playback
+
+- Host the checksum-matched V04 master with its companion files for direct playback in the retro player and a direct MP3 download.
+
 ## 2026-12-28 — Song notes and Track 2 companion edition
 
 - Added track-specific downloads, background, album playbook, arrangement structure and instrumental notes below the FM88 Player; all three published tracks have their own song notes.
