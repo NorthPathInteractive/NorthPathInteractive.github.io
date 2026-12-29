@@ -1,5 +1,9 @@
 # FM88 Soundworks
 
+## 2026-12-28 — Faster album cover loading
+
+- Added responsive 360, 600 and 810-pixel WebP cover images (30–154 KB rather than the 3.31 MB original PNG). The player prioritizes the correctly sized image while retaining the original artwork unchanged.
+
 ## 2026-12-28 — Album-level numbered playbooks
 
 - Moved Playbook 01 and its complete Nightmare Castle research study from the splash page into the Beyond the Black Sun album case, beneath the track selection. The splash retains studio philosophy, Foundation 00 and the universal Master Playbook.
