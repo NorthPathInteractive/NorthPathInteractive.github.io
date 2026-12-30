@@ -85,6 +85,14 @@ const trackedSites = [
     note: 'Retro game shop, newest listings first.',
     linkLabel: 'Open newest listings',
   },
+  {
+    id: 'bleeding-cool-comics',
+    name: 'Bleeding Cool · Comics',
+    category: 'news',
+    url: 'https://bleedingcool.com/comics/',
+    note: 'Comic book news, new releases, solicitations and industry updates.',
+    linkLabel: 'Open comics news',
+  },
 ];
 
 const legacyStorageKey = 'north-path.daily-rounds.v1';
