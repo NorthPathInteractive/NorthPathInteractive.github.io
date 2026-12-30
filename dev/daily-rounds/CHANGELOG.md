@@ -1,5 +1,11 @@
 # Daily Rounds changelog
 
+## v0.2.11 · December 30, 2026
+
+### Added
+
+- Added Bleeding Cool’s comics news page as a daily check-in in the News category.
+
 ## v0.2.10 · December 22, 2026
 
 ### Added
