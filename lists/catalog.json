@@ -1,5 +1,252 @@
 [
   {
+    "id": "reread-stittsville-vintage-fantasy",
+    "title": "Re-Read Stittsville — Vintage Fantasy & Science Fiction",
+    "category": "Books",
+    "type": "generic",
+    "updated": "2027-01-01",
+    "description": "Master shopping list • 8 books • $74.50 CAD before tax. Classic sword-and-sorcery, sword-and-planet, vintage artwork and RPG inspiration.",
+    "tags": [
+      "Vintage books",
+      "Sword-and-sorcery",
+      "Fantasy",
+      "Science fiction",
+      "RPG",
+      "Stittsville"
+    ],
+    "notes": [
+      "Prices and availability verified against Re-Read’s December 31, 2026 online inventory. All listings are Stittsville paperback copies; physical availability and condition may change.",
+      "Cover images represent the works and possible editions, not verified photographs of the actual store copies. Confirm especially collectible printings before purchasing.",
+      "This is a growing master list; new recommendations will be appended and duplicates avoided."
+    ],
+    "columns": [
+      {
+        "key": "title",
+        "label": "Book"
+      },
+      {
+        "key": "author",
+        "label": "Author / editor"
+      },
+      {
+        "key": "year",
+        "label": "First published"
+      },
+      {
+        "key": "priceDisplay",
+        "label": "CAD"
+      },
+      {
+        "key": "priority",
+        "label": "Priority"
+      },
+      {
+        "key": "description",
+        "label": "Why buy"
+      },
+      {
+        "key": "shop",
+        "label": "Store"
+      }
+    ],
+    "rows": [
+      {
+        "title": "Flashing Swords! #2",
+        "author": "Lin Carter (editor)",
+        "year": "1973",
+        "price": 24.95,
+        "priceDisplay": "$24.95",
+        "priority": "Collector's pick",
+        "description": "Elric, Brak the Barbarian, Andre Norton and L. Sprague de Camp: a landmark heroic-fantasy anthology. Store catalogue credits Frank Frazetta; check the exact edition and jacket before paying the premium.",
+        "stock": "Listed at Stittsville",
+        "shop": {
+          "label": "Re-Read inventory",
+          "url": "https://rereadusedbooks.com/inventory-search"
+        },
+        "image": "https://covers.openlibrary.org/b/isbn/9780440031239-M.jpg?default=false",
+        "imageKind": "Book cover",
+        "imageNote": "Representative edition",
+        "imageLink": "https://openlibrary.org/books/OL7516909M/Flashing_Swords_2",
+        "imageSource": "Store catalogue / Open Library or vintage edition reference",
+        "imageFallbacks": [
+          {
+            "url": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1489185431i/2351842.jpg",
+            "kind": "Alternate edition / reference image"
+          }
+        ]
+      },
+      {
+        "title": "Transit to Scorpio",
+        "author": "Alan Burt Akers",
+        "year": "1972",
+        "price": 14.95,
+        "priceDisplay": "$14.95",
+        "priority": "Essential",
+        "description": "Dray Prescot #1. Earthman transported to exotic Kregen; classic sword-and-planet adventure in the tradition of Barsoom and Callisto. Inspect the DAW printing and condition.",
+        "stock": "Listed at Stittsville",
+        "shop": {
+          "label": "Re-Read inventory",
+          "url": "https://rereadusedbooks.com/inventory-search"
+        },
+        "image": "https://covers.openlibrary.org/b/isbn/0860078027-M.jpg?default=false",
+        "imageKind": "Book cover",
+        "imageNote": "Representative edition",
+        "imageLink": "https://www.goodreads.com/book/show/2605283-transit-to-scorpio",
+        "imageSource": "Store catalogue / Open Library or vintage edition reference",
+        "imageFallbacks": [
+          {
+            "url": "https://i.ebayimg.com/images/g/iaAAAOSwiOlmotaf/s-l400.jpg",
+            "kind": "Alternate edition / reference image"
+          }
+        ]
+      },
+      {
+        "title": "The Suns of Scorpio",
+        "author": "Alan Burt Akers",
+        "year": "1973",
+        "price": 9.95,
+        "priceDisplay": "$9.95",
+        "priority": "Essential",
+        "description": "Dray Prescot #2. Continues the pulp planetary adventures; a natural companion to Transit to Scorpio.",
+        "stock": "Listed at Stittsville",
+        "shop": {
+          "label": "Re-Read inventory",
+          "url": "https://rereadusedbooks.com/inventory-search"
+        },
+        "image": "https://robertgavora.cdn.bibliopolis.com/pictures/44941.jpg?auto=webp&v=1545156409",
+        "imageKind": "Book cover",
+        "imageNote": "Representative edition",
+        "imageLink": "https://www.robertgavora.com/pages/books/44941/alan-burt-akers-henry-kenneth-bulmer/the-suns-of-scorpio-dray-prescot-2",
+        "imageSource": "Store catalogue / Open Library or vintage edition reference",
+        "imageFallbacks": [
+          {
+            "url": "https://covers.openlibrary.org/b/isbn/1401000495-M.jpg?default=false",
+            "kind": "Alternate edition / reference image"
+          }
+        ]
+      },
+      {
+        "title": "Flamesong",
+        "author": "M. A. R. Barker",
+        "year": "1985",
+        "price": 4.25,
+        "priceDisplay": "$4.25",
+        "priority": "Best budget pick",
+        "description": "Tékumel science fantasy from the creator of Empire of the Petal Throne. Ancient technologies, forgotten civilizations and worldbuilding inspiration for tabletop RPGs.",
+        "stock": "Listed at Stittsville",
+        "shop": {
+          "label": "Re-Read inventory",
+          "url": "https://rereadusedbooks.com/inventory-search"
+        },
+        "image": "https://covers.openlibrary.org/b/isbn/0886770769-M.jpg?default=false",
+        "imageKind": "Book cover",
+        "imageNote": "Representative edition",
+        "imageLink": "https://en.wikipedia.org/wiki/Flamesong",
+        "imageSource": "Store catalogue / Open Library or vintage edition reference"
+      },
+      {
+        "title": "Shadows Out of Hell",
+        "author": "Andrew J. Offutt",
+        "year": "1980",
+        "price": 4.25,
+        "priceDisplay": "$4.25",
+        "priority": "Great budget pick",
+        "description": "War of the Gods on Earth #2: a god-driven quest, magical sword and barbarian adventure from a Conan novelist. Another copy is listed at $19.95; compare editions and condition.",
+        "stock": "Listed at Stittsville",
+        "shop": {
+          "label": "Re-Read inventory",
+          "url": "https://rereadusedbooks.com/inventory-search"
+        },
+        "image": "https://covers.openlibrary.org/b/isbn/0441760775-M.jpg?default=false",
+        "imageKind": "Book cover",
+        "imageNote": "Representative edition",
+        "imageLink": "https://www.fantasticfiction.com/o/andrew-j-offutt/shadows-out-of-hell.htm",
+        "imageSource": "Store catalogue / Open Library or vintage edition reference",
+        "imageFallbacks": [
+          {
+            "url": "https://covers.openlibrary.org/b/isbn/0425044475-M.jpg?default=false",
+            "kind": "Alternate edition / reference image"
+          }
+        ]
+      },
+      {
+        "title": "Tales from the Vulgar Unicorn",
+        "author": "Robert Lynn Asprin (editor)",
+        "year": "1980",
+        "price": 4.95,
+        "priceDisplay": "$4.95",
+        "priority": "Great value",
+        "description": "Thieves’ World #2. Shared-world tales of a dangerous fantasy city; a source of tavern encounters, factions, and quest ideas.",
+        "stock": "Listed at Stittsville",
+        "shop": {
+          "label": "Re-Read inventory",
+          "url": "https://rereadusedbooks.com/inventory-search"
+        },
+        "image": "https://covers.openlibrary.org/b/isbn/0441795773-M.jpg?default=false",
+        "imageKind": "Book cover",
+        "imageNote": "Representative edition",
+        "imageLink": "https://en.wikipedia.org/wiki/Tales_from_the_Vulgar_Unicorn",
+        "imageSource": "Store catalogue / Open Library or vintage edition reference",
+        "imageFallbacks": [
+          {
+            "url": "https://pictures.abebooks.com/isbn/9780441795765-us.jpg",
+            "kind": "Alternate edition / reference image"
+          }
+        ]
+      },
+      {
+        "title": "Shadows of Sanctuary",
+        "author": "Robert Lynn Asprin (editor)",
+        "year": "1981",
+        "price": 4.25,
+        "priceDisplay": "$4.25",
+        "priority": "Great value",
+        "description": "Thieves’ World #3. Gritty short stories of sorcerers, thieves, monsters and assassins; a strong fit for Savage Sword of Conan tastes.",
+        "stock": "Listed at Stittsville",
+        "shop": {
+          "label": "Re-Read inventory",
+          "url": "https://rereadusedbooks.com/inventory-search"
+        },
+        "image": "https://covers.openlibrary.org/b/isbn/0441760287-M.jpg?default=false",
+        "imageKind": "Book cover",
+        "imageNote": "Representative edition",
+        "imageLink": "https://en.wikipedia.org/wiki/Shadows_of_Sanctuary",
+        "imageSource": "Store catalogue / Open Library or vintage edition reference",
+        "imageFallbacks": [
+          {
+            "url": "https://i.ebayimg.com/images/g/CUoAAOSwPipjvxvR/s-l1200.jpg",
+            "kind": "Alternate edition / reference image"
+          }
+        ]
+      },
+      {
+        "title": "The Face of Chaos",
+        "author": "Robert Asprin and Lynn Abbey (editors)",
+        "year": "1983",
+        "price": 6.95,
+        "priceDisplay": "$6.95",
+        "priority": "Recommended",
+        "description": "Thieves’ World #5. Foreign invaders, political intrigue and dark magic; another affordable volume for a shared-world fantasy collection.",
+        "stock": "Listed at Stittsville",
+        "shop": {
+          "label": "Re-Read inventory",
+          "url": "https://rereadusedbooks.com/inventory-search"
+        },
+        "image": "https://covers.openlibrary.org/b/isbn/0441225497-M.jpg?default=false",
+        "imageKind": "Book cover",
+        "imageNote": "Representative edition",
+        "imageLink": "https://www.fantasticfiction.com/a/robert-asprin/face-of-chaos.htm",
+        "imageSource": "Store catalogue / Open Library or vintage edition reference",
+        "imageFallbacks": [
+          {
+            "url": "https://img.chirpbooks.com/image/upload/q_auto%3Agood%2Cw_960%2Ch_960/v1763026445/cover_images/spotify/5235973.jpg",
+            "kind": "Alternate edition / reference image"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "game-hoard-retron-5",
     "title": "Game Hoard — RetroN 5 Picks",
     "category": "Gaming",
