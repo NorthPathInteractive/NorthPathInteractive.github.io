@@ -17,7 +17,8 @@
     "notes": [
       "Prices and availability verified against Re-Read’s December 31, 2026 online inventory. All listings are Stittsville paperback copies; physical availability and condition may change.",
       "Cover images represent the works and possible editions, not verified photographs of the actual store copies. Confirm especially collectible printings before purchasing.",
-      "This is a growing master list; new recommendations will be appended and duplicates avoided."
+      "This is a growing master list; new recommendations will be appended and duplicates avoided.",
+      "Second shelf-photo batch: six shelf candidates and three additional catalogue finds, with first-printing claims noted as store descriptions rather than independently verified."
     ],
     "rows": [
       {
@@ -213,6 +214,195 @@
             "kind": "Alternate edition / reference image"
           }
         ]
+      },
+      {
+        "title": "Taltos",
+        "author": "Steven Brust",
+        "year": "1988",
+        "price": 4.95,
+        "priceDisplay": "$4.95",
+        "priority": "Essential",
+        "description": "Assassin, sorcery, underworld intrigue and a journey into the Paths of the Dead. Especially well suited to your tabletop RPG and sword-and-sorcery interests. Fourth published Vlad Taltos novel.",
+        "stock": "Listed at Stittsville",
+        "shop": {
+          "label": "Re-Read inventory",
+          "url": "https://rereadusedbooks.com/inventory-search"
+        },
+        "image": "https://covers.openlibrary.org/b/isbn/0441182003-M.jpg?default=false",
+        "imageKind": "Book cover",
+        "imageNote": "Representative edition",
+        "imageLink": "https://openlibrary.org/books/OL18707079M/Taltos",
+        "imageSource": "Store catalogue / Open Library",
+        "imageFallbacks": [
+          {
+            "url": "https://pictures.abebooks.com/isbn/9780441182008-us.jpg",
+            "kind": "Alternate edition / reference image"
+          }
+        ]
+      },
+      {
+        "title": "Hawkmistress!",
+        "author": "Marion Zimmer Bradley",
+        "year": "1982",
+        "price": 6.95,
+        "priceDisplay": "$6.95",
+        "priority": "Great value",
+        "description": "Darkover's Hundred Kingdoms era: a runaway heroine, telepathic bonds with birds, medieval politics and magic-like powers. Vintage DAW art and character-class inspiration.",
+        "stock": "Listed at Stittsville",
+        "shop": {
+          "label": "Re-Read inventory",
+          "url": "https://rereadusedbooks.com/inventory-search"
+        },
+        "image": "https://covers.openlibrary.org/b/isbn/0879977620-M.jpg?default=false",
+        "imageKind": "Book cover",
+        "imageNote": "Representative edition",
+        "imageLink": "https://en.wikipedia.org/wiki/Hawkmistress!",
+        "imageSource": "Store catalogue / Open Library"
+      },
+      {
+        "title": "Sharra's Exile",
+        "author": "Marion Zimmer Bradley",
+        "year": "1981",
+        "price": 9.95,
+        "priceDisplay": "$9.95",
+        "priority": "Recommended",
+        "description": "Darkover science fantasy with psychic powers, a dangerous magical sword and rival noble houses; a sequel to The Heritage of Hastur.",
+        "stock": "Listed at Stittsville",
+        "shop": {
+          "label": "Re-Read inventory",
+          "url": "https://rereadusedbooks.com/inventory-search"
+        },
+        "image": "https://covers.openlibrary.org/b/isbn/0879976594-M.jpg?default=false",
+        "imageKind": "Book cover",
+        "imageNote": "Representative edition",
+        "imageLink": "https://en.wikipedia.org/wiki/Sharra%27s_Exile",
+        "imageSource": "Store catalogue / Open Library"
+      },
+      {
+        "title": "Thendara House",
+        "author": "Marion Zimmer Bradley",
+        "year": "1983",
+        "price": 6.95,
+        "priceDisplay": "$6.95",
+        "priority": "Recommended",
+        "description": "A sisterhood of independent warriors and guild society; useful for RPG faction design. Read after The Shattered Chain.",
+        "stock": "Listed at Stittsville",
+        "shop": {
+          "label": "Re-Read inventory",
+          "url": "https://rereadusedbooks.com/inventory-search"
+        },
+        "image": "https://covers.openlibrary.org/b/isbn/0879978570-M.jpg?default=false",
+        "imageKind": "Book cover",
+        "imageNote": "Representative edition",
+        "imageLink": "https://en.wikipedia.org/wiki/Thendara_House",
+        "imageSource": "Store catalogue / Open Library"
+      },
+      {
+        "title": "The Survivors",
+        "author": "Marion Zimmer Bradley and Paul Edwin Zimmer",
+        "year": "1979",
+        "price": 4.95,
+        "priceDisplay": "$4.95",
+        "priority": "Great budget pick",
+        "description": "Vintage DAW planetary adventure and sequel to Hunters of the Red Moon. Good if you like wilderness survival and alien-world exploration; store title is Survivors.",
+        "stock": "Listed at Stittsville",
+        "shop": {
+          "label": "Re-Read inventory",
+          "url": "https://rereadusedbooks.com/inventory-search"
+        },
+        "image": "https://covers.openlibrary.org/b/isbn/0879974354-M.jpg?default=false",
+        "imageKind": "Book cover",
+        "imageNote": "Representative edition",
+        "imageLink": "https://www.parigibooks.com/pages/books/8350/marion-zimmer-bradley-paul-edwin-zimmer/the-survivors",
+        "imageSource": "Store catalogue / Open Library",
+        "imageFallbacks": [
+          {
+            "url": "https://pictures.abebooks.com/isbn/9780879974350-us.jpg",
+            "kind": "Alternate edition / reference image"
+          }
+        ]
+      },
+      {
+        "title": "The Shattered Chain",
+        "author": "Marion Zimmer Bradley",
+        "year": "1976",
+        "price": 29.95,
+        "priceDisplay": "$29.95",
+        "priority": "Collector's pick",
+        "description": "Store lists DAW #191 first printing. Renunciates, swordplay and psychic powers; inspect number line and condition before paying this premium. Not a budget priority.",
+        "stock": "Listed at Stittsville",
+        "shop": {
+          "label": "Re-Read inventory",
+          "url": "https://rereadusedbooks.com/inventory-search"
+        },
+        "image": "https://covers.openlibrary.org/b/isbn/0879973277-M.jpg?default=false",
+        "imageKind": "Book cover",
+        "imageNote": "Representative edition",
+        "imageLink": "https://openlibrary.org/books/OL1488454M/The_shattered_chain",
+        "imageSource": "Store catalogue / Open Library",
+        "imageFallbacks": [
+          {
+            "url": "https://vintagebookseller.myshopify.com/cdn/shop/products/Book0050_6f84815a-53c1-44fc-b633-77edbda5420e.jpg?v=1423121795",
+            "kind": "Alternate edition / reference image"
+          }
+        ]
+      },
+      {
+        "title": "Lythande",
+        "author": "Marion Zimmer Bradley",
+        "year": "1986",
+        "price": 4.95,
+        "priceDisplay": "$4.95",
+        "priority": "Essential",
+        "description": "Catalogue bonus find (not confirmed in photo). Linked fantasy tales of a mysterious mage introduced in Thieves' World; an ideal companion to your Sanctuary anthologies.",
+        "stock": "Listed at Stittsville",
+        "shop": {
+          "label": "Re-Read inventory",
+          "url": "https://rereadusedbooks.com/inventory-search"
+        },
+        "image": "https://covers.openlibrary.org/b/isbn/0886771544-M.jpg?default=false",
+        "imageKind": "Book cover",
+        "imageNote": "Representative edition",
+        "imageLink": "https://openlibrary.org/isbn/0886771544",
+        "imageSource": "Store catalogue / Open Library"
+      },
+      {
+        "title": "The Bloody Sun",
+        "author": "Marion Zimmer Bradley",
+        "year": "1964",
+        "price": 4.95,
+        "priceDisplay": "$4.95",
+        "priority": "Collector's pick",
+        "description": "Catalogue bonus find (not confirmed in photo). Store describes a 1964 Ace first edition; check Ace F-303 and condition. Telepathy, ancient secrets and Darkover lore. Later editions are substantially rewritten.",
+        "stock": "Listed at Stittsville",
+        "shop": {
+          "label": "Re-Read inventory",
+          "url": "https://rereadusedbooks.com/inventory-search"
+        },
+        "image": "https://i.etsystatic.com/13749626/r/il/fbc32e/6886059963/il_fullxfull.6886059963_gqf2.jpg",
+        "imageKind": "Book cover",
+        "imageNote": "Later revised edition pictured; store lists 1964 first edition",
+        "imageLink": "https://www.abebooks.com/first-edition/Bloody-Sun-BRADLEY-Marion-Zimmer-Ace/32075466757/bd",
+        "imageSource": "Vintage edition reference"
+      },
+      {
+        "title": "Falcons of Narabedla / The Dark Intruder",
+        "author": "Marion Zimmer Bradley",
+        "year": "1964 (Ace Double)",
+        "price": 6.95,
+        "priceDisplay": "$6.95",
+        "priority": "Best budget pick",
+        "description": "Catalogue bonus find (not confirmed in photo). Ace Double F-273: pulp planetary adventure and speculative stories in a vintage two-in-one format. Great cover-art collectible; confirm printing.",
+        "stock": "Listed at Stittsville",
+        "shop": {
+          "label": "Re-Read inventory",
+          "url": "https://rereadusedbooks.com/inventory-search"
+        },
+        "image": "https://i.ebayimg.com/images/g/kQEAAeSwZExocc2y/s-l400.jpg",
+        "imageKind": "Book cover",
+        "imageNote": "Representative Ace Double cover",
+        "imageLink": "https://www.ebay.com/itm/127227644481",
+        "imageSource": "Vintage edition reference"
       }
     ],
     "collections": [

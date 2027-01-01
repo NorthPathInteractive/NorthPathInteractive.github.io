@@ -1,5 +1,9 @@
 # Lists changelog
 
+## 2027-01-01 — Re-Read shopping list update
+
+- Appended nine verified Stittsville-priced vintage fantasy and science-fiction recommendations, including Darkover, Taltos, and three additional catalogue finds. Added representative cover images and edition cautions; preserved the existing shopping cards and other lists.
+
 ## 2027-01-01 — v1.2
 
 - Replaced the Re-Read book list’s generic table with the established image-led NPI shopping cards and consistent styling.
