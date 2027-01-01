@@ -3,9 +3,9 @@
     "id": "reread-stittsville-vintage-fantasy",
     "title": "Re-Read Stittsville — Vintage Fantasy & Science Fiction",
     "category": "Books",
-    "type": "generic",
+    "type": "shopping",
     "updated": "2027-01-01",
-    "description": "Master shopping list • 8 books • $74.50 CAD before tax. Classic sword-and-sorcery, sword-and-planet, vintage artwork and RPG inspiration.",
+    "description": "Growing master shopping list for classic sword-and-sorcery, sword-and-planet, vintage artwork and RPG inspiration.",
     "tags": [
       "Vintage books",
       "Sword-and-sorcery",
@@ -18,36 +18,6 @@
       "Prices and availability verified against Re-Read’s December 31, 2026 online inventory. All listings are Stittsville paperback copies; physical availability and condition may change.",
       "Cover images represent the works and possible editions, not verified photographs of the actual store copies. Confirm especially collectible printings before purchasing.",
       "This is a growing master list; new recommendations will be appended and duplicates avoided."
-    ],
-    "columns": [
-      {
-        "key": "title",
-        "label": "Book"
-      },
-      {
-        "key": "author",
-        "label": "Author / editor"
-      },
-      {
-        "key": "year",
-        "label": "First published"
-      },
-      {
-        "key": "priceDisplay",
-        "label": "CAD"
-      },
-      {
-        "key": "priority",
-        "label": "Priority"
-      },
-      {
-        "key": "description",
-        "label": "Why buy"
-      },
-      {
-        "key": "shop",
-        "label": "Store"
-      }
     ],
     "rows": [
       {
@@ -243,6 +213,12 @@
             "kind": "Alternate edition / reference image"
           }
         ]
+      }
+    ],
+    "collections": [
+      {
+        "label": "Re-Read Stittsville inventory",
+        "url": "https://rereadusedbooks.com/inventory-search"
       }
     ]
   },

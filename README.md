@@ -26,3 +26,7 @@ See [site changelog](CHANGELOG.md) for changes to shared publishing practices.
 ## C64 Lab
 
 [Project page](projects/c64-lab/) · [Open the lab](c64-rpg-dev/) · [Changelog](c64-rpg-dev/CHANGELOG.md). In development; player v0.1.6.
+
+## Lists
+
+[Open Lists](lists/) · [Master interaction and publishing standard](lists/AGENTS.md) · [Lists changelog](lists/CHANGELOG.md). Use the shared Lists presentation for every new collection; do not default to a raw table for shopping lists.

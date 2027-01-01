@@ -22,7 +22,7 @@ function gameImage(r,compact=false){
   const kind=el('div',undefined,'meta');kind.style.fontSize='11px';kind.style.marginTop='3px';
   const a=el('a');a.style.display='block';a.style.textDecoration='none';
   const setLink=(url,label)=>{if(url){a.href=url;a.target='_blank';a.rel='noopener noreferrer'}else a.removeAttribute('href');a.title=label;};
-  const shared={display:'block',width:'100%',aspectRatio:'4 / 3',background:'#211d2c',borderRadius:'8px',overflow:'hidden'};
+  const shared={display:'block',width:'100%',aspectRatio:r.author?'2 / 3':'4 / 3',background:'#211d2c',borderRadius:'8px',overflow:'hidden'};
   const placeholder=()=>{a.replaceChildren();const p=el('div',r.title||r.name||'Item image');Object.assign(p.style,{...shared,display:'grid',placeItems:'center',boxSizing:'border-box',padding:'10px',textAlign:'center',color:'#eee',fontSize:'15px',fontWeight:'600',background:'linear-gradient(145deg,#393045,#1a2932)'});a.append(p);setLink(r.screenshots||null,'Find an image');kind.textContent='Image unavailable';};
   outer.append(a,kind);
   if(r.imagePanel&&r.image){const panel=el('div');Object.assign(panel.style,{...shared,aspectRatio:'1 / 1',backgroundImage:'url("'+r.image+'")',backgroundRepeat:'no-repeat',backgroundSize:'300% 200%',backgroundPosition:(r.imagePanel.col*50)+'% '+(r.imagePanel.row*100)+'%'});panel.setAttribute('role','img');panel.setAttribute('aria-label',(r.title||r.name||'Item')+' original concept artwork');a.append(panel);setLink(r.image,'Open full concept artwork collection');kind.textContent=r.imageKind||'Concept illustration';const test=new Image();test.onerror=placeholder;test.src=r.image;return outer}
@@ -59,7 +59,48 @@ for(const r of rows){const tr=el('tr'),check=el('td',undefined,'check'),cb=el('i
 if(!rows.length){const tr=el('tr'),td=el('td','No games match.');td.colSpan=5;tr.append(td);body.append(tr)}}
 query.addEventListener('input',renderRows);for(const s of [systems,interests,order])s.addEventListener('change',renderRows);update();renderRows();
 }
+
+function renderShopping(l,host){
+ const rows=l.rows||[], key=r=>r.id||r.title, allTotal=rows.reduce((n,r)=>n+(Number.isFinite(r.price)?r.price:0),0);
+ const saved=read(l.id+':basket',null), selected=new Set(saved??rows.map(key));
+ const known=new Set(read(l.id+':known-items',rows.map(key)));
+ for(const r of rows)if(!known.has(key(r)))selected.add(key(r));
+ save(l.id+':known-items',rows.map(key));
+ const title=el('div',undefined,'topline');
+ title.append(el('h3','All recommendations'),el('span',rows.length+' books · '+money(allTotal)+' CAD before tax','price'));
+ host.append(title);
+ const source=el('div',undefined,'source-links');for(const c of l.collections||[])source.append(link(c.label+' ↗',c.url));host.append(source);
+ const controls=el('div',undefined,'bar'),query=el('input');query.placeholder='Search books…';query.setAttribute('aria-label','Search books');
+ const interest=select('Purchase priority',[['','All priorities'],...Array.from(new Set(rows.map(r=>r.priority).filter(Boolean))).map(p=>[p,p]),['selected','Shopping basket']]);
+ const order=select('Sort books',[['recommended','Top picks first'],['price','Lowest price'],['expensive','Highest price'],['title','Title A–Z'],['author','Author A–Z']]);
+ controls.append(query,interest,order);host.append(controls);
+ const status=el('p','','status');status.setAttribute('role','status');host.append(status);
+ const cards=el('div',undefined,'preview shopping-grid');host.append(cards);
+ const basket=el('div',undefined,'basket'),amount=el('div',undefined,'amount'),total=el('strong'),count=el('div',undefined,'meta');amount.append(total,count);
+ const copy=button('Copy basket',async()=>{const chosen=rows.filter(r=>selected.has(key(r)));const contents=chosen.map(r=>r.title+' — '+money(r.price)).join('\n')+'\nTotal: '+money(chosen.reduce((n,r)=>n+r.price,0))+' CAD';try{await navigator.clipboard.writeText(contents);copy.textContent='Copied';setTimeout(()=>copy.textContent='Copy basket',1500)}catch{window.prompt('Copy shopping list',contents)}},'button primary');
+ basket.append(amount,copy,button('Select all',()=>{rows.forEach(r=>selected.add(key(r)));update();renderRows()}),button('Clear',()=>{selected.clear();update();renderRows()}));host.append(basket);
+ function update(){save(l.id+':basket',[...selected]);const chosen=rows.filter(r=>selected.has(key(r)));total.textContent=money(chosen.reduce((n,r)=>n+r.price,0))+' CAD';count.textContent=chosen.length+' selected · Before tax';copy.disabled=!chosen.length}
+ function renderRows(){
+  const q=query.value.toLowerCase().trim(),filter=interest.value;
+  const matching=rows.filter(r=>(!q||[r.title,r.author,r.year,r.priority,r.description].join(' ').toLowerCase().includes(q))&&(!filter||(filter==='selected'?selected.has(key(r)):r.priority===filter)));
+  matching.sort((a,b)=>{switch(order.value){case'price':return a.price-b.price||a.title.localeCompare(b.title);case'expensive':return b.price-a.price||a.title.localeCompare(b.title);case'title':return a.title.localeCompare(b.title);case'author':return (a.author||'').localeCompare(b.author||'');default:return rows.indexOf(a)-rows.indexOf(b)}});
+  status.textContent=matching.length+' of '+rows.length+' recommendations';cards.replaceChildren();
+  for(const r of matching){
+   const card=el('article',undefined,'pick shopping-pick');
+   card.append(gameImage(r));
+   const num=el('span','#'+(rows.indexOf(r)+1)+' · '+(r.year||''),'number');card.append(num,el('strong',r.title),el('div',r.author,'meta'));
+   const price=el('div',undefined,'topline shopping-price');price.append(el('span',money(r.price),'price'),badge(r.priority||'Recommended'));card.append(price);
+   if(r.stock)card.append(el('div',r.stock,'meta'));
+   card.append(el('p',r.description));
+   const controls=el('div',undefined,'shopping-actions'),label=el('label'),cb=el('input');cb.type='checkbox';cb.checked=selected.has(key(r));cb.setAttribute('aria-label','Select '+r.title);cb.addEventListener('change',()=>{cb.checked?selected.add(key(r)):selected.delete(key(r));update();if(filter==='selected')renderRows()});label.append(cb,document.createTextNode(' Add to basket'));controls.append(label);
+   if(r.shop?.url)controls.append(link(r.shop.label||'Store',r.shop.url));card.append(controls);cards.append(card);
+  }
+  if(!matching.length)cards.append(el('p','No books match.','empty'));
+ }
+ query.addEventListener('input',renderRows);interest.addEventListener('change',renderRows);order.addEventListener('change',renderRows);update();renderRows();
+}
+
 function renderGeneric(l,host){const columns=l.columns||[{key:'title',label:'Item'},{key:'description',label:'Details'}];const q=el('input');q.placeholder='Search entries…';q.setAttribute('aria-label','Search entries');const bar=el('div',undefined,'bar');bar.append(q);host.append(bar);const wrap=el('div',undefined,'table-wrap'),tbl=el('table',undefined,'results'),head=el('thead'),tr=el('tr');columns.forEach(c=>tr.append(el('th',c.label)));head.append(tr);const b=el('tbody');tbl.append(head,b);wrap.append(tbl);host.append(wrap);function render(){b.replaceChildren();for(const r of (l.rows||[]).filter(r=>JSON.stringify(r).toLowerCase().includes(q.value.toLowerCase()))){const tr=el('tr');for(const c of columns){const v=r[c.key],td=el('td');if(c===columns[0])td.append(gameImage(r,true));if(v&&typeof v==='object'&&v.url)td.append(link(v.label||'Open',v.url));else td.append(document.createTextNode(Array.isArray(v)?v.join(', '):String(v??'')));tr.append(td)}b.append(tr)}}q.addEventListener('input',render);render()}
-function openList(id,scroll=true){const l=catalog.find(l=>l.id===id);if(!l)return;active=l;const host=$('#detail');host.replaceChildren();host.hidden=false;const top=el('div',undefined,'topline');top.append(el('span',l.category+' · Updated '+l.updated,'meta'),button('Print list',()=>window.print(),'button screenonly'));host.append(top,el('h2',l.title),el('p',l.description,'meta'));for(const note of l.notes||[])host.append(el('p',note,'notice'));if(l.type==='games')renderGames(l,host);else renderGeneric(l,host);if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);if(scroll)host.scrollIntoView({behavior:'smooth',block:'start'})}
+function openList(id,scroll=true){const l=catalog.find(l=>l.id===id);if(!l)return;active=l;const host=$('#detail');host.replaceChildren();host.hidden=false;const top=el('div',undefined,'topline');top.append(el('span',l.category+' · Updated '+l.updated,'meta'),button('Print list',()=>window.print(),'button screenonly'));host.append(top,el('h2',l.title),el('p',l.description,'meta'));for(const note of l.notes||[])host.append(el('p',note,'notice'));if(l.type==='games')renderGames(l,host);else if(l.type==='shopping')renderShopping(l,host);else renderGeneric(l,host);if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);if(scroll)host.scrollIntoView({behavior:'smooth',block:'start'})}
 $('#list-search').addEventListener('input',renderLibrary);$('#category').addEventListener('change',renderLibrary);$('#favorites').addEventListener('click',()=>{favsOnly=!favsOnly;$('#favorites').setAttribute('aria-pressed',String(favsOnly));$('#favorites').textContent=favsOnly?'★ Favourites':'☆ Favourites';renderLibrary()});
 fetch('catalog.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Cannot load catalog');return r.json()}).then(data=>{catalog=data;for(const c of [...new Set(data.map(l=>l.category))].sort()){const o=el('option',c);o.value=c;$('#category').append(o)}renderLibrary();const id=location.hash.slice(1);if(id&&catalog.some(l=>l.id===id))openList(id,false);else if(catalog.length===1)openList(catalog[0].id,false)}).catch(()=>{$('#list-cards').textContent='Could not load lists. Please refresh to try again.'});

@@ -1,3 +1,8 @@
+## 2027-01-01 — Lists v1.2
+
+- Added the [Re-Read Stittsville vintage fantasy master list](lists/#reread-stittsville-vintage-fantasy) and corrected its presentation to match the established NPI shopping cards.
+- Added persistent shopping basket and list controls, and recorded the [master Lists interaction standard](lists/AGENTS.md). See [Lists changelog](lists/CHANGELOG.md).
+
 ## 2026-12-26 — Original video game ideas in Lists
 
 - Added [Original Video Game Ideas](lists/#original-video-game-ideas), a searchable reference list containing six original NPI concepts, creative directions, development status and suggested favourites.
